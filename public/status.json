@@ -1,70 +1,16 @@
 {
-  "generated": "2026-11-29T14:53:34.384336+00:00",
+  "generated": "2026-11-29T23:37:28.930393+00:00",
   "window_days": 7,
-  "new_this_run": 107,
-  "new_relevant_this_run": 5,
-  "archive_total": 11248,
+  "new_this_run": 60,
+  "new_relevant_this_run": 2,
+  "archive_total": 11308,
   "per_source": [
     {
       "domain": "cna.com.tw",
       "country": "TW",
       "hl": "zh-TW",
       "fetched": 100,
-      "new": 87,
-      "new_relevant": 1,
-      "status": "ok"
-    },
-    {
-      "domain": "inquirer.net",
-      "country": "PH",
-      "hl": "en",
-      "fetched": 100,
-      "new": 4,
-      "new_relevant": 1,
-      "status": "ok"
-    },
-    {
-      "domain": "thestar.com.my",
-      "country": "MY",
-      "hl": "en",
-      "fetched": 58,
-      "new": 3,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "rfi.fr",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 12,
-      "new": 3,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "chinadaily.com.cn",
-      "country": "CN",
-      "hl": "en",
-      "fetched": 5,
-      "new": 2,
-      "new_relevant": 1,
-      "status": "ok"
-    },
-    {
-      "domain": "scmp.com",
-      "country": "CN",
-      "hl": "en",
-      "fetched": 20,
-      "new": 2,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "thedefensepost.com",
-      "country": "INT",
-      "hl": "en",
-      "fetched": 12,
-      "new": 2,
+      "new": 39,
       "new_relevant": 0,
       "status": "ok"
     },
@@ -72,26 +18,62 @@
       "domain": "philstar.com",
       "country": "PH",
       "hl": "en",
-      "fetched": 28,
-      "new": 2,
-      "new_relevant": 1,
+      "fetched": 42,
+      "new": 16,
+      "new_relevant": 0,
       "status": "ok"
     },
     {
       "domain": "cgtn.com",
       "country": "CN",
       "hl": "en",
-      "fetched": 4,
+      "fetched": 5,
       "new": 1,
       "new_relevant": 1,
       "status": "ok"
     },
     {
-      "domain": "rappler.com",
+      "domain": "scmp.com",
+      "country": "CN",
+      "hl": "en",
+      "fetched": 21,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "thejakartapost.com",
+      "country": "ID",
+      "hl": "en",
+      "fetched": 7,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "nikkei.com",
+      "country": "JP",
+      "hl": "ja",
+      "fetched": 17,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "inquirer.net",
       "country": "PH",
       "hl": "en",
-      "fetched": 29,
+      "fetched": 100,
       "new": 1,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "chinadaily.com.cn",
+      "country": "CN",
+      "hl": "en",
+      "fetched": 5,
+      "new": 0,
       "new_relevant": 0,
       "status": "ok"
     },
@@ -109,15 +91,6 @@
       "country": "HK",
       "hl": "en",
       "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "thejakartapost.com",
-      "country": "ID",
-      "hl": "en",
-      "fetched": 7,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -171,7 +144,7 @@
       "domain": "antaranews.com",
       "country": "ID",
       "hl": "id",
-      "fetched": 19,
+      "fetched": 17,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -207,7 +180,7 @@
       "domain": "reuters.com",
       "country": "INT",
       "hl": "en",
-      "fetched": 5,
+      "fetched": 2,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -234,16 +207,16 @@
       "domain": "militarytimes.com",
       "country": "INT",
       "hl": "en",
-      "fetched": 45,
+      "fetched": 56,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "nikkei.com",
-      "country": "JP",
-      "hl": "ja",
-      "fetched": 19,
+      "domain": "thedefensepost.com",
+      "country": "INT",
+      "hl": "en",
+      "fetched": 11,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -261,7 +234,7 @@
       "domain": "asahi.com",
       "country": "JP",
       "hl": "ja",
-      "fetched": 2,
+      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -279,7 +252,7 @@
       "domain": "malaymail.com",
       "country": "MY",
       "hl": "en",
-      "fetched": 5,
+      "fetched": 4,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -289,6 +262,24 @@
       "country": "MY",
       "hl": "en",
       "fetched": 0,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "thestar.com.my",
+      "country": "MY",
+      "hl": "en",
+      "fetched": 53,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "rappler.com",
+      "country": "PH",
+      "hl": "en",
+      "fetched": 25,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -324,7 +315,7 @@
       "domain": "channelnewsasia.com",
       "country": "SG",
       "hl": "en",
-      "fetched": 8,
+      "fetched": 6,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -405,7 +396,7 @@
       "domain": "voatiengviet.com",
       "country": "VN",
       "hl": "vi",
-      "fetched": 5,
+      "fetched": 8,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -424,6 +415,15 @@
       "country": "VN",
       "hl": "vi",
       "fetched": 11,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "rfi.fr",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 12,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
