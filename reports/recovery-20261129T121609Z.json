@@ -1,0 +1,12 @@
+{
+  "run_utc": "20261129T121609Z",
+  "worked": 1,
+  "swept_in": 0,
+  "by_class_and_status": {
+    "transient|given_up": 1
+  },
+  "queue_counts": {
+    "given_up": 1,
+    "recovered": 1
+  }
+}
