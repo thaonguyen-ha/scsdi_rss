@@ -1,16 +1,43 @@
 {
-  "generated": "2026-12-02T14:47:36.986874+00:00",
+  "generated": "2026-12-03T19:14:24.017142+00:00",
   "window_days": 7,
-  "new_this_run": 225,
-  "new_relevant_this_run": 12,
-  "archive_total": 11920,
+  "new_this_run": 376,
+  "new_relevant_this_run": 14,
+  "archive_total": 12296,
   "per_source": [
+    {
+      "domain": "cna.com.tw",
+      "country": "TW",
+      "hl": "zh-TW",
+      "fetched": 100,
+      "new": 95,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "antaranews.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 100,
+      "new": 90,
+      "new_relevant": 2,
+      "status": "ok"
+    },
     {
       "domain": "philstar.com",
       "country": "PH",
       "hl": "en",
-      "fetched": 78,
-      "new": 41,
+      "fetched": 79,
+      "new": 52,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "detik.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 53,
+      "new": 45,
       "new_relevant": 1,
       "status": "ok"
     },
@@ -19,7 +46,52 @@
       "country": "VN",
       "hl": "vi",
       "fetched": 100,
-      "new": 37,
+      "new": 34,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "militarytimes.com",
+      "country": "INT",
+      "hl": "en",
+      "fetched": 59,
+      "new": 15,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "tuoitre.vn",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 36,
+      "new": 11,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "chinadaily.com.cn",
+      "country": "CN",
+      "hl": "en",
+      "fetched": 14,
+      "new": 4,
+      "new_relevant": 3,
+      "status": "ok"
+    },
+    {
+      "domain": "inquirer.net",
+      "country": "PH",
+      "hl": "en",
+      "fetched": 30,
+      "new": 4,
+      "new_relevant": 2,
+      "status": "ok"
+    },
+    {
+      "domain": "straitstimes.com",
+      "country": "SG",
+      "hl": "en",
+      "fetched": 10,
+      "new": 4,
       "new_relevant": 0,
       "status": "ok"
     },
@@ -27,80 +99,71 @@
       "domain": "anninhthudo.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 63,
-      "new": 34,
-      "new_relevant": 1,
-      "status": "ok"
-    },
-    {
-      "domain": "cna.com.tw",
-      "country": "TW",
-      "hl": "zh-TW",
-      "fetched": 100,
-      "new": 33,
-      "new_relevant": 1,
-      "status": "ok"
-    },
-    {
-      "domain": "tuoitre.vn",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 34,
-      "new": 25,
-      "new_relevant": 1,
-      "status": "ok"
-    },
-    {
-      "domain": "mb.com.ph",
-      "country": "PH",
-      "hl": "en",
-      "fetched": 20,
-      "new": 15,
-      "new_relevant": 4,
-      "status": "ok"
-    },
-    {
-      "domain": "militarytimes.com",
-      "country": "INT",
-      "hl": "en",
-      "fetched": 53,
-      "new": 11,
+      "fetched": 46,
+      "new": 4,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "antaranews.com",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 9,
-      "new": 5,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "inquirer.net",
-      "country": "PH",
-      "hl": "en",
-      "fetched": 37,
-      "new": 5,
-      "new_relevant": 2,
-      "status": "ok"
-    },
-    {
-      "domain": "chinadaily.com.cn",
+      "domain": "cgtn.com",
       "country": "CN",
       "hl": "en",
-      "fetched": 11,
+      "fetched": 7,
       "new": 3,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "nst.com.my",
+      "country": "MY",
+      "hl": "en",
+      "fetched": 9,
+      "new": 2,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "detik.com",
+      "domain": "pna.gov.ph",
+      "country": "PH",
+      "hl": "en",
+      "fetched": 10,
+      "new": 2,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "scmp.com",
+      "country": "CN",
+      "hl": "en",
+      "fetched": 12,
+      "new": 1,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "en.people.cn",
+      "country": "CN",
+      "hl": "en",
+      "fetched": 4,
+      "new": 1,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "cnnindonesia.com",
       "country": "ID",
       "hl": "id",
-      "fetched": 10,
-      "new": 3,
+      "fetched": 5,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "thedefensepost.com",
+      "country": "INT",
+      "hl": "en",
+      "fetched": 9,
+      "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
@@ -109,60 +172,42 @@
       "country": "JP",
       "hl": "ja",
       "fetched": 10,
-      "new": 3,
+      "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "thejakartapost.com",
-      "country": "ID",
+      "domain": "thestar.com.my",
+      "country": "MY",
       "hl": "en",
-      "fetched": 8,
-      "new": 2,
+      "fetched": 13,
+      "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "thedefensepost.com",
-      "country": "INT",
+      "domain": "mb.com.ph",
+      "country": "PH",
       "hl": "en",
-      "fetched": 11,
-      "new": 2,
-      "new_relevant": 1,
+      "fetched": 18,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "channelnewsasia.com",
+      "country": "SG",
+      "hl": "en",
+      "fetched": 6,
+      "new": 1,
+      "new_relevant": 0,
       "status": "ok"
     },
     {
       "domain": "thanhnien.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 5,
-      "new": 2,
-      "new_relevant": 1,
-      "status": "ok"
-    },
-    {
-      "domain": "nst.com.my",
-      "country": "MY",
-      "hl": "en",
-      "fetched": 8,
-      "new": 1,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "straitstimes.com",
-      "country": "SG",
-      "hl": "en",
-      "fetched": 8,
-      "new": 1,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "baophapluat.vn",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 10,
+      "fetched": 6,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
@@ -171,35 +216,17 @@
       "domain": "viettimes.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 1,
+      "fetched": 2,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "cgtn.com",
-      "country": "CN",
-      "hl": "en",
-      "fetched": 4,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "scmp.com",
-      "country": "CN",
-      "hl": "en",
-      "fetched": 13,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "en.people.cn",
-      "country": "CN",
-      "hl": "en",
-      "fetched": 3,
-      "new": 0,
+      "domain": "rfi.fr",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 5,
+      "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
@@ -213,9 +240,9 @@
       "status": "ok"
     },
     {
-      "domain": "cnnindonesia.com",
+      "domain": "thejakartapost.com",
       "country": "ID",
-      "hl": "id",
+      "hl": "en",
       "fetched": 5,
       "new": 0,
       "new_relevant": 0,
@@ -243,7 +270,7 @@
       "domain": "kumparan.com",
       "country": "ID",
       "hl": "id",
-      "fetched": 2,
+      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -279,7 +306,7 @@
       "domain": "reuters.com",
       "country": "INT",
       "hl": "en",
-      "fetched": 2,
+      "fetched": 0,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -324,7 +351,7 @@
       "domain": "malaymail.com",
       "country": "MY",
       "hl": "en",
-      "fetched": 2,
+      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -339,37 +366,19 @@
       "status": "ok"
     },
     {
-      "domain": "thestar.com.my",
-      "country": "MY",
-      "hl": "en",
-      "fetched": 25,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
       "domain": "rappler.com",
       "country": "PH",
       "hl": "en",
-      "fetched": 13,
+      "fetched": 12,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "pna.gov.ph",
-      "country": "PH",
-      "hl": "en",
+      "domain": "baophapluat.vn",
+      "country": "VN",
+      "hl": "vi",
       "fetched": 5,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "channelnewsasia.com",
-      "country": "SG",
-      "hl": "en",
-      "fetched": 6,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -378,10 +387,10 @@
       "domain": "soha.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 2,
+      "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ok"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     },
     {
       "domain": "zingnews.vn",
@@ -405,25 +414,16 @@
       "domain": "voatiengviet.com",
       "country": "VN",
       "hl": "vi",
-      "fetched": 10,
+      "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ok"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     },
     {
       "domain": "bbc.com",
       "country": "VN",
       "hl": "vi",
-      "fetched": 3,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "rfi.fr",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 6,
+      "fetched": 2,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
