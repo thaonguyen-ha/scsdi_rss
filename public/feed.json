@@ -1,12 +1,236 @@
 {
-  "generated": "2026-12-06T15:10:52.152816+00:00",
+  "generated": "2026-12-06T23:56:53.799529+00:00",
   "window_days": 7,
   "n_sources": 0,
-  "n_items": 1605,
-  "n_relevant": 90,
+  "n_items": 1664,
+  "n_relevant": 91,
   "new_this_run": 0,
-  "archive_total": 13245,
+  "archive_total": 13341,
   "items": [
+    {
+      "key": "revenue at china military firms turns the corner after corruption crackdown",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObExyNUQxOXNPcGE0dlJjQ0M3WDdtYWNHTzVzc1B1SUJySDFzMFZpQlREenktU0pCb01fa0hEX2d5allRaXB0ZVB6bW1GN2VXOEVIVHNTY0FLbzdvTHpvSUNuUjFyd05PMXdJRDJBdWI4YXV2UFl2TFJrdk03U2k1cjdyR1RJbDl4VWpWLWs0SnRiZGJGSnFub1hNN1F6cTl0R1VWdW5qQkk4aTF6SVNGTHpmX2xNTk5EbF9mNA?oc=5",
+      "tier": "none",
+      "title": "Revenue at China military firms turns the corner after corruption crackdown - The Straits Times",
+      "domain": "straitstimes.com",
+      "outlet": "The Straits Times",
+      "country": "SG",
+      "pubDate": "Sun, 06 Dec 2026 23:04:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Strait Times",
+      "text_archived": false
+    },
+    {
+      "key": "gifts your host would actually love",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ydUVuazhVd08zVmdZY1hKNXd5bkFvMzRtZWZHTFdpVU01UDlNQjFIUjV3a1U3ZmIwRElKQlAyZkVsampFQXdhNEM0cmdlNElFbFN3aUw5LS1mOUVLNmoyNmxGbHRfcTVUcUlvZ3JtaF9aeERPdnlQR1ZuNEF6ak3SAYQBQVVfeXFMTUpzaTBBN25jTUZqZnFHVll0N2wtSWR3dXNXc0ZDYUppT3o4MndzUERxWlVfSThPVTlIT0tmWkdXR0YxTmtfVWxMVE9QTVF2MzZZWG1FTlhEdFloWlYxT1hLUkRNS0pVT3JTLVp4dTZLQWVtNlZzMXVnWkY5RGdwdUR4ODN4?oc=5",
+      "tier": "none",
+      "title": "Gifts your host would actually love - Lifestyle.INQ",
+      "domain": "inquirer.net",
+      "outlet": "Lifestyle.INQ",
+      "country": "PH",
+      "pubDate": "Sun, 06 Dec 2026 23:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Inquirer",
+      "text_archived": false
+    },
+    {
+      "key": "nắng nóng giữa mùa đông mưa bão bất thường vì sao",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcHFKWTNEbldieVlzSGd0R1J5eWNQYzZCNGpRNjAwNGctSUJTM3l2MW1WWUdmLW9GZEo1NFYzS212QnB0Z1ZweWdKLTdiUzR5R0hJR05BczZYMVBULXBqR015a2J4cndrNXBwMVF2Z1hVVklMXzlENHEwZTlwanpnT09MbXB3MXR2VXVqMlBuUS0tN2gyQzBCNg?oc=5",
+      "tier": "none",
+      "title": "Nắng nóng giữa mùa đông, mưa bão bất thường vì sao? - Báo Thanh Niên",
+      "domain": "thanhnien.vn",
+      "outlet": "Báo Thanh Niên",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 23:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Thanh Nien",
+      "text_archived": false
+    },
+    {
+      "key": "us unexpectedly sheds jobs in november",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1NnpGbU50emlxYVVKUS1ITU5ZYUNxaHA0cmVsNmdiRkExRldKclhYSDI0OTZwOVB4QVdRcF84ZW1GOV9Ld0psdFJQZEs4VVB0MUNCXw?oc=5",
+      "tier": "none",
+      "title": "US unexpectedly sheds jobs in November - NST Online",
+      "domain": "nst.com.my",
+      "outlet": "NST Online",
+      "country": "MY",
+      "pubDate": "Sun, 06 Dec 2026 22:39:50 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "New Straits Times",
+      "text_archived": false
+    },
+    {
+      "key": "chạy xe trên cao tốc tài xế nhớ mẹo 3 giây tránh vi phạm khoảng cách",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0ZTdDJnOXRBZGtOMG9lN3lPSUxuV1dqTW4yNUdoankzVjlEd3lHaWxqbXluNGZFaFU5QUdzR1JCcmsxOVhUSDN4NE1LLWtlUDRxTEZvbXhucTRqT080TmRQQ2FEMHEtZGRZSlo1RUFPRzR1WU91NVNBY2RRaEYxWHBSMnFGT2JLZ28ySVJRcGVIbzZlcUYtNlQwWEpJZ0YtbkdLWnFn?oc=5",
+      "tier": "none",
+      "title": "Chạy xe trên cao tốc, tài xế nhớ mẹo 3 giây tránh vi phạm khoảng cách - Báo VietNamNet",
+      "domain": "vietnamnet.vn",
+      "outlet": "Báo VietNamNet",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 22:15:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "thời tiết hôm nay 7 12 áp thấp nhiệt đới suy yếu đất liền nắng chủ đạo",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOVRQU0k4WXd6MF9SeVI3eUhqdWFxZnhxak9MSVdOWnVxT2lhV0d0b0lsOW1DS05NdHp0QXh3c19wSXM2bWNNTzdtWHVZZjFnQ1BmTHhsZldVa2V2OWhwbGRrckJBRzV3NExCOEt0Qlo1QnpTRm1Fb002bm9xalRUMGVPZDBzbXNXZC1BSDR1ZlpUSXk1dC1RRTdqRHNIVFE2NE1MaVFxbkt2SVlsSXFYbkFB?oc=5",
+      "tier": "none",
+      "title": "Thời tiết hôm nay 7-12: Áp thấp nhiệt đới suy yếu, đất liền nắng chủ đạo - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 22:07:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
+      "key": "中国 衛星からミサイル迎撃実験か 米国防総省 宇宙が戦闘領域に",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ady1MaVRHZHJObWhGZXZqdXV2Y2dkbUsyTGhGaVZ4cFVlNkNPQnFRT1hpQnJzN2JfYV9CbDRobm5tRU5UamphSVIzbWtZanZXVW92ZTBYZzJfbFhqd3FqSGhJMTF3NDQ?oc=5",
+      "tier": "none",
+      "title": "中国、衛星からミサイル迎撃実験か 米国防総省「宇宙が戦闘領域に」 - 朝日新聞",
+      "domain": "asahi.com",
+      "outlet": "朝日新聞",
+      "country": "JP",
+      "pubDate": "Sun, 06 Dec 2026 22:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Asahi",
+      "text_archived": false
+    },
+    {
+      "key": "ph files protest over china s water cannon attacks marine research",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONFZ3OXN0QjFBWmVoem5ESU5UeGx4TW1oN0pleXZaUC1XZEJxZ2N3SUtyU01XNTEwcTlhUnNlamI1YVdMeGFSVTFXLTgtQzg1UERmU0Q1MERwZnZEV0tyeGxWLXQ3NHFtRG01dnI0b3FNX3lDalBDbVRBMlhQNjc1eWFwck0tZ1V5Z25mb21zVkxxQllIczNuOEpRdlBJWjA?oc=5",
+      "tier": "actor",
+      "title": "PH files protest over China’s water cannon attacks, marine research - Inquirer.net",
+      "domain": "inquirer.net",
+      "outlet": "Inquirer.net",
+      "country": "PH",
+      "pubDate": "Sun, 06 Dec 2026 21:52:33 GMT",
+      "relevant": true,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Inquirer",
+      "text_archived": false
+    },
+    {
+      "key": "tàu trung quốc và tàu philippines đụng độ ở biển đông",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRTRZeVpQSDN3QmY1VUpaRk5Jdk94UzFDNU5NM0k4WFlOWU1QdE1QYkd1MkEtYmh0c2wtQzNjeXVjanNBRmJFVWJ2SmhiX05DYjMyQVM1WnBaaXRjUVV1SHBXd0FWbXZFTEZhRlB0eVFJQ0JLRGk5VWlrbVhsd2tONkV3S0lXNlZIYkxMQXZqbVF6MXpQLTF3ZFlsUk5yUQ?oc=5",
+      "tier": "sea",
+      "title": "Tàu Trung Quốc và tàu Philippines đụng độ ở Biển Đông - Báo Thanh Niên",
+      "domain": "thanhnien.vn",
+      "outlet": "Báo Thanh Niên",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 21:43:00 GMT",
+      "relevant": true,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Thanh Nien",
+      "text_archived": false
+    },
+    {
+      "key": "the execution of nidal hasan a reuters eyewitness account",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMV9yZWJnSGlJSnZDWG55OEhFRGRmRlRMUE8xZVMtR3Z1R0llQXNxNFdfSmlJdE1pWnNGY3VfdERPTGk1aFJ6eXh0N01NWEhoWUNIRTZBejdkTFJlLW5tMldvTk5Xb2U3aWZlTjVDZGRjdzFEWWFsNllzZ1gxV2d5MFV3QTBQNFoyZkpOVE9JR2t0ZVdlRVVRV09ZdXB3Q05nYl8tNmdnaw?oc=5",
+      "tier": "none",
+      "title": "The execution of Nidal Hasan: A Reuters eyewitness account - Military Times",
+      "domain": "militarytimes.com",
+      "outlet": "Military Times",
+      "country": "INT",
+      "pubDate": "Sun, 06 Dec 2026 17:25:22 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "台湾情勢リスク分析 有識者12人が分野別提言 半導体やエネルギーなど",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90SmZMdGRXcVo0bklTbGtFM3Z6VnpyeHI5S0tCV3hzRUJrM3lvY1ZDSTF0YS1hbDY3aWVVZkJmaXJKdmZqVEYwcEUtNnVqZnNsZDk0c01qeGNEempUUXltZ0x5Nk9URGgwdWxGWA?oc=5",
+      "tier": "none",
+      "title": "台湾情勢リスク分析、有識者12人が分野別提言 半導体やエネルギーなど - 日本経済新聞",
+      "domain": "nikkei.com",
+      "outlet": "日本経済新聞",
+      "country": "JP",
+      "pubDate": "Sun, 06 Dec 2026 17:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Nikkei",
+      "text_archived": false
+    },
+    {
+      "key": "when trust becomes a national security issue",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVjFuT0NxWUZ6OGdFdExyVURoZ0I1X21qUHBrSy1icnBXQzBqSlZvTFhuQUFFbWVlMUZGdE9rV2pjZEtLOVNQdWZFeml3V1RVazJmcWFmQ0lkLUdBd0IwQ2FLNkFSOUtkLTd4RDhWaDlwOEhibENSUmxrRU1ETUVtbWhydnFKRGw1YzBheU1FRi0?oc=5",
+      "tier": "none",
+      "title": "When trust becomes a national security issue - Manila Bulletin",
+      "domain": "mb.com.ph",
+      "outlet": "Manila Bulletin",
+      "country": "PH",
+      "pubDate": "Sun, 06 Dec 2026 16:18:28 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Manila Bullentin",
+      "text_archived": false
+    },
+    {
+      "key": "áp thấp nhiệt đới di chuyển nhanh hơn biển động",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU9IcWZVUnVCU1pMQVF2djN3d2ZhQWFQUGo3UERKSllJYjJ4UVpndUZWZ3RqeDBsUDV6NWZaZkR3TWVPUG9XbkxLelI0aVNfTFNvdkZ0dTVpQkNYMGZJMGd6Ri1OclR4ZzJUS194RVJmZ3A5NzhpX0ZaQUxibktWckZKWTBOWjAzenJOb2hWMA?oc=5",
+      "tier": "none",
+      "title": "Áp thấp nhiệt đới di chuyển nhanh hơn, biển động - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 16:17:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "ph japan australia defense pact partnership for indo pacific peace",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ3dJUVhaTGdKQnRLOXh2eG1NRXlSb2RXWDQ2OUZSM0FZSVdaMHFyQlc5Uno0RHdxSUtuM0xpU2ZIX0p5VlNEbXRNejBjS2lyWkJFNEtFNWJhLTJiY0ZMM0s0eUk2dW1JanhwWHRud0RjaXU5ak5aWHpuY0I1Nncxd2ZGQjlHcGI2SlVuVENQN1ZUdElMQlJZWl93UQ?oc=5",
+      "tier": "none",
+      "title": "PH-Japan-Australia defense pact: Partnership for Indo-Pacific peace - Manila Bulletin",
+      "domain": "mb.com.ph",
+      "outlet": "Manila Bulletin",
+      "country": "PH",
+      "pubDate": "Sun, 06 Dec 2026 16:09:09 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Manila Bullentin",
+      "text_archived": false
+    },
+    {
+      "key": "stop unauthorized research in philippines eez us urges china",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYTFkY2xiOVQzTjZMNlhGQTN1NDBtSF9LODAybVFIWU1hcDFsejV4SFBXUXM2SFk4TDEzZDRTRlVha21tUjljeHBLcThzd2pKZEQ2NzlaRnFjU1lkVEtCWUVEZkxOV3RjOF9mb1RvYW9MTWNuTXZTMldOMnJUVW9kQk1aWTQ1c3F6d3F3bUxkd19RaFN6YjA2MnEtY1ZqNS16aHdja1pUSnh0T0xQQ3VWMA?oc=5",
+      "tier": "none",
+      "title": "Stop unauthorized research in Philippines EEZ, US urges China - Philstar.com",
+      "domain": "philstar.com",
+      "outlet": "Philstar.com",
+      "country": "PH",
+      "pubDate": "Sun, 06 Dec 2026 16:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Philstar",
+      "text_archived": false
+    },
+    {
+      "key": "ready for judgment",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SRFZKdFNXd3pXNm1DVTlyLXBLdWczS19iaWJUMklUbkk5RnYwRkxIVDl6WE1NUWVUU25oNXdGWmJHbF9JX04wM3p3cVFWM0dnSVpWMU5fdU9VdzRMaVc0VTNFTkpMSW1OX3dkZlNlWlozX3NB0gF7QVVfeXFMTTJuNUZSUERCakN3WHlpdVdGZUdGel9GYnZQVWw2bVlZMzFwbTNCNF9LX2x1aVJfVWEwTURmVkhYYWxGdEU5SlFnQmJvRHBDd2lhYmVnZVVnX1drbVJVbEZ3cEQzQXJqSEVfcHFON3V1NmdXbGdSVjVFbUpJ?oc=5",
+      "tier": "none",
+      "title": "Ready for judgment - Philstar.com",
+      "domain": "philstar.com",
+      "outlet": "Philstar.com",
+      "country": "PH",
+      "pubDate": "Sun, 06 Dec 2026 16:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Philstar",
+      "text_archived": false
+    },
     {
       "key": "asean news headlines at 10pm on sunday dec 6 2026",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa1pzMXNGclk3dUlxQ2dzMEFkRnZYcURCUm0tX3pJY213TG1iTzdHbmpEWHA2dU0xNm1KOW94ZkFlc3pLWVdSMGN1REIwQ0R1YThrZm1kUkJPYzlrTEVSRWhnb01TUGVNb0VPV1ZfQ0R4QTVTZ1RkVndvY0UwWVpqa0lBc1pnNVN3bTROYWVVZXJIdm9IbXNXeXJpMkZxZ1ktdks1UlZVaXRNUzluYTdfMDZB?oc=5",
@@ -106,6 +330,20 @@
       "text_archived": false
     },
     {
+      "key": "manila shouldn t let china policy be hijacked china daily editorial",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRWo1OVE2VzFLSi1tMVpucGd2ZzNROTRna2NSS045ZFU1cEx2b3NrMFJLMzRzRWFyUnlacmRGUDNOVGl1RVZSMkRSUk1may1PMHdpOWcyTmlSZTNKWXE0NGRyYWJ5dktZaXFWOXNKNUtaRUhJdVlCVGxIMzhpdXZBQnlB?oc=5",
+      "tier": "none",
+      "title": "Manila shouldn't let China policy be hijacked: China Daily editorial - China Daily Global Edition",
+      "domain": "chinadaily.com.cn",
+      "outlet": "China Daily Global Edition",
+      "country": "CN",
+      "pubDate": "Sun, 06 Dec 2026 12:59:21 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "China Daily",
+      "text_archived": false
+    },
+    {
       "key": "中國海警船發射水砲阻撓執法菲律賓提出外交抗議 國際",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByc0NwdTNyaUhsdEl2VEFVT29pVUtrcGJlbTZNRllSLTBTVm1NTW9UWWxqY1JaNlpaQ3ZUamFXa1k0V096NFJmSFBqZXdGbzdoU2xlbFE0MnVXN0ZFbU5r?oc=5",
       "tier": "actor",
@@ -131,6 +369,20 @@
       "relevant": false,
       "first_seen": "2026-12-06T15:02:03.610747+00:00",
       "source_name": "An Ninh Thu Do",
+      "text_archived": false
+    },
+    {
+      "key": "danh tính nam tài xế hất csgt lên nắp capo rồi bỏ chạy ở hà nội",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjgyLXZZZVNvUHBmTlVTLXlEZlZxVWZ6ZnlSRE94VUZrMktDMjlSdEhtQkNBSnVXaUYwdlZvZ2c2UVNjMmVpR21lZTFwTE02M3VweDJOMHJsdnhTMlFEZmdOOU5rRVhSeF9LOTZWTjJHSURJSGJxNndYR0hqeGFoZGVJb09pNHZGMFV5T1JTb2FPdw?oc=5",
+      "tier": "none",
+      "title": "Danh tính nam tài xế hất CSGT lên nắp capo rồi bỏ chạy ở Hà Nội - Báo VietNamNet",
+      "domain": "vietnamnet.vn",
+      "outlet": "Báo VietNamNet",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 12:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Vietnamnet",
       "text_archived": false
     },
     {
@@ -302,6 +554,20 @@
       "text_archived": false
     },
     {
+      "key": "nuôi chó mèo ở cần thơ sắp phải khai báo với cấp xã chó mèo đeo vòng cổ nhận diện",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWVsOHdQenY5SlEwQnRHWmpQUEs1akhSSC1pQk42dm9HVm1sV2pRdllCLXFTbGNuWFpnZWxXS2FYQ1hWYnh0blk3ckUxOXdQSWFaQW9BZ1JlTHVLVV81SUlxdkZFb2poMm1zWUM4Yk5WYkoxNTJtUFZWYmQ0UkR1N0ZMaGxfLWJBc3JvdlVxbzFnakkxLU44QV95WnJuQnY0RHpwSndsbUd0ZkpyREpMY29RSHdqWndDQUVJc2hHVnA?oc=5",
+      "tier": "none",
+      "title": "Nuôi chó, mèo ở Cần Thơ sắp phải khai báo với cấp xã, chó mèo đeo vòng cổ nhận diện - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 10:55:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "tp hcm và nam bộ mưa liên tiếp có phải do áp thấp nhiệt đới",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkVxNEVkVkZaVWc0V012Sy1VNE9EX3R6ME1lQmRfWjNCbFRNWXpxYkwwVkZzOHJmU2pzRzdPWFZrZHprN2xvcnNYeHBub0lYZ0p4aS14MFA5UWxpUF9UWDQzS3FnRFZMQWowYUtFYl9BMzhoMER1OEkyVV9qSUhEVFpiMk1TMVV1aGdwVmRuMlgxN3Z4aVNwMGVPSjRhTGtTZmc?oc=5",
       "tier": "none",
@@ -396,6 +662,20 @@
       "pubDate": "Sun, 06 Dec 2026 10:02:00 GMT",
       "relevant": true,
       "first_seen": "2026-12-06T15:02:03.610747+00:00",
+      "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "kết quả xổ số miền bắc hôm nay ngày 6 12 2026 xsmb chủ nhật 6 12",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaC1vSXRlYjU1TnhkUUdDdmktLVRncmpWLWFtNzlGbHRmS2Q4YllVVk9XRW4zbnpyMmNqelRwV3NKc2k3Z3dTSVh1cjdNX1V1U0g3R0V2SUdpV3VyMTRqekdVUk9GWThHOXctQmV2UXVBWWJmMm5DOF9nMVl5LTF3ckQyTVdEQ0FqNVAxWElXZlVZQUM0RlNwT1dQRDQxd1hu?oc=5",
+      "tier": "none",
+      "title": "Kết quả xổ số miền Bắc hôm nay ngày 6/12/2026: XSMB Chủ nhật 6/12 - Báo VietNamNet",
+      "domain": "vietnamnet.vn",
+      "outlet": "Báo VietNamNet",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 10:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
       "source_name": "Vietnamnet",
       "text_archived": false
     },
@@ -610,6 +890,20 @@
       "text_archived": false
     },
     {
+      "key": "kota kinabalu ibu kota sabah malaysia kumparan com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHNjSmwwTWxzYW5KdlZxQ21NRGJZTXkzZ05KV0QySXpiT1JwUV8wVTZwZEVGOUs1SlZXRkI0M0RiSnBLNU9VYU9SY0JVQXZDNEZnTExfLTBQTkc2ejdVZmVOdC1fM01tNnkzMFpOX3pYdFRubkM2WTNua3Z0RnpuSDhMZ0Y4c0hnVVROSVNB0gGWAUFVX3lxTFBzQjluUXA4RXJpdzNUYlRaZVpaQ3NYNTBTRkNwTE5OMkxkNGliSnU2NUUzNXYwbGFPWWJHd19kR3oybW9CNFJWY3piSTUtbVhLQ0loT0kwNTFwSVU4Y2xUX0ltQ0lWaUR2RjZKcVlqblY2N0VUQnJYcW9fbnVBdl9PM3Z0MlN0QWIxWWk0cDlsNDFyQlgwdw?oc=5",
+      "tier": "none",
+      "title": "Kota Kinabalu: Ibu Kota Sabah Malaysia - kumparan.com - kumparan",
+      "domain": "kumparan.com",
+      "outlet": "kumparan",
+      "country": "ID",
+      "pubDate": "Sun, 06 Dec 2026 08:19:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Kumparan",
+      "text_archived": false
+    },
+    {
       "key": "rusia desak as dan nato tarik pasukan dari wilayah eropa tengah timur",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnk4MUx6TzVlbHlLVlJCdjNSa0p6OFFJNkNaLXYybnJKNXNPb25neGdob1JkX3lCZ2s4czZXV1lQdEFFQzFCS0JuTHRiVXM0UG8yaUUwZkJid3NVcFVua3RaR2pJVXBpNUZ3SkNEaDBsV20xd3ViMDAtd1JFMDJDcGc4cVhYdXNIalNJN2gxMkFfaGVUNUtNWmRDMW5sWExrRUlaX3EzNC1LejU0WjZqY0pTSdIBswFBVV95cUxNNnk4MUx6TzVlbHlLVlJCdjNSa0p6OFFJNkNaLXYybnJKNXNPb25neGdob1JkX3lCZ2s4czZXV1lQdEFFQzFCS0JuTHRiVXM0UG8yaUUwZkJid3NVcFVua3RaR2pJVXBpNUZ3SkNEaDBsV20xd3ViMDAtd1JFMDJDcGc4cVhYdXNIalNJN2gxMkFfaGVUNUtNWmRDMW5sWExrRUlaX3EzNC1LejU0WjZqY0pTSQ?oc=5",
       "tier": "none",
@@ -620,6 +914,20 @@
       "pubDate": "Sun, 06 Dec 2026 08:18:21 GMT",
       "relevant": false,
       "first_seen": "2026-12-06T15:02:03.610747+00:00",
+      "source_name": "Antara news",
+      "text_archived": false
+    },
+    {
+      "key": "lavrov moskow tak akan toleransi ukraina masuk nato",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajRxTGppQThadUozczhFWV8tOHpCTDBJMTVxV2hlbzQzcEtZSzhHU3JqQXBHbzFjWk9OSW0yRGhJZEM5Si1MS0JVWE8yb0VTeVdBbDZ2Tm1rcXpYNTJIdmJhRENfd0c4UE9uWjZZWFdpSFktOE5Bc0F5NTlpT1NXNmFyb0l1a01HZ3pUeThNTV81UFU3bjE1MkYzd9IBmwFBVV95cUxNajRxTGppQThadUozczhFWV8tOHpCTDBJMTVxV2hlbzQzcEtZSzhHU3JqQXBHbzFjWk9OSW0yRGhJZEM5Si1MS0JVWE8yb0VTeVdBbDZ2Tm1rcXpYNTJIdmJhRENfd0c4UE9uWjZZWFdpSFktOE5Bc0F5NTlpT1NXNmFyb0l1a01HZ3pUeThNTV81UFU3bjE1MkYzdw?oc=5",
+      "tier": "none",
+      "title": "Lavrov: Moskow tak akan toleransi Ukraina masuk NATO - ANTARA News",
+      "domain": "antaranews.com",
+      "outlet": "ANTARA News",
+      "country": "ID",
+      "pubDate": "Sun, 06 Dec 2026 08:11:19 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
       "source_name": "Antara news",
       "text_archived": false
     },
@@ -635,6 +943,20 @@
       "relevant": true,
       "first_seen": "2026-12-06T15:02:03.610747+00:00",
       "source_name": "Bao Phap Luat",
+      "text_archived": false
+    },
+    {
+      "key": "collision course china vessel menaces pcg ship",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMkZhMzZGeUx3TXhFV2ZvUlAtcDlwRG5JcHNwcWpkcUR1a25PTGd2N1FYemFWb1dLSEZ0dDBDRko4czFXZ0luWmpSdkE2T09oUGd3al82QWl0SGhWamx2WWFjbmgtMWZIMXNnLTYxb01PcEY4Wk10XzJpd3k2RFBraEFYX0liSWVPdHB2bE50eGw3OHZjWmc?oc=5",
+      "tier": "actor",
+      "title": "Collision course! China vessel menaces PCG ship - Manila Bulletin",
+      "domain": "mb.com.ph",
+      "outlet": "Manila Bulletin",
+      "country": "PH",
+      "pubDate": "Sun, 06 Dec 2026 07:53:00 GMT",
+      "relevant": true,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Manila Bullentin",
       "text_archived": false
     },
     {
@@ -708,6 +1030,34 @@
       "text_archived": false
     },
     {
+      "key": "tân tạo khởi công trường tiểu học 40 phòng học công viên rộng gần 2 3ha",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWlNNlN5Y1gxcWdjR2trRUNHM1liSHlSOVo4RjB3RjhJVWdiSFZVTHlaOGN6T3F5RF9jeGN4UElYMWloV0hMZDNNdXhEWTcwSDdTbVliUUZrcjZGb0NDWks1NTUyTnZuZVZZcXJHRzNxVDBIYWlWcGxjRF9LS0FWbXlNeUNxNFhSOFNMR01CUkRpMFZCMV80djlQRUMyaEZ3aktEcVZld0pBRFVpTlAyeVln?oc=5",
+      "tier": "none",
+      "title": "Tân Tạo khởi công trường tiểu học 40 phòng học, công viên rộng gần 2,3ha - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 07:23:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
+      "key": "yên bài khởi công 2 dự án hạ tầng phục vụ người dân miền núi",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFlqTTM4eGtVU0FHWng5RTdFQUlqWkFGcHBkWjhJVUYzXzNEMFNITHEtcVVDMlNLZUVJWEE0d3ZFQzFRMUtPSVh5MEprcm52QWV4NlFuc0k1S0wwdm50WFJjODR5VmVsZnFrbHBWLVpQX0JPWllTS1hLN0JoOC1CWDV2UENaaTdXWDVYUy1vVlJVXzJiaHV1RWpaaw?oc=5",
+      "tier": "none",
+      "title": "Yên Bài khởi công 2 dự án hạ tầng phục vụ người dân miền núi - Báo VietNamNet",
+      "domain": "vietnamnet.vn",
+      "outlet": "Báo VietNamNet",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 07:20:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
       "key": "tin tức về chuyển nhượng 6 12 mu ký zabarnyi barca lấy lisandro",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3JKRG1IRzJxMmxwY3lSMTRvRkh5ZzNnS3QyRlNpc0NKTzE2Z1Q1R3FPUkR3NE1MTmFheGJ0eE9FOVpBMF9GTFVpS0cza21BNnpIVkJLNEtTOEJpai00dzZIS2Fad1JyR3NRMnRZUFhfY0gyUmdoRnN4VkRUUjYyUElfLXN5RUJMZjRMd21iYkd4dUpGNHNlSEtydmQ4Qjg?oc=5",
       "tier": "none",
@@ -719,6 +1069,20 @@
       "relevant": false,
       "first_seen": "2026-12-06T15:02:03.610747+00:00",
       "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "62 orang tewas amnesty desak nigeria usut serangan maut di plateau",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcnZtQ2JFTUlyckg3czZfcUZlMFdYMWgyaGtYWFpFRmpJdUFtMzFnOG5HcGhaaDNaOVRfRGZYV0ZDM1BvUVVORllvZWk5YTU4cVR0bFloOG5HVHFWdkkyek5Nd1p6YTdWdk1RMExBNFRmbkNxVFItT21nczN3aWc2aFJOcFNKMnFwVUhDc3ZOOG5CbS04RzRaMWJ1c0RIaXJxOFhreTRMbDEzV0NoMG9z0gGvAUFVX3lxTE5ydm1DYkVNSXJySDdzNl9xRmUwV1gxaDJoa1hYWkVGakl1QW0zMWc4bkdwaFpoM1o5VF9EZlhXRkMzUG9RVU5GWW9laTlhNThxVHRsWWg4bkdUcVZ2STJ6Tk13WnphN1Z2TVEwTEE0VGZuQ3FUUi1PbWdzM3dpZzZoUk5wU0oycXBVSENzdk44bkJtLThHNFoxYnVzREhpcnE4WGt5NExsMTNXQ2gwb3M?oc=5",
+      "tier": "none",
+      "title": "62 orang tewas, Amnesty desak Nigeria usut serangan maut di Plateau - ANTARA News",
+      "domain": "antaranews.com",
+      "outlet": "ANTARA News",
+      "country": "ID",
+      "pubDate": "Sun, 06 Dec 2026 07:00:58 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Antara news",
       "text_archived": false
     },
     {
@@ -1198,6 +1562,20 @@
       "text_archived": false
     },
     {
+      "key": "mu thắng coventry 3 điểm trong màn kịch hỗn loạn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRVODFqamxraDZIUkxvVGctYW9pRUFTdmZfc2V6QUYwUWIyVndBTnBNME9zMUdKOU5LUnlCZFVnQjJTTXFCV0pkN0kzc1k5dFVtOUdQU3B1MmlsWVJEU1VZanhRLWQ5QS12WlhJOWJDX3l2UnJfdTYyUXhCY2lkVVFVNDBvRXM?oc=5",
+      "tier": "none",
+      "title": "MU thắng Coventry: 3 điểm trong màn kịch hỗn loạn - Báo VietNamNet",
+      "domain": "vietnamnet.vn",
+      "outlet": "Báo VietNamNet",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 04:54:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
       "key": "hủy thông báo tạm hoãn xuất cảnh đối với cụ bà 82 tuổi nợ 261 nghìn thuế",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbEJPQWdNRnVMYVQ3dnJUN2dEellIeDJodlpiZGZGVFJoOFBYTS1EY0ExaFNXQnRzakNWaHYzYi1SR3l3LXhVdVJNcW5QUUFiNk1TcTF2VTNRekdsa3JicG5keGMzY2Y2ZlJsa2luM2Y1OWd6ZWhvdHVJSTc0LWtSZ0pFbDJoN01zOWItV0tMMFg2bEU?oc=5",
       "tier": "none",
@@ -1408,6 +1786,20 @@
       "text_archived": false
     },
     {
+      "key": "quốc lộ 54 qua vĩnh long sắp được nâng cấp mở rộng",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbzhsYU55eGpsOEx5ZFByQjU5R3Q5eHd5Y1FTWktvWG96blJjRGJudWFUZHNNaGhSSXdPUlVCcERVOEJ3YmJOZU9ub19HcWtGdzBuMjUtMGZfVUVPb2xMbDVyd1p5bnN1MzgyaVZvMmZDOUw3QUx3eHY3N09kemdXcWlRWDdhWm1YMmVNUkpUWk5HYXlCTnc?oc=5",
+      "tier": "none",
+      "title": "Quốc lộ 54 qua Vĩnh Long sắp được nâng cấp, mở rộng - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Sun, 06 Dec 2026 03:43:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "tạm giữ 12 người trong vụ hỗn chiến khiến nam sinh tử vong ở khánh hòa",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTWJRLThjYjUyQmx6dVh6NlQtLUY0WjdJUklUbG9pamVxcVJ0dG84TjBNZV80akhlUTN4Ti1nd1owQTNuaXh0RnV5NGR1X0xnUG8tU0lJOEdpNXdKT1F2eGNVaTVxUEFOS18wSDlDWktVbzQ4b3RwbWN2RGlaZkRPbmlyNGlaNnhLNDk3ejBhR2hIV1BqZDBwQXVSX2dEVk0?oc=5",
       "tier": "none",
@@ -1447,6 +1839,20 @@
       "relevant": false,
       "first_seen": "2026-12-06T05:21:43.744335+00:00",
       "source_name": "An Ninh Thu Do",
+      "text_archived": false
+    },
+    {
+      "key": "banat",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5hYUJWZEtIdVl3Qi0zY2s5VUJyR0ZITWJpNTIwbkswdlR0UkVQRFBOMnRzR0ZHdTVrZl9KYXM5WGcwdzN50gFLQVVfeXFMTnc3OFhTdjhvYm9WcjFJdWFMZm42U0Jfb1VFbllJNmFoal9NU3dhUm5EUVlHaFk5TVR3Y1dzanZ0OEd6UWNLUmJMLTdV?oc=5",
+      "tier": "none",
+      "title": "Banat - Philstar.com",
+      "domain": "philstar.com",
+      "outlet": "Philstar.com",
+      "country": "PH",
+      "pubDate": "Sun, 06 Dec 2026 03:17:46 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Philstar",
       "text_archived": false
     },
     {
@@ -1982,6 +2388,20 @@
       "text_archived": false
     },
     {
+      "key": "old allies new terms why the philippines is caught between trump and china",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdGJDWUdUTXg3OHFtcGtwNWExSGpqMTZjb0NOWEpHUVFDbTBCREw4UDRMSXFtTGtaX0xRVE5yanQ1bzhYVmxMaU0xUDlhaXhYdmlSeVBxdTBxOGlnNGw1YVRISUlRTFFiS0VUWGNQMVZadEd4UHJ6cGNsT3FNV0gzcER5UURNejdGTkEtU2VKMFp5UFZPcmhwRDZGRTFaem1oQklpaXhLQmFWX0dkYmF4Z3ViVmdLSHVMc1RyNnpQbzB4bnVVelFpckVicUzSAcwBQVVfeXFMUFZKU0hGRVBmOVBwYkEzYlYxZ3Q0OVE3NFZucFJpU0tYb2lTR2U5MXo3X2M1RGt4ekl3X3UxbXdoMUZWckV2SkQ1X0JkTmZ1X1Nvd1lqWVR5a0p2R0xCZDlaY1gtdEdJTXFxa2dvS0Q3b2ExYXNVUjFxOERJVGcxX2xxNUpZVDAwQUlGS21VM3BibnYtc0lMWEhzdDVoTExITzJ5LW5WUlg4QktnNmdpbjlGcE9YeVpjUnNKUHZQMTJHN1NmTm9iUTg2ZDUw?oc=5",
+      "tier": "none",
+      "title": "Old allies, new terms: why the Philippines is caught between Trump and China - South China Morning Post",
+      "domain": "scmp.com",
+      "outlet": "South China Morning Post",
+      "country": "CN",
+      "pubDate": "Sat, 05 Dec 2026 22:00:16 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "SCMP",
+      "text_archived": false
+    },
+    {
       "key": "word war in a lull but water cannon attacks are back",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLUJqNU9lSmxRX01lZGxVeGJPRWpCZ2pFUTJiWUlsMHUxOXZ4eEtwQjhFYm1JbDR3WGp1Ry1mZzhkRlVjd0ZJT3ZmWUxhOTI3TzY0azhsdlB5XzdqdmdaQVFSUFVNYkdGeUhKbk1jZFlxOTRBVU1aMmVuNUd0Mlpjcm5CZU1MbUdGTDFBSXVR?oc=5",
       "tier": "actor",
@@ -2430,6 +2850,20 @@
       "text_archived": false
     },
     {
+      "key": "phường tân mỹ tổ chức lễ hội suốt 2 tháng doanh thu trải nghiệm dành chăm lo người dân khó khăn dịp tết",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY2pfdFZBZzVYY09Ed25lOTBsamFyekJLVkpZRFJIbWppV3NWWGJzZUhaUUxvdUhYSktBc3V4Uk5TZWo5d1VXOGRUTzVwVnBPOUtLNGlCM1B2SkZkR19PVDVZYThJTlNtejJCOHFWcEMzbmpyZy12Zm5MTU8yeDZCeFNfanJxYTZNNjRPVFhOMlNUaUxMWkhLTFFPWWdvM1ZnRDdHWUNRRWVLcV9fY0lrNFpWVXVFVVdsMVhZS2RJSXE3UDNmWTRlbUxyeWttVEtvYXhsMEhnOVFTUjBQV0E?oc=5",
+      "tier": "none",
+      "title": "Phường Tân Mỹ tổ chức lễ hội suốt 2 tháng, doanh thu trải nghiệm dành chăm lo người dân khó khăn dịp Tết - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Sat, 05 Dec 2026 14:13:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "china s interest in trimaran warships deepens as satellite spots new vessel",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMmgxd3pHY0lpc29sUkZDWmkyQVhlcTYxTDU4SHRxMHFfWkpXZVAzQzVucDRnajk4WlEyYU1YcEFOYUYyWXFyNUNBMy1TUmIteGMzTlpMdlBIVTJSRDFtNWJMRUNLUmFpZEdUNlRFZ3U5ZjEzZEtxcDRXYUxndjNHWEtzelNTZnRYbWFyYU5IblBxa2lzTjJ3ckhNOHJqSnY0VjhaX0MxaWk1U2ZvRDNhZThVczNqTWVSalZ2eFc2S2Z1R1XSAcMBQVVfeXFMUF9PSElWNWsweDVTWWJ4QVRMOHpfVnRWTDNjUmJCNWtucklHV2FzUFU0akl3MnN4cl84RU4tQjNQYi0ta0I1cDZWR2RtQmViT1dyUVE1SGlYcjVraTY1cXVLc21pUERPOHcwdHhfLUhNMXRkbzdxdHVEbWk2S1R2MTgyZVltU05qdjJSaVBqVWk1VnAwbDVyX01fYlJVaGUzeUo1UEtrOHpmOFJNdXdoblpMY051ZU5tYzB2blRkRlFZeUpj?oc=5",
       "tier": "none",
@@ -2496,6 +2930,20 @@
       "pubDate": "Sat, 05 Dec 2026 13:41:33 GMT",
       "relevant": false,
       "first_seen": "2026-12-05T23:43:16.844759+00:00",
+      "source_name": "Antara news",
+      "text_archived": false
+    },
+    {
+      "key": "polisi prancis kerahkan 650 personel amankan jamuan makan di vannes",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMUZiUTdpSU0yakxQcEZ1cGhyWDlaVEpMQUw2M21NYXNydWRzMklnUWh3eE5SUUN2WUNIWk9NUE9IODV5S1Z6ZnY4U1FOaUlDREI1eXMtV01UUDM4MWRQODFWTGZUZWc4cUhSX0ZLb2VOMFR3b1p0dmlaT2lZaHFGWDE1MEFGVm9KNGJjWWJ1NFNyVzBrc1BUUkk4bThOV2ozUUlnMlhEVXFjU2FXUUhHNA?oc=5",
+      "tier": "none",
+      "title": "Polisi Prancis kerahkan 650 personel amankan jamuan makan di Vannes - ANTARA News",
+      "domain": "antaranews.com",
+      "outlet": "ANTARA News",
+      "country": "ID",
+      "pubDate": "Sat, 05 Dec 2026 13:39:29 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
       "source_name": "Antara news",
       "text_archived": false
     },
@@ -3172,6 +3620,20 @@
       "text_archived": false
     },
     {
+      "key": "vĩnh long công bố tình huống khẩn cấp thiên tai do xâm nhập mặn tại 5 xã phường",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzZjOGNMcTZja2U5WnpiTGdQQzhyaWlDcEUzM2JmbXlBeEtaTGhPOEdIMl9uc1VXcEdSb3VaVElRSjRwMjJ4clRGVVlNRmkyN0VrbHppTnp5bGEzNWpWVEJIVS1pNVJGWDZqb3ducFM1eWpGTExISFRvc0xYRURfekxWZTFfRkd3ZS1NdXZrMVZUTHFNaWdmMTZZVVA0U0cxTnJjTWgyRTd0Q3o2SW1pQUNwbEhrNGNMM3ptU3Vn?oc=5",
+      "tier": "none",
+      "title": "Vĩnh Long công bố tình huống khẩn cấp thiên tai do xâm nhập mặn tại 5 xã, phường - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Sat, 05 Dec 2026 09:23:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "cae archives",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03U29DcWUxTnV6WkxmdkFJd0d3SFlhRy16eHZ5ZEJmS2NrTVlYQnR0ZklyaFhBM2Z4OGJfLUdOOXVnWUt5MHhWTkRfcFVUYm1MRW9wR0pXTG8?oc=5",
       "tier": "index",
@@ -3603,6 +4065,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T15:02:16.316398+00:00",
       "source_name": "Antara news",
+      "text_archived": false
+    },
+    {
+      "key": "phân luồng giao thông phục vụ chương trình nghệ thuật chính luận đặc biệt lời thề non sông",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZzU0Mk9kU25ITXk1YmZReElkaEhLZ1lXVjk5dWxmbmRGQkJiaUFjWHJYaUFvZVhmTXlRQ2taOVFtZHdXbGNndnNIRHB3U2dKQloxeXhoNnJscFlmdklmLWEyMkhCSlkxWVhoRUhSd2lPemRFankwaTVTNkFXOWZNX3RocWtEMDhhbHFqSVhONWtMc3JCODZCMWdlc0hCV3NoVDg4cFQyWEJNRUhwclF4UTBJX2pIbThCUnNSTmQ5bHhOcVFaX1JMSQ?oc=5",
+      "tier": "none",
+      "title": "Phân luồng giao thông phục vụ Chương trình nghệ thuật chính luận đặc biệt “Lời thề non sông” - Báo Điện tử An ninh Thủ đô",
+      "domain": "anninhthudo.vn",
+      "outlet": "Báo Điện tử An ninh Thủ đô",
+      "country": "VN",
+      "pubDate": "Sat, 05 Dec 2026 05:33:02 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "An Ninh Thu Do",
       "text_archived": false
     },
     {
@@ -4278,6 +4754,20 @@
       "text_archived": false
     },
     {
+      "key": "thousands of lights illuminate bondi beach attack site for first anniversary",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlNoLXRoZ0kxd3JjTGRWZFZhWkVrUk9GLW85VGJqSzlKcmI2azQ2R3EzeGJ3bW56eGk3SzkzdHlaOVdjcmlHOUh4cDZhX0tZOW05Q1JTSmtnTVVkdVJ6bkVCbXRZOWhmVllLV0dpaEFyMEk5MVhxRll5WGtKVFpNaThpUUpLNmFIemNoMWh5VnJERlY4OWJ6dFk1R2JSSFBaRjFLZ19Nb2cwNllRRWVXa3YxamkyQ25vaDlxUXlZUmpIUQ?oc=5",
+      "tier": "none",
+      "title": "Thousands of lights illuminate Bondi Beach attack site for first anniversary - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Fri, 04 Dec 2026 18:17:49 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "va reports billing backlog of more than 11 million community care claims",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGtYRU5tVXZqdDJGM0gwUnd4S3c2UEhLVnNfbEpHZC1uMjlVTlBHUGNGUE9SVXBRZnhlbDFPNFZkQWpwN0FWc0hsWHQtMDZNYmFkeUhma0gyY1YwRmlScFVIbUxKLUpzVDhBUG9wYUg0cTlpd0xFSXc5LUtwZlZQeGF2LXpHNjlocDAwODNFV1FOWDh0bkljZVB4bzcwN1NoT2RfQmFRdTVuQWxmMjhqYzJud3ZmNXZiQ3pzOV90Ui0?oc=5",
       "tier": "none",
@@ -4572,6 +5062,20 @@
       "text_archived": false
     },
     {
+      "key": "coetze reclaims 50m backstroke world record as us freestyle teams dominate in beijing",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeklKd3pBcVEwT1lWOFF6SHdBSEJPREdpdmYxbmVvZDFLOWFjNHVYMnUxTDNpZEtqbVhjdkVMRTlVZ0xzS2o0bnFCdXotbnh4ckU3THVpM1FfREtsLXJtcUNQbDBRZF9GTnVHRWVkY2pZV2tqd2tSZF9rVEN1czdCUFl5TlY1YVl4Um1OUTM4MG1LNTEwOFA4MHBqVzB1T2o5T0daVlBpTWtXckpfdTBzX2VuMGlPMVNKTUEta0RtcFcwcFhlclE?oc=5",
+      "tier": "none",
+      "title": "Coetze reclaims 50m backstroke world record as US freestyle teams dominate in Beijing - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Fri, 04 Dec 2026 15:17:29 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "laporan soroti hak atas pembangunan serukan kerja sama global",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmRaSFdvWEFoZmU0Rzk0UWEtMmozT2VSZEdDcGN1VzhiWEZKN1RpTWFBejd3WUZVTnZuN1NfRHh5V3NqYjlHSUhoNFZDLXdxeGR0ckRVb0VrV1pJRGo3T21GLWRQSTdTUHRnQU5EWHpaNzhNT3JVNHE4YnJ3bHRBZ2lmSE1Jc3FNZ0FDdHVNY2ZRM2hoTkQ5TGFPRkFHc1hRcGE4b3ZGQ27SAagBQVVfeXFMT25kWkhXb1hBaGZlNEc5NFFhLTJqM09lUmRHQ3BjdVc4YlhGSjdUaU1hQXo3d1lGVU52bjdTX0R4eVdzamI5R0lIaDRWQy13cXhkdHJEVW9Fa1daSURqN09tRi1kUEk3U1B0Z0FORFh6Wjc4TU9yVTRxOGJyd2x0QWdpZkhNSXNxTWdBQ3R1TWNmUTNoaE5EOUxhT0ZBR3NYUXBhOG92RkNu?oc=5",
       "tier": "none",
@@ -4639,6 +5143,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T15:02:16.316398+00:00",
       "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "philippines duterte takes the stand in politicised impeachment trial",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNlM4SkFGQmdTVHFnaE9EUzVYQlRYMTdmSEtXVExJcEU5bk1wbjZkUHc1dzBhYXZnVXE3ZkNGZmtIMmh6LWZQNG82bjFuSWdVNlJsdUVJNU9WR2lYRHpoMDdsZVQwQkdBRHZXdkhSc3V2MFVUNTZlc2ZQRU04MTlsYjc1ZGRWY1NxNlV5SVVHcXg5VlJMX1FXOXFNOUhVMWJhY1F2ZmlBZ1JvV1NkTWJhU0lLMjFucjNVWGF1SWR3?oc=5",
+      "tier": "none",
+      "title": "Philippines' Duterte takes the stand in 'politicised' impeachment trial - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Fri, 04 Dec 2026 14:48:31 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -4821,6 +5339,20 @@
       "relevant": false,
       "first_seen": "2026-12-06T15:02:03.610747+00:00",
       "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
+      "key": "victims killed in broad daylight ex united nations official tells rodrigo duterte icc trial",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTTNzdlRlMkhsNHAtWEpNeS03MFlpZFVOdEs2TDVfckwxRkQwYnpvY04tU202Q2l4anN6NkpJYTNlYWlrOUc5dzRDMlpzZVh6NHFmWjJYVzR6andPUENmTHY0UERJWVhsRjduM0Q3SnVkTzlrX2pqM0RGYzBicWFnaWdJRkEySmRONGFpbW1TNExrV0czdjloLVY4WDJJWTN3eTZLYTlXTVl3ZWtyeDJHOEY3cGozOUVzQUlaVmtHVEpLV3YzSlR3YWF1Q1ZveW1Gclg1V2tmX2FveDhzTWNZQjE2MkJJR3V1RXRabzdCWURBdw?oc=5",
+      "tier": "none",
+      "title": "Victims killed 'in broad daylight': ex-United Nations official tells Rodrigo Duterte ICC trial - The Star",
+      "domain": "thestar.com.my",
+      "outlet": "The Star",
+      "country": "MY",
+      "pubDate": "Fri, 04 Dec 2026 13:44:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "The Star (Malaysia)",
       "text_archived": false
     },
     {
@@ -5482,6 +6014,20 @@
       "text_archived": false
     },
     {
+      "key": "india s tvs motor to invest over 50 million to double indonesia capacity",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDgxdGx0RHNIekR5cDVtRlVRVlk1TWd4aXlMMG9xUEZEWWpURFRGV050VEs5SWR5RGpNOFdaYnRySnJ5SVJJQmNMWlh2LUZxdUpuZEVMcGZZN3hDSmppZ1hjaHA0RVQxSnFTbFc5cEM2WFRMV3JDUEFLMkhMTGZndE5oNld1LUlYbHJCWnNEQ2llSFotaGo5OXd1RWU2V1NfbG5ySWtTYThwYkxSMTlSYWpLNA?oc=5",
+      "tier": "none",
+      "title": "India's TVS Motor to invest over $50 million to double Indonesia capacity - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Fri, 04 Dec 2026 09:51:46 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "hình ảnh dấu tích nghi sinh vật biển cổ đại vừa được phát hiện",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNam9UZWhQM2Uyc1V6ZXNvaWZ6dW9nREJ5cVNHMzRXOXYtV3U1Sk9HZk40QnhGNEM5UlU2Wkp2TmhxcWswVGFMbzNEejU1cUVMRzRmMlZRSWlDMkgyczhVWFZ3c3hlamJrUkI5azE2cWhrSXMxTFB0WDF1SldMd2dqN0tRWjBraUpvQmEta21ySDdOcXpiZVg2LUZJMUx4a2Uw?oc=5",
       "tier": "none",
@@ -5538,6 +6084,20 @@
       "text_archived": false
     },
     {
+      "key": "philippines vp sara duterte s supporters stage isabela motorcade as she testifies",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSDdicTZlajBMMmZSdHJMWXZDUV9ndEtOY3ljQjZsTTgxT2VqZ0oxd2xvUjdHSHMxTVhTOEk0WmtpVlNKcnpMU1FJMVNGcks2V29tWlItRVJzcVpfNDItRGtydTFxU0pKVTVTVFcxNU1jeEg1QTg1c3VmSTdOWEFiNE9QMllDdEhTRVlNOEtqWUhJXzFBUVJJRjFUSnpLT05IaWphMnlpdE9uUHNadklKd3Y4WlNJN0x4YlRSdjF5OE00ZTIzNC1Sdk1ENjlVTm5DNk9QQ3Z4LTZoVHUtOTNv?oc=5",
+      "tier": "none",
+      "title": "Philippines VP Sara Duterte's supporters stage Isabela motorcade as she testifies - The Star",
+      "domain": "thestar.com.my",
+      "outlet": "The Star",
+      "country": "MY",
+      "pubDate": "Fri, 04 Dec 2026 09:31:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "The Star (Malaysia)",
+      "text_archived": false
+    },
+    {
       "key": "changing the narrative on asean energy transition",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUzd1bjV6OEtFRUVWOGJBRTdlak9zNDQxWTVwVnZrT0tUU1RGZGM4WE1DLVBiLW9kS3JmaHhRSkJYTkJxdllKR1M0YTNXMTdfejc4WFZsTDVZUWNtSXFMNzVsV2d6SUNDalY3NTZSalJMLV84MlRwdXc5eDdDS1h1NFhPekNIU1V1aG5tWXhEb2FqYUVCLThnYWl1Y3dkMUZL?oc=5",
       "tier": "none",
@@ -5549,6 +6109,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T23:43:16.844759+00:00",
       "source_name": "The Jakarta Post",
+      "text_archived": false
+    },
+    {
+      "key": "tháng 12 này ban thường vụ thành ủy đà nẵng sẽ thực hiện một đợt sắp xếp đội ngũ cán bộ",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZFMtR3BiWU9BOWRWVUxieENwWFFXNksyZi1ESWE3dUJNQTUxMHFheHQtX3Y5Vk40SVpEbXNGeHhjLURSUGFRWXNRNVdITzlrakVhbldrN1hUc2ktYXhEVkp0akNKSHZwNXhZY3A4UWZ0XzZodDRxcFdMUFp3cUhmOFRhUlJnT29PeVF6RWxHcVRFMVBaalJjOFQwOWZsaXlTNENMXy1lQnA3Tjk5aERMa3BDUHpiQzU1bi1Gb3ZQZkRfaFFYb2c0OA?oc=5",
+      "tier": "none",
+      "title": "Tháng 12 này, Ban Thường vụ Thành ủy Đà Nẵng sẽ thực hiện một đợt sắp xếp đội ngũ cán bộ - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Fri, 04 Dec 2026 09:23:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
       "text_archived": false
     },
     {
@@ -5647,6 +6221,34 @@
       "relevant": false,
       "first_seen": "2026-12-04T12:30:33.976340+00:00",
       "source_name": "Antara news",
+      "text_archived": false
+    },
+    {
+      "key": "sara duterte defends wealth decries allies persecution at impeachment trial",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPakpEaHNHakNGY2lzZ2FfOVFhUE41REk5a0RnanFtVzZkVGFmMGdlb1diQVpXa0ZnblA3YzJKZlZJY1lnR1FQOTh3Z0kySkxVd1RHaXRmZXVqR0hyQkRKNy0tZ3BwT1BrSWJ3S1V3ejdKdGN1WkxjdkdJTHhCb1c0UmpCVWlLMkZJNXZEUWFRd0ZNSVJ4aXVyYmlPT0xUSm9oQ3ZxalJPNXlGSnk4dEUwN1VoekF0SkRSakZaTWRMQUFOSkMtUUVzMU5wV2U2M2NMNi1wWXVmWndnRExDTWl3aw?oc=5",
+      "tier": "none",
+      "title": "Sara Duterte defends wealth, decries allies' 'persecution' at impeachment trial - The Star",
+      "domain": "thestar.com.my",
+      "outlet": "The Star",
+      "country": "MY",
+      "pubDate": "Fri, 04 Dec 2026 08:25:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "The Star (Malaysia)",
+      "text_archived": false
+    },
+    {
+      "key": "rô bốt chữa cháy xử lý hiệu quả đám cháy kho lạnh",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNTRSblh6ekx1Wm94U1F1QVRfMkFjVVRxak14WG5GNVdSN2M4Y1RybThuemxTeHB1WUd1S2Fjb1ZhVUpjN29TZkpMN2F6SWNnU2F1enlkSDRoeGZQQm1GWmIzcTRnTS1tbmVYZjlZbHZWOS1XbThkQ1JhY0lkWHdFS3h4VFlhMmNNdHlaQ3FPTzBUQQ?oc=5",
+      "tier": "none",
+      "title": "Rô bốt chữa cháy xử lý hiệu quả đám cháy kho lạnh - Báo Điện tử An ninh Thủ đô",
+      "domain": "anninhthudo.vn",
+      "outlet": "Báo Điện tử An ninh Thủ đô",
+      "country": "VN",
+      "pubDate": "Fri, 04 Dec 2026 08:22:17 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "An Ninh Thu Do",
       "text_archived": false
     },
     {
@@ -5790,6 +6392,20 @@
       "text_archived": false
     },
     {
+      "key": "over 3 000 protesters gather near philippine senate as sara duterte testifies at impeachment trial",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWGJ5NEtRMzRHVlFmVHNXVUNTMUFkaFNiUHFwYXh3TmVBWlhMSGJuYW85R0doN1l1MmJWMWUwZ0QxbTVSS1VWS0JRenUtUGVNVEctVTAxY2tSVEdBZVFfSnV2dy1iLWtmVWZ0WUxJNlFJaGswR0U2YkM2enloaHVpSlI1b3NGY04wS3FwRHM5S2NTdTZFZ2VVdGFCSEhYLVZxY0N1bEhpU3NBRGNEc0dRWnQ1dllaemM3M3dlcFVyY3pKblVkV0M2WUtTcHBMU05KaG96cVc0eUgyMUpjYVpfZW16Q1lWMTh1U1lGSHpIVzZkUQ?oc=5",
+      "tier": "none",
+      "title": "Over 3,000 protesters gather near Philippine Senate as Sara Duterte testifies at impeachment trial - The Star",
+      "domain": "thestar.com.my",
+      "outlet": "The Star",
+      "country": "MY",
+      "pubDate": "Fri, 04 Dec 2026 06:18:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "The Star (Malaysia)",
+      "text_archived": false
+    },
+    {
       "key": "south korea seeks unesco taekwondo listing after north korea wins recognition",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRjdCZExUcjJuSS0zMXRkNnNDV194TGlEdmthc0tTY2Uwb3hVdWNTWmRTWVBpbTRIX2FFQ0hHOXhSYXJ5YVFGQlpZQWhCSlRkQmVWSGlFZ1Jac1k0d2k3aDZpYk9kbHQ3SGh5WXBLUUNIUUh4MHduX1Rmb0hta1JDemdBMFBZR0F5NFkwQ05Nb0FhbkJrdGlTLW1QWEpRVDlHTlhWNHVXS0lvQTJnWElFaEpWNFBBcnU3QzhWeVp4d2hIOEtEa29meVUyT0c?oc=5",
       "tier": "none",
@@ -5829,6 +6445,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T23:43:16.844759+00:00",
       "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "cháu bé 13 tuổi bị thương nặng sau tiếng nổ lớn ở căn nhà trên rẫy",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWnRacUtwZUU0VFVDZjhUbVFPRi1QUHdrLXlvMHNRbGVmLWhGekhsaHpqQlVaRDFtMFRkX3RfbndJRmFJZmJLNlhEX2hLSFJYdk9sRjZ6MlFCeUs3blFJU1k4QjVDR2Z3dUtLSVV6RXRUdS1ta25FZnVmT245UUdvcDVfMzNZZFhaQXRRd0drTW41N1IzNS1QN2NaV2pCdldoa09ieXI5RVpTS3JZ?oc=5",
+      "tier": "none",
+      "title": "Cháu bé 13 tuổi bị thương nặng sau tiếng nổ lớn ở căn nhà trên rẫy - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Fri, 04 Dec 2026 05:44:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
       "text_archived": false
     },
     {
@@ -5941,6 +6571,20 @@
       "relevant": false,
       "first_seen": "2026-12-04T12:30:33.976340+00:00",
       "source_name": "Kumparan",
+      "text_archived": false
+    },
+    {
+      "key": "hong kong court finds three guilty of model s gruesome murder",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NfSENienlzQ282RVBCekY3bktMSEJYSEstai1sZ09ENnJYS09zSHBzYXR0enRuLTIwQXZGclBHSWIyTnJtN0VEQjdEOUJYY1JSVzhGaHh6NVdwR3NrTWhVUU9FTEVpMHJUMS1rZGZZeWhQS0stWG93MHVSOFNSN2VXLWJrQkRCckw3bEpaci12UTlkZzNqYThRaG56WjI1TkhnenZqbUw?oc=5",
+      "tier": "none",
+      "title": "Hong Kong court finds three guilty of model's gruesome murder - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Fri, 04 Dec 2026 04:56:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -6794,6 +7438,20 @@
       "pubDate": "Thu, 03 Dec 2026 19:00:00 GMT",
       "relevant": false,
       "first_seen": "2026-12-06T05:21:43.744335+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
+      "key": "vatican panel faults catholic church for gaslighting abuse victims",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXkzRTZGWHoxeWctNE03RE9BcFBwVlBjY2NBQzdZaEpPbGpXTEtpRjVQWThTMk80MDBHSjB0ZG5LbXZFN1ZmY3hxM0psSzFZdHNEdXZjSHVvUVRDbjZLc3ROX1JGOGJvUXpfSVhTN25mZmhvWHpWX0V5MmswVGRPSlplZ1AwNXhGNzFZNWgta0xjNGhsdmRSUGxOaG1NMEd2MUFveVUwdDdheHRaRnNGOHNpdjNvTUdN?oc=5",
+      "tier": "none",
+      "title": "Vatican panel faults Catholic Church for 'gaslighting' abuse victims - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Thu, 03 Dec 2026 18:53:51 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
       "source_name": "Reuters",
       "text_archived": false
     },
@@ -8114,6 +8772,20 @@
       "text_archived": false
     },
     {
+      "key": "tạm giữ tài xế tông ngã csgt ở nha trang rồi bỏ chạy",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODhQUnBzOFA3aURlT3VGWVdldV9nQnp1SDR1ckFGSXlsNzdyb21VTXc0LXFWQmRZcDA1NVVGV210aUhGMkJPdWd4MFktUnluVXgyMHRES0hPamJFZ3ZkTUNhZ1RNMVF4d2UzYTR2VjhpX2FEQndNQzZ2WTVGcVBha3BOZGFpUDMzTGNMejEyT3o?oc=5",
+      "tier": "none",
+      "title": "Tạm giữ tài xế tông ngã CSGT ở Nha Trang rồi bỏ chạy - Báo VietNamNet",
+      "domain": "vietnamnet.vn",
+      "outlet": "Báo VietNamNet",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 13:20:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
       "key": "歐盟初步認定meta違反數位服務法未有效防堵詐騙廣告 國際",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2ZlN2ZXNIOFp3UWN0Njc1N0w3ckxtTDVFSWZXWWNlT1pGelNmQ3Y5clBMbHJIYTRsY2p3ZTZoZ2VRSG51S3NLd1FXMTd5SFRvdjRaR2VlU2hYWlVGemZB?oc=5",
       "tier": "none",
@@ -8153,6 +8825,20 @@
       "relevant": false,
       "first_seen": "2026-12-03T19:14:24.017142+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "bangladesh s hasina to keep return date secret to avoid sabotage aide says",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXZsMExFRzBYd2otb3ZWT2ZtSk1qLVlrVVZWZmkwYTFFS0VpMkhFX2JNMmlwSnVwdktlT3RvMzEtWWNQNUdncU84cjZadjVLdGx1dzZkVjloTk5KWFNCQjhKSUdtbHo1WHhETzBMb1BMQUpfcGFHQ2hmMzB3WmtSTHR3eFItRUxBNUJBVGRNRG5NMlNRbHI5NWhvbV9lc0xlYUxQcUw2YmZSVjNkWmptekxMN1hJaU83VjF2eGVmcUxlSkE?oc=5",
+      "tier": "none",
+      "title": "Bangladesh's Hasina to keep return date secret to avoid 'sabotage', aide says - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Thu, 03 Dec 2026 13:08:36 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -8632,6 +9318,20 @@
       "text_archived": false
     },
     {
+      "key": "người cựu binh trở về sau hơn 30 năm gia đình nhận được giấy báo tử",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd2JpSzQwc1hLUXZLanRwWVVIcVhKSGJKN1lGVWM4VE90dE1idFpjRjZNOTRwZHRiaGtZUkNGSWRXMXFXT2ZIUjZOVlBiWks0bVZ3NmRqREItbUxUNjRweHlLRkRVR0Ixd29qM0ZVOEF4TG16NW41dFQxNVpIM1hTMXh5REVCMzZWM2V4bV91OWY0ZGdvZlFHTVRqVHZBckprQnJpRmEzeVZLNTU3N2c?oc=5",
+      "tier": "none",
+      "title": "Người cựu binh trở về sau hơn 30 năm gia đình nhận được giấy báo tử - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 11:51:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "razia parkir liar di bekasi 5 mobil digembok dan 4 motor diangkut",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRXM0SWpGanluT2d3alJHd1JHcm5ULVhoclhvRi1paGhfVUhzZ0ZabG5XMmd1emtwWEZyWVV2UDlGNS1aLWV5S1Z0d2dBVGliQzMxSUR4MkJVelFLMlYzQW42N3l3czAzckd1QllDcDI0cVpFM3l6SURoZUxFZVZhRGJqU1U0MG1Za2IxcmxIYzY2YXU3Q2RIaGVLazFEX2NsSFZJdnVUMTBSVC1Tbld3SGh30gGyAUFVX3lxTE9FczRJakZqeW5PZ3dqUkd3UkdyblQtWGhyWG9GLWloaF9VSHNnRlpsblcyZ3V6a3BYRnJZVXZQOUY1LVotZXlLVnR3Z0FUaWJDMzFJRHgyQlV6UUsyVjNBbjY3eXdzMDNyR3VCWUNwMjRxWkUzeXpJRGhlTEVlVmFEYmpTVTQwbVlrYjFybEhjNjZhdTdDZEhoZUtrMURfY2xIVkl2dVQxMFJULVNuV3dIaHc?oc=5",
       "tier": "none",
@@ -8937,6 +9637,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T23:43:16.844759+00:00",
       "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
+      "key": "hà nội 166 dự án nghiên cứu khoa học kỹ thuật dự thi cấp thành phố",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDROM08yNU4yb21hQ28tUUNpcGZFdzZjVjF0NWVacFpiMkpfRk5PSjBidkZjSEpBNUR5cDhsaGlKUl9jdmVOWjdzVU1LRnlVRW50eXhwM3pOMEFoN3hkS3o0b0ZwU0MtOXRNTkNybzNHZl8xc2d5SG5tUURqMF9RRGY2OHQydjFLTWY0SjV3TVRSa1J4MHJGeUM5aXBDU2ZjVjFZaWNLUEU?oc=5",
+      "tier": "none",
+      "title": "Hà Nội: 166 dự án nghiên cứu khoa học kỹ thuật dự thi cấp thành phố - Báo Điện tử An ninh Thủ đô",
+      "domain": "anninhthudo.vn",
+      "outlet": "Báo Điện tử An ninh Thủ đô",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 11:17:50 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "An Ninh Thu Do",
       "text_archived": false
     },
     {
@@ -9430,6 +10144,20 @@
       "text_archived": false
     },
     {
+      "key": "xử lý vi phạm của các trưởng thôn ở khánh hòa trong cấp phát gạo hỗ trợ dân",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUTBMMDBtVXdZbGlqR1IyeG5icGNqczlVdmllNlNKZHkzSFpZd0pUczBLZFh3ZWpGRUVNSnB1RXhuVTlyUERZU2FHR0tYa1RUbmZSSVplenh5aG5lNmR0aUw2ckhZT2k2d3pxb25oMEtLUHFtZzA0ZTM1UDJqbmVwOTdLVkptZ1pBekdEdjBTeF9OS1dDYTFHTzJZdXJ1Q2VUUkNNSXRqc3VwTXJtS1ZHZ2hod0dKNzNU?oc=5",
+      "tier": "none",
+      "title": "Xử lý vi phạm của các trưởng thôn ở Khánh Hòa trong cấp phát gạo hỗ trợ dân - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 10:29:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "台股攻高帶動熱錢回流 新台幣翻升收32 946元",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yUnBHZjBmVHVYbzZqbGVjenh6dlVGNjBVN2lIVDh2U2lZSEdqMXFYUEFucVF4UGRQYTI1czYwUUdDUUhKRS1LX1FPQ2FmQ1NZZkNmZFlMSW15T2pqT1E?oc=5",
       "tier": "none",
@@ -9581,6 +10309,20 @@
       "relevant": false,
       "first_seen": "2026-12-03T19:14:24.017142+00:00",
       "source_name": "Antara news",
+      "text_archived": false
+    },
+    {
+      "key": "gần dân vì nhân dân phục vụ từ những điều bình dị nhất",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjFsMlJPUmV4TGNSZUR3Vzk5ZjMzMzJtWFpVeHdJeHd4Nk50WU00MU1hXzBBbFJyMXVsWlYtcFRzRG84c3B4NlEweUNsbnp5TnpYOVdUS0oydnNuSERac1RXLVVSX1liVVJGOTBnMmRHcUVsYS1EaW1Bb3IxNkVPdGZGNHVONHVLOVJZTWl3RFVsRUh4ei16Zw?oc=5",
+      "tier": "none",
+      "title": "Gần dân, vì nhân dân phục vụ từ những điều bình dị nhất - Báo Điện tử An ninh Thủ đô",
+      "domain": "anninhthudo.vn",
+      "outlet": "Báo Điện tử An ninh Thủ đô",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 09:57:10 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "An Ninh Thu Do",
       "text_archived": false
     },
     {
@@ -9987,6 +10729,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T23:43:16.844759+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "chủ tịch quốc hội không để quy định lạc hậu làm mất cơ hội phát triển",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcy1CQ1FvempuTVE2SDZZb2hOd0pJYnpzRW1wd19VWmZ6ck96Y0lNRWRXbVpqYjZRLUozcE5JWG5SYmFQdDNqSWZHVUR0Wkc3ZEY5WjVLRmg3LW44cUc2WS1jZDltaHRKanNTVm9YVWpLazhpNEVYTkVxZkpRanA3cjNmSldTQVpJLW1ZNEs5Q1JKNWNlekx3RU1LWFJuaGpfTTY4UU94QVFocUE3c2xuaA?oc=5",
+      "tier": "none",
+      "title": "Chủ tịch Quốc hội: Không để quy định lạc hậu làm mất cơ hội phát triển - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 09:03:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
       "text_archived": false
     },
     {
@@ -10533,6 +11289,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T15:02:16.316398+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "chủ tịch ubnd tỉnh khánh hòa chấn chỉnh việc đùn đẩy chậm giải quyết khiếu nại",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUFDRzc4WFg2T3VqSk9zaU1iWUM5RjhvODUxOXBYeGtYY1JvdXh0c0NhemFYSmxJVzVzZ1ZtMjZwVDk5YkRhVkZxZUZmenhRaUJlRkJJZEdKVFNjNVpSZU1RWDk1MXRrOWFHNG84NjdOTXpjeHJCZE14aURUMDRnTDc0MXlMVnF2Wm9YUW9Oemk0NVV4NUNBZzQ5NVgxdi10Ny1oRXJRU0hEUmRCMU1IUks2TXB4Y01SY0hQRg?oc=5",
+      "tier": "none",
+      "title": "Chủ tịch UBND tỉnh Khánh Hòa chấn chỉnh việc đùn đẩy, chậm giải quyết khiếu nại - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 08:03:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
       "text_archived": false
     },
     {
@@ -11278,6 +12048,20 @@
       "text_archived": false
     },
     {
+      "key": "học sinh thpt tư thục dự kiến có thể chuyển sang học trường công lập",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMWM3ZTViOUQwMWl3UTZEMjBjWl8wbTdwRi01VnFXcTRKcXlCRjR4TjJ3Z25yRlFienhzelYxazZZQ3hFbnFOZEQtUzhod3lYdkUyU0ZIeU9QazJYWGh3ZWxwSE1GdnZnUk5iNV80eDFZUGFnN09wT1ZFZjhzelppT2tKaXpvVGlXdFBYQURKRmY1aXdSa20xTmNFOGVEOUpsdVpZS3ItalRuakk?oc=5",
+      "tier": "none",
+      "title": "Học sinh THPT tư thục dự kiến có thể chuyển sang học trường công lập - Báo Điện tử An ninh Thủ đô",
+      "domain": "anninhthudo.vn",
+      "outlet": "Báo Điện tử An ninh Thủ đô",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 05:31:57 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "An Ninh Thu Do",
+      "text_archived": false
+    },
+    {
       "key": "輝達法務長作證與黃仁勳說法有落差公司聲明強調法遵 國際",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjb2Jfd2tKYkdtWTlUb01DN2phODc5dkpCWW9YX3RlOW1LQzUtMjhObHVMZnlVZ0swWHo0RkNMb3hCenRYanF3OWZoZjlMeUxfNVg0M2NuZHJpY09fMkhV?oc=5",
       "tier": "none",
@@ -11415,6 +12199,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T00:30:04.341476+00:00",
       "source_name": "The Jakarta Post",
+      "text_archived": false
+    },
+    {
+      "key": "death toll from papua riots rises to 10 officials say",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX28tS2ZTc25vYjhzejk2eTZDem9SRzYwMFFjYXNQSlpoOVcyMFdXcVlxYThQTnBWblhWdlFxODRYbUtkUDJpTndfXzA0WVpCOHZZZVlDSDViZXF4Mld6WWhUdGx5WDU0TEwtaHhDbzh0NG9PS3ltd3ozZzl0TlJNTEZfelZheDl6ekdBdThxcDBOUmZiRnNYZGx0RUJ2TXBJMkE?oc=5",
+      "tier": "none",
+      "title": "Death toll from Papua riots rises to 10, officials say - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Thu, 03 Dec 2026 04:57:44 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -11614,6 +12412,20 @@
       "text_archived": false
     },
     {
+      "key": "新台幣午盤升2 1分 暫收32 97元",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxWGgxWGwxM0dsblVCTFp6WFlPZTdmVm1oNng4SWlZY0Z2MW5RYS1iWHhrNF9zb01rUm40UlZNLVpkdW9JQVRsaEYwemdScWRjUWRwYVFhREJsTmVfQkE?oc=5",
+      "tier": "none",
+      "title": "新台幣午盤升2.1分 暫收32.97元 - 中央社 CNA",
+      "domain": "cna.com.tw",
+      "outlet": "中央社 CNA",
+      "country": "TW",
+      "pubDate": "Thu, 03 Dec 2026 04:05:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "CNA",
+      "text_archived": false
+    },
+    {
       "key": "thi công ngày đêm để hiện thực hóa giấc mơ 8 470km giao thông nông thôn ở cà mau",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRVFDS0pISXA3X3F1STRSVGZHRXUxa0dST01rR3Z2VmtEZkhTZlJCSWU5NmwxdTQwekhIUVQ5cm9zb1FvRGpJRHM4cXdjTklYZnAwMEYzSkhna2NrWG1iczlyd2gxMDJEQjlQbXRFb1BNaFNteHl2RDBqY00zaFFmdzNlQk1fS1RJUUxxeWVKNUl2SEsxdi1qVFB0R0gtM0I4ckRHT2wyX2g4bjRISUhkQmRNSTJkYl9JaHZORA?oc=5",
       "tier": "none",
@@ -11737,6 +12549,20 @@
       "relevant": false,
       "first_seen": "2026-12-03T19:14:24.017142+00:00",
       "source_name": "Strait Times",
+      "text_archived": false
+    },
+    {
+      "key": "國道拖救費116年調漲最多漲2成 新增夜間加收500元",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxTTJqQnZOckNSRlB2Z0laeFlMSkJTRlBmclBnVGJZYXRjMlBBdXNGVWJ2NUhfMXRWamd6TjZkOVFXSnpJZ1lnb1ExRnRXaVpkNTZoUWlnWVN6Nlcza253?oc=5",
+      "tier": "none",
+      "title": "國道拖救費116年調漲最多漲2成 新增夜間加收500元 - 中央社 CNA",
+      "domain": "cna.com.tw",
+      "outlet": "中央社 CNA",
+      "country": "TW",
+      "pubDate": "Thu, 03 Dec 2026 03:41:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "CNA",
       "text_archived": false
     },
     {
@@ -11894,6 +12720,20 @@
       "text_archived": false
     },
     {
+      "key": "電子 傳產走強 台股盤中漲逾600點",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yVExuQlpUckwxM3RxYVlMem8wMWpyei1rRzUtc1lDY1hBWWt6Zl9rQldWUXNNX1dmM1dGWGpFSDBrbjFGUlVfc0FDc3poeGhzUWRJcVZrblFvZ0xFWFE?oc=5",
+      "tier": "none",
+      "title": "電子、傳產走強 台股盤中漲逾600點 - 中央社 CNA",
+      "domain": "cna.com.tw",
+      "outlet": "中央社 CNA",
+      "country": "TW",
+      "pubDate": "Thu, 03 Dec 2026 02:58:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "CNA",
+      "text_archived": false
+    },
+    {
       "key": "嘉縣女樁腳涉每票500元賄選遭羈押禁見 社會",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kS0VfSnYtYzhRTTJSaEFnalZLbVlwSnlMZTMyN1dKUkVDVkpRVW9kVlROVjM1Nmt3ZUsyaWlXN0t6ZXRsNExiSXhqQmNzcFBYd2dLN20xbXA3clVqQzZV?oc=5",
       "tier": "none",
@@ -11932,6 +12772,20 @@
       "pubDate": "Thu, 03 Dec 2026 02:43:00 GMT",
       "relevant": false,
       "first_seen": "2026-12-03T19:14:24.017142+00:00",
+      "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "美國11月小非農新增就業7 6萬人略高於市場預期 國際",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oRTlJa2plc2dyVndIckJhTUI1RnFwV291TjI3ZTd3Mjd4TEJaRThEdm83X0N6NmFHX0tQYXdHSW1tUFRMU2pTTnB6UTNKbGotYzl6aVRaek1FQjB5UVpN?oc=5",
+      "tier": "none",
+      "title": "美國11月小非農新增就業7.6萬人略高於市場預期| 國際 - 中央社 CNA",
+      "domain": "cna.com.tw",
+      "outlet": "中央社 CNA",
+      "country": "TW",
+      "pubDate": "Thu, 03 Dec 2026 02:42:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
       "source_name": "CNA",
       "text_archived": false
     },
@@ -12003,6 +12857,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T23:43:16.844759+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "hyundai motor opens 2 billion ev factory in south korea",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXNsYzBkcllyY0REUjE0azljT2dNWWhFa29SZVpUVm5MNjRmMTlzU3c0T2YxcjRuZ0J5MzRwRG5iV2Y3a21nWi1yd2xzZjA4SmNuaW9vZHFnWmpncmVHTHBNZ2JKaWJMTEVyai1Ec3UyeDdzWXhPUkFDX055aERaa2xlbVN5OUJwZXRSS0RSOV80dXpTV2hIQkx1RVlWa0xjMWxqRGtLOWdXamRuZXJj?oc=5",
+      "tier": "none",
+      "title": "Hyundai Motor opens $2 billion EV factory in South Korea - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Thu, 03 Dec 2026 02:23:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -12202,6 +13070,20 @@
       "text_archived": false
     },
     {
+      "key": "hà nội sẽ bắn pháo hoa tầm cao tại hồ gươm vào tối 10 12 2026",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHlqc2dkWU9JZ0FlcDVOT2Nfb0IyeHBTNW5pa2RBMTVBYkxuODN1QTEyR2lVUF9HUnNVX0JEUnpReHRmLWlKU1AxXzdMY1pPZGp2TUtyMXVDQ3N4WFF1emo1dWdHZWhBWWFQQW5yRk53elVFQndXeUs4U2V1X1hsNzgzZTJDZGJvb0YzUC1Va1lRQmIwekRNS0RCVXpmUDk5RUE?oc=5",
+      "tier": "none",
+      "title": "Hà Nội sẽ bắn pháo hoa tầm cao tại Hồ Gươm vào tối 10-12-2026 - Báo Điện tử An ninh Thủ đô",
+      "domain": "anninhthudo.vn",
+      "outlet": "Báo Điện tử An ninh Thủ đô",
+      "country": "VN",
+      "pubDate": "Thu, 03 Dec 2026 01:23:07 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "An Ninh Thu Do",
+      "text_archived": false
+    },
+    {
       "key": "台股早盤震盪漲逾200點台積電走低 證券",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PYmRIRlRfcW9SWUZIcVlwNVhHeWZpSUxkMEwwSGlrSW5oV2VpM3hvZFlDUktHcjhVX2xFTkotSUJCRWh4WTc4NFVubjhpQlNOcWNDNXpJX1duNGdxTEE?oc=5",
       "tier": "none",
@@ -12254,6 +13136,20 @@
       "pubDate": "Thu, 03 Dec 2026 01:17:53 GMT",
       "relevant": false,
       "first_seen": "2026-12-03T19:14:24.017142+00:00",
+      "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "disaster advertiser safety archives",
+      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQYkJ5b2cyMUhMd3JmOURsMGotRjFCRVUxOFFOZVdhMXdTa1Z5SWFRT21RSVBDTm9jMGtsblB6eVFLVXc1cWRYcjJOVlpNZmYtYUZrNVFPY1BwYmV4U0ZsZTlFbEd1RXhBcVRtcmp2NTJabG4xenRtTldRR1BmNUJMQkNVN1hYck9WUFQyTTNQZTdpR3VrbnpRMFk4RWQwZmxZZV9STC02VmY3RWw5UmY4dEZkLXpkSkxzM0VjNkIyeUp3Ym94cnJIR1ZhUFhfaC1tWkxoRjlXd3NCQ1NXWlNoR1ZUOTBYNmtHYlI5Z1J3TVVKUlJZSE0tcXpYeXZiLXl4LVg3S2MzY2haemxUZ21qM3JSd1VfeDMzbVp4UjRzeGhtd0dRaGdPa1d2U2lUOVJtSEo2cmJQSkZGOGxsTlpIUG5jLXVGal9hU2tTd1VwbnFkaVIzamFqY1IzUWNPakt5RjF3Z2RtYjhBZkhYOHdVWERIczFJd3ZKZUhxek1ET0VLaTRaZzl1QVh2TUI5cjVZbGxlUzl1Y2tpemwxNERSWVhYTGQ2TDZDc3IxcjVlU296cEtNMUE?oc=5",
+      "tier": "index",
+      "title": "Disaster | Advertiser Safety Archives - Military Times",
+      "domain": "militarytimes.com",
+      "outlet": "Military Times",
+      "country": "INT",
+      "pubDate": "Thu, 03 Dec 2026 01:17:53 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
       "source_name": "Military Times",
       "text_archived": false
     },
@@ -12916,6 +13812,20 @@
       "text_archived": false
     },
     {
+      "key": "通膨就業數據支撐歐股收高 證券",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YNDBiWXZaTEtvYWV4MW0tWF9nTm9JbHNBUkFLcEVqZDhHQlk2TEV0WnlSQ1dGNnpwR0FtVGlzQ2tLak1iODJLQ0h2aXRDRm9CbWQtT1duX0NHSHd0LUE?oc=5",
+      "tier": "none",
+      "title": "通膨就業數據支撐歐股收高| 證券 - 中央社 CNA",
+      "domain": "cna.com.tw",
+      "outlet": "中央社 CNA",
+      "country": "TW",
+      "pubDate": "Wed, 02 Dec 2026 17:38:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "CNA",
+      "text_archived": false
+    },
+    {
       "key": "miền bắc có thể xuất hiện mưa diện rộng nền nhiệt cao hơn 3 độ giữa mùa đông",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVVzdEpfT01IQXB3Y2pOZm9yOVEzc0E1YkFmQ1QxNl9lVlNkb1lVWjNsVjlocWVrTzZ2TThyTVFiRlRiRVBFM1JzUkFSMzhJRFJiaWxIakNyaGhUY1dqMFJsSnNkbnhMR1l0RUk2dWRsUzJ3TE55OENTLXBMbUI5aHMzT0I5RE5GV0d3QzJNQlBmbHNYOTBDaTJpei1qOUU?oc=5",
       "tier": "none",
@@ -13235,6 +14145,20 @@
       "relevant": false,
       "first_seen": "2026-12-04T12:30:33.976340+00:00",
       "source_name": "Philstar",
+      "text_archived": false
+    },
+    {
+      "key": "who is accompanying north korean leader kim jong un on his state visit to china",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGNtS1lzYXJqZFJfckZhcnQzWU5CWWdxRDRXbUkxMWV6dThCUEtNdjJXaGdaQ0tPX0R0OXdRVFFJZmU2X3ZES0owZG1fZVVJU3I5WE05bVE2bGVZeWhlNVhsYjFNUXFhSlFxSjdfSGVvQWs5MUdGR0JSUGgzcHd0d3BBQWJkS1ZNb01YOUZtTGpwR1gxOGtXdjJkX2IwcWUtSVFQbjg2WWJqMlB4eGpSZVVtMzR3a2tvb2JxY1RR?oc=5",
+      "tier": "none",
+      "title": "Who is accompanying North Korean leader Kim Jong Un on his state visit to China? - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Wed, 02 Dec 2026 15:53:07 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -13630,6 +14554,20 @@
       "text_archived": false
     },
     {
+      "key": "3 xã tham vấn người dân phương án tuyến metro số 2 từ tham lương đến ranh tỉnh tây ninh",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUEI5cmZjVE94UWN0WUhwYjBud3BoczNaek90SXNOWFdNZFQxS1R0YlBvY3NHTW1PT2RhTWNYMjItNlhEbTRyNzFwREQ3VGItYXNlc1ZlWlZKYklCRWZRWUt2dy1pVDdTLWR4cHpwR2o1VGRZc01mVHNkOUJQNVZ2X3Ewd3RnUHA5NDU2TW1ERU95LUJJbjlZUXRKOTZnQUF5UjBDRmdMT1UzVHY4NzFvaUJqMlFSS0RiQ2hYTFBQaG1kYTlCUUNoag?oc=5",
+      "tier": "none",
+      "title": "3 xã tham vấn người dân phương án tuyến metro số 2 từ Tham Lương đến ranh tỉnh Tây Ninh - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Wed, 02 Dec 2026 12:58:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "chinese military says air patrols over east china sea response to japanese provocations",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZk5yUkU5ZEl5ei1jYjU0QzBJbFN2a0VyTUI3bHFRdWg3N1lkYnlqc3JtSVYyUUcyUWdlemoyVDJUQWJFZzJvTGlnNEtQdnE1UUlXNlRndl9fa1Z1UjNLNllEb3RVRjJ2d0Rsb3A1akhZWGdaaFRwTVRWSld0OUVjOVVpQUdpdnBFZTFHdmFlUy1VV2loZ2lMeUJ4YjB1N0FTLTlYd2RUalFYMTR4akhzbDJmU0MtNnIyUzdqaktiM0tTOU0?oc=5",
       "tier": "none",
@@ -13739,6 +14677,20 @@
       "relevant": false,
       "first_seen": "2026-12-03T19:14:24.017142+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "pope leo decries racist attacks on palestinian churches",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOGs4Sl9ValhpX3hobVVtU3R3UC0wWVZwVFdvekZPaWNxM1hKQ09QcHlqWG1USHIwWTUzaUU5cFNGaERQSXBkc3FMR1ZCMy02cnVQRTFBZjU3XzZZT2tzbmlQM2JaMER5MkpES3B4R2JUMG9HRldiZlBfQVNmTjNTLVQtNVI0VjhBLVR1dWtBVzMxaVVCV0pkTDdidlcwVVFRSEZXMi14UHRHZFVLS1lwNlZUajVNbzg2UlF5ZkxCSU1GejZjVjI1MnZn?oc=5",
+      "tier": "none",
+      "title": "Pope Leo decries 'racist' attacks on Palestinian churches - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Wed, 02 Dec 2026 12:27:19 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -13935,6 +14887,20 @@
       "relevant": false,
       "first_seen": "2026-12-03T19:14:24.017142+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "car imports into germany win market share thanks to small evs lobby group says",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQTY0ZnJZR3hLZWY4Y2JqQ09iREVQM1djOWhzVEVSRFpkQzV2Y3lNTjNHcDNIM19BUWloaklHclpEZ2d6emxxTFp2UG1PMzE5eHRRVGRtTllTZHhkUDl0UDAxNEh5dGs1UGtxdGpSOE9nMkdDSU1FMDFfUWdHeG1scVpCQlJ1QTRzNko0bXZhcHUtWW9pYnNZeHlTX2VVa2VjS05VTzJoSndoSWo1NkNVTHlSYjJud2hMY3N5TjM0U24?oc=5",
+      "tier": "none",
+      "title": "Car imports into Germany win market share thanks to small EVs, lobby group says - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Wed, 02 Dec 2026 11:11:43 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -14243,6 +15209,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T15:02:16.316398+00:00",
       "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "vietnam belarus agree to deepen defence trade ties during lukashenko visit",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXRJcXlXZXV1b2M0WFNBeTJfNG5hZ21uR0YzbGlhX2NoZnRGYURfQlEyWUh5OXRReUMzNzBGUW45dGhUcGNMS0dRNS1wNzA4czJNVWFHcGZXcjdZdGozWVE2dFJpX0ZXYXJ5bXBvYXZ4ZXdJRkRGUTJvYzJSYmZ4blA2SlJvMTlnQVM1R2tYU0pwOUJKUmhXQy1XSnlmR051RElZc3JrSlR5bGtEZGhybko1QXhLWjZ5eE4tMzRtaHVtOTk0?oc=5",
+      "tier": "none",
+      "title": "Vietnam, Belarus agree to deepen defence, trade ties during Lukashenko visit - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Wed, 02 Dec 2026 09:36:13 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -14649,6 +15629,20 @@
       "relevant": false,
       "first_seen": "2026-12-06T15:02:03.610747+00:00",
       "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "malaysia s king orders ex transport minister s return to cabinet pm says",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVlpaVFZxU092eWc3MF9qTVVZMno5NUVhY0p5S1hYblN0c3FJMXpKVkJhSWFaM1h0Y3VqRFBidU1uYmRCcVhOeW5lVW9VQ19fOS01MmZyeEJuMUQtYUxJRmZjdjNaRnpSWEY5cm1fUklIUzhraUs0LTBuam5GTXJwV1JUV0oza2duN3c1OFVRVm1ZQ1hKd1lfMVBfTEkwakZzM3pXUWFwbklRU1JWNWs0d2hsVjlDS1dWckZzYTh2UQ?oc=5",
+      "tier": "none",
+      "title": "Malaysia's king orders ex-transport minister's return to cabinet, PM says - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Wed, 02 Dec 2026 07:53:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -15184,6 +16178,20 @@
       "text_archived": false
     },
     {
+      "key": "busy bridge traffic shows importance of chinese trade to north korea",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN1pCb0daSDhvMjNGNnNnY0w4WGotYWU1YTk2UEJ2WFMtWlFHWXo2dzZtYmc4WjdwYVVaZ0F0U0xKWml5alpBbkJGLTZEcTIwLXBWWFlfSVFpTk9TUFNkVDVXNm05R1ljaW15REVQWHpPUjFMMVpjeXl0U3BRZ2tQdTV0YXJtTlJHcWkxcHJqajNlWjFaTHgzT3BMdTgzeDlMMG1LeFE5ODgxQldZR1M1UmNkcw?oc=5",
+      "tier": "none",
+      "title": "Busy bridge traffic shows importance of Chinese trade to North Korea - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Wed, 02 Dec 2026 04:49:47 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "các gian hàng nổi bật tại hội thảo chiến lược truyền thông định vị thương hiệu đà nẵng",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeGZ1R2Nkb3U2ZFJ1RVFXV1lJUUtfc01FQW91SUl2dVZsdExyOXFwU1lfVkRPbWU0cFR2aXBsMDBFeTVkUUVBa1VQQUZmX1ZvTEZyWTRFT2ZFUUpkSWJ3U21xby14blhuc0hkTnZwN0JVa1pZV3lrS0hRa0dpSndmQUhfbXg3UGV0R21ZRDJ0RG9Jck44VURpTTMyMHgteW1iTWp3VC1rUWsycURJdkhvay0xMG1WUlBMdGJEV1VFMmZEM3BLZzBR?oc=5",
       "tier": "none",
@@ -15278,6 +16286,20 @@
       "pubDate": "Wed, 02 Dec 2026 04:31:42 GMT",
       "relevant": true,
       "first_seen": "2026-12-05T23:43:16.844759+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
+      "key": "rights group urges vietnam to free five jailed over book on ho chi minh",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV1JOYVhMQXhieFJ1SjNMdWdodExVUjZLa2xKRUxTSlkzRmQ3MXhDd0NOclVXTFBkQmF5T1dZUjRrbkpwWVhFRDZKUEFrUm9aSF82ZHlPM3NmVkVJdXQyQjJUZHBSM3VHOVByN3ZwVVJfeW84TGhfTWxjd0xfMkhIdHpSeFNwaWZqY3VjWXZ2YUJBTDdqZTJyNEJHT09kazkyZmlhZm1kWWh1SXI3LURpMDdnYkFxSFF0bkdKZQ?oc=5",
+      "tier": "none",
+      "title": "Rights group urges Vietnam to free five jailed over book on Ho Chi Minh - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Wed, 02 Dec 2026 04:28:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
       "source_name": "Reuters",
       "text_archived": false
     },
@@ -15419,6 +16441,20 @@
       "relevant": true,
       "first_seen": "2026-12-02T14:47:36.986874+00:00",
       "source_name": "Manila Bullentin",
+      "text_archived": false
+    },
+    {
+      "key": "apl apollo shares rise after tata steel revamps deal easing investor concerns",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXhxYnJkZ2NMbk51UEZ3SlRIYXowNnFBcFE2a0U0elBLUmJXRW5lanpxazVrYkd3SGJQLWFmNWZXUDFqVm9LUldVWkFuaWpMZHhEYW96ZEZPSV9mbWNrdXI1eVRVcDlfNmZhRW5HalExSlZzcWZSOGs4b0JvenExXzJnTV84TFZOZlltY2s3NV9TNm11RXhtd1N6RHRpWEw0NWlsX2E2WFBMakRLQ1hNOVFsaw?oc=5",
+      "tier": "none",
+      "title": "APL Apollo shares rise after Tata Steel revamps deal, easing investor concerns - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Wed, 02 Dec 2026 03:54:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -16122,6 +17158,20 @@
       "text_archived": false
     },
     {
+      "key": "new zealand national seeks recounts in two electorates",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXNici1pbVBad05INjVOV1MtSUFDN0xvWVdRemdaMU4zdl9qY1EydW9yQ2NseWZyZHYxWWoyazdISGRreUVpWUw1VmoydTVoYTNRUTZlak9Sekp4OUtEQ2JSZUN3dGhwZVNrV2gtemlPZXlKczN5VTV0b2tQYVlYWmphQ3drZzdEWjgxQVpkMXJXWFBqU0pucGRuOGdCbm9FYzRLQ0V3RHNTZw?oc=5",
+      "tier": "none",
+      "title": "New Zealand National seeks recounts in two electorates - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 23:32:18 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "巴菲特warren buffett辭世享壽96歲波克夏海瑟威證實 國際",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmSnFkYzlRclprMkMxZm9hOEhZcGtmYjZjazFpTnRYQ2dZVjJ2UXNHMnNUOGhRcU5pM1pPakRZbU9RdlNvX0ZFeDdkWTlQcTlRLU9MY2JUX01RVDhtV1ZB?oc=5",
       "tier": "none",
@@ -16416,6 +17466,20 @@
       "text_archived": false
     },
     {
+      "key": "ukraine s zelenskiy discusses security guarantees with us europe commander",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVJ4VzZ4cjg3SHRoNklrbXROTl8yVk44SjQ2a1RrdDRSWUN4aHRQNFExcDBodTM5c2ZKcVNCMGZqTG94XzF0RV9BN3NvdElxVzJkWWpFVjN2U3lkdDBSQWxpcmN5MVFFQXBEeXF4U29ENTJadjlpMS05U2JaaldmM0R0RHl0Qi1nbC1tNE9PNA?oc=5",
+      "tier": "none",
+      "title": "Ukraine's Zelenskiy discusses security guarantees with US Europe commander - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 19:06:50 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "美國務院 恭賀台灣再度成功完成選舉美介選指控非事實 政治",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FeDluWTVyclBGREdwR2VYWVFfMV9nRzJRaldEaVB2SjFtdzNabGxpVUp2YnN4VUNiNi1jTUNkc1FRX3Z6eVk0OW5ncFRPanJMeXA3WG1DbjViR2tNYUFJ?oc=5",
       "tier": "none",
@@ -16469,6 +17533,20 @@
       "relevant": false,
       "first_seen": "2026-12-02T14:47:36.986874+00:00",
       "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "singapore airlines backs air india with up to 936 million capital injection",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1p1OUlBaC1FeHU0VjZqTUpPdDNkcUgyYXhLdjUxbnBtbUxSZUZFR1pTdHg0N1BtX0ZrYzZfMWNZMDdhYVdIa1M5dnlQY0hKdF9CTTJ4T1RqbXd2Mm5RTW9vM3dPVXFVb3hPdkFmellhek1FdEJIMzJWNzRJbHQ5cVpSUEVNQnQ5cGQ5R1hIb3RXa2V3Sk00c3psOGd1TEZDM2pWamtFd2tqSmtDeXdSRGR3eWRnOHZvLXc?oc=5",
+      "tier": "none",
+      "title": "Singapore Airlines backs Air India with up to $936 million capital injection - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 18:30:48 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -16528,6 +17606,20 @@
       "text_archived": false
     },
     {
+      "key": "turnout falls at largely peaceful public sector marches across france",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFY1T1FtQWhqYnQ5aHRMemIza1FSRldqZk43a0xpcFNuQ0dpaFp5UDhpWFFYMjdiMmxraUZjdWxjbUpnaTUzUjR0aHJQZUFLRVFyOFlHVV80U2NZOUVMTVpxYW5USTdDa2EzeTN6eGVoTmNnV1FVWkdPc3FFZlJhM093eHRHeWQyVUwzSkV3eGFpRm0wRlVCY3lQTTBXY05QTERJOTBDbWs4YWVW?oc=5",
+      "tier": "none",
+      "title": "Turnout falls at largely peaceful public-sector marches across France - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 17:46:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "boeing s mq 28 ghost bat drops its first bomb in strike test",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM3hBZXZMRnUzbWZRWWdXUXNpMURQdW1WTEtHSzJfSDVpR1dpclJyTWNhbGU5Q3R6WHlQTDdoZGJRVHN6aS1IbjBOdEZIbEFMbnlsTmlyUGJwdWxDTHdPcDVKWWNrQWYtdk5lMl9DQVNwU2hyQWVodjI2U0U2RjZ6eWREUzZJbnNJOUx4cTBKeU96Ukt2V0hveHZMNEwtaHpVbW5vTFZoZnRnSWxXRlFvV2J6VlU1MzBJYlJjOA?oc=5",
       "tier": "none",
@@ -16566,6 +17658,20 @@
       "pubDate": "Tue, 01 Dec 2026 16:42:11 GMT",
       "relevant": false,
       "first_seen": "2026-12-05T23:43:16.844759+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
+      "key": "duterte made philippine population safer defence lawyer tells icc trial",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT3Jwa05NT0F6WEdnY19QbzlxNTVpY2xtNHFlaXU0WTNmT2kySEphOC1IejRzX1pyN1gtUmI5aDZETU5PRUttQU51LWZmeTh4S1lTNVdvY0ZkOGZrNWlZb1lDdVh4dmdRQjB1a1c2VWRwemMxRkpxNnZmZVkzamxNMlppcmI4a0lCaVBINTh6VDhPQU5teUJtWW85TThPaXV5NTRLNjRUamhHTDdOcVRJLV9XdVZ5YzZsei1fcTdlNlZrdjlv?oc=5",
+      "tier": "none",
+      "title": "Duterte made Philippine population safer, defence lawyer tells ICC trial - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 16:29:07 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
       "source_name": "Reuters",
       "text_archived": false
     },
@@ -17004,6 +18110,20 @@
       "text_archived": false
     },
     {
+      "key": "turkish economy grows 3 year on year in q3 seen just below forecast this year",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdkJvV0d3dXliUEkzUnNwbzJXXzJEWC0yVkFiTnNIeHR0NFNqZjh0UFl5OW9lZjQ0by1NNWlkRGY2NElsaWdjT3dOWHFCWmRoZnlsdFY5b3NGNlVGazVxczZXNHVLTHViYlB2TGpxdEhPUmNNNWpOclJDR01Xc0ZxYWUtYzlfYjVhbHcwaUFPVXNTX09MY0xXNGdLM2hCblZpRlFadUNkMzVEY1ZsWjFV?oc=5",
+      "tier": "none",
+      "title": "Turkish economy grows 3% year-on-year in Q3, seen just below forecast this year - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 14:00:04 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "bakom perkuat koordinasi antisipasi mobilitas nataru potensi bencana",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGxSZDBORFM2NzRualh1ekVsdjRiclZwMzBaal9mMGZSSnRKVm5XcFNEaXZLSnNsZFlkdHFaTVk4UDU4SEZrVmI2bURKQjZaUVB4bnRZMDhWUGJka0tZWGtlNjQ1X3pwbDJlNmtqMFZpdU9taFd2NjJuSThQbUVweDMyUkNZOTFNWmViemR4cm1XS25BaXlNTjQxYXQ4SGk5dkxnNEV1RmJEWUMwVERF0gGyAUFVX3lxTE93eElXZmVDMG02bFo5dFRYb1pkczVBb2UtcGNvLXVLaGRIb2g1TnlaLTB3RTNEejFnSkZsengzazUzX2Jac015R2F1cy04MHhTU1ZXMzhpamFvTjY0N1lsU2FDYXVnMF9NYnRmT2RlX3JLWmUtLTU1ajJxVHBjV01kbndaY05PbUJERVhsVmhrQVlhVUtaWnNaTkZiVVNoelVoVFlfRkhXYlNHRVpqRDctaVE?oc=5",
       "tier": "none",
@@ -17015,6 +18135,20 @@
       "relevant": false,
       "first_seen": "2026-12-04T12:30:33.976340+00:00",
       "source_name": "Antara news",
+      "text_archived": false
+    },
+    {
+      "key": "sk hynix denies report it plans to start building ohio chip plant this year",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTExsaUZFVnQyVmw2TFluaDNwT0FVSG9UTzUxMzV0Q193WWRkMHBJc1AzdFRxNDNLdmpvMng3QzZFVHpzYVdoNGxxVWd0T2x0V25ldExYSW5SMHBSWEs2enpfWUNvZjBkZXhQMzJTV0hCVWlFR3puMGVrNmdmWDVFMlZ2MVZxQURuSGgxUEM2U0E3aGl3R2xkakV5bmJLMHVLakpXVk5ha0xockM3X05VR000NlUxalc3NlgwR1VialoydkpaQXc?oc=5",
+      "tier": "none",
+      "title": "SK Hynix denies report it plans to start building Ohio chip plant this year - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 13:49:38 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -17071,6 +18205,20 @@
       "relevant": false,
       "first_seen": "2026-12-05T15:02:16.316398+00:00",
       "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "most gulf markets fall on naval attacks saudi houthi conflict",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXZuckRjZmhHOEFHd3VfNUpmQWhucXZPMTVfX0Q1TVJvNkcxdGM5YXlMMWdMeE1ZZjQxUGRaVHBDQ0RXS0wyNkRXN3BlSjRReDVxbkRvX19uNFV4RTEtb0pOQUFKcGdhRTJkWl9RRnhuNWJIaC1DejhrdDctV2VtbFBtZWNSekFDbVdlRjMyazJWQV8tTTFCV0VUZHF1OTdTWkdfYmYzR2JVZw?oc=5",
+      "tier": "none",
+      "title": "Most Gulf markets fall on naval attacks, Saudi-Houthi conflict - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 13:26:54 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -17438,6 +18586,34 @@
       "text_archived": false
     },
     {
+      "key": "hà nội điều chỉnh giao thông nhiều tuyến phố để xây cầu trần hưng đạo",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXhLZGNkdl9oV09LNFk0aHVXME96ZFFLd3JvdzNDNHRJRGpxbzJ0WGo3bTdKYWd6bFpfaVNrRWRJWm93SDBUeHpHeUk1WnJldjN6d3RQaWxsYUJibWE4MnVld3FscVFmcl9qU2FZYkVJcXJiVEVqZll5cDQteDhLQWlJekZBb2k1MGVDVXlKRmM0SktnNjl6THJoVWhDVVhENjFraG5CNjNaeTBKSE9j?oc=5",
+      "tier": "none",
+      "title": "Hà Nội điều chỉnh giao thông nhiều tuyến phố để xây cầu Trần Hưng Đạo - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Tue, 01 Dec 2026 11:33:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
+      "key": "tp hcm duyệt dự án đường liên cảng cát lái phú hữu 6 490 tỉ đồng giảm áp lực xe container cho đường võ chí công",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTktBWmtHZkFTTXJpY0t0VFp1MkJEY3lMMnBLUjFGeG5LZUlHZWNLUU4zNGtTbkhPUlhqbFlIM0x1aldHcl84N0NUdkJwclBpV1VSOGhLSHVUTDZvbGZSME80aktPMWJEbGRMODhpV2hVUHZfb1RCUGstbnp0RWRMS2pTS0dTaTU1QW9HV3pHTDdfNFg0VVAtT1E0akFPRVBEY1pvNkRsMGJCekJJSlVfcGlTNE91T1FhZU9GbmN2Zzh6d3U1b0FGWnhDRXVyWHNQV25JQmJwS2JHMWctanZfS3dSWFo?oc=5",
+      "tier": "none",
+      "title": "TP.HCM duyệt dự án đường Liên cảng Cát Lái - Phú Hữu 6.490 tỉ đồng, giảm áp lực xe container cho đường Võ Chí Công - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Tue, 01 Dec 2026 11:32:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "bắt khẩn cấp đối tượng dùng kéo đâm người bán trái cây ở quảng trị",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQemhwVmpsWGE3NFhabDNhWXhjd0xYZWJ2ZmtrZnVycmphaEpGRjQzSmF1ZkdFTmVaS0JxcjZBM1h4V25UM053NUd2OUlwOUVJbGRzTUpoV05TQ19tYjlzTFlfaWMwLV9rdDFTdldzYnhMUUdPOHFwb3FER1RlLXFmM3dUQjNwRjVSVFZsTkU3QVFxbGhjaTN3?oc=5",
       "tier": "none",
@@ -17449,6 +18625,20 @@
       "relevant": false,
       "first_seen": "2026-12-01T13:43:25.635966+00:00",
       "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "kiểm định khí thải xe máy niên hạn xe ứng với mức nào thì đạt",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHRyQldpaGp6V1JEMXdRZTJMem15dUpMeUFyUzFoSjUyQWN6QU5nVEQ0ZmJRZDNhZTZVd2c5V2FEbDIzcU1aR2lNWnY4aFVjRXZIWnI5NkZ4aW5scVJ6WmFqMGZNSU5IaUVFa2VwOGxMWFFMRFVmaV9BMkxBOVJWbzhTRHhIdTRZUFV1b3ZFZFhNRWo4VzhhRzlXdkd3NDRLMktPTWRn?oc=5",
+      "tier": "none",
+      "title": "Kiểm định khí thải xe máy: Niên hạn xe ứng với mức nào thì đạt? - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Tue, 01 Dec 2026 11:27:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
       "text_archived": false
     },
     {
@@ -17648,6 +18838,20 @@
       "text_archived": false
     },
     {
+      "key": "singapore s azalea says personal data of 87 000 investors exposed in cyber incident",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbDJIM3drYTJEb25IVFo4SnI2UTRBV1Q4azgzcU9lM2dZVFZ6bHlyN192em5icFVCcXQ3NmNIeGJpaDZVSExEd0pzaFIzUlR4X1BTQjJaSUducXRwWnJTYnB5MzVNY2dHUUxZYkdoUGotZ0ROTUZqS0VFZzd2dmVELXlMLUl5ZmxyYk00RDJ0Q0dwaWJLR3R2QVdEeXNsWWFqa1pNWXl1blJHLVAtRl9qUTR0SVkyVTdTenpnWmQ1Z2ZhQQ?oc=5",
+      "tier": "none",
+      "title": "Singapore's Azalea says personal data of 87,000 investors exposed in cyber incident - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 10:42:45 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "louis vuitton thay ceo giữa lúc doanh số sa sút",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMDBJSVB3cmxCaFNmN2poc0Z4R1VJaHNFb2tacUM1NGljcXhpOElzQkZmMG5BaFp2N0NMdGJYczhtbUVnb3hETkFUaTJVcjVzd0JUaEdRalB5QzJKRjJ0MFZ0TFpVNmh0WjlnNWFGU2FYU3NnS0JlVjNfRWpIcmhWMTIwN2x1bjlaX21SZVg5cXVZSVhSSFB5cExB?oc=5",
       "tier": "none",
@@ -17673,6 +18877,34 @@
       "relevant": false,
       "first_seen": "2026-12-01T13:43:25.635966+00:00",
       "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "ngắm phối cảnh kiến trúc hoa sen các hạng mục ở dự án đường vượt biển cần giờ vũng tàu",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOGUwZ21uTHBzRkZsRWZjOGFVOTVld0I1U3NxOEVya2RzcFVteXBHNVRBNWZiTjhBdEJQYkl4TnNKZXNUdk9VNk1DcWhoZk1WaXZIT3RVbnFISDBlN1d1OUNhcmFPUm9fbWVjbXM1QU5oTXhIVEdFdUVlX05GTTRwSWFWMWVBd2hqbm1rQ2tpUkFjSXE5Rm8zc3JvNy0tZW44MUdUMktGdXZ3cWtoMEhqLU43aHE0eTlkbDlQaEFHU0FGVkVpdllr?oc=5",
+      "tier": "none",
+      "title": "Ngắm phối cảnh kiến trúc hoa sen các hạng mục ở dự án đường vượt biển Cần Giờ - Vũng Tàu - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Tue, 01 Dec 2026 10:36:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
+      "key": "vietnam raises the chances of a landmark pope leo visit",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMF82eU5ZS1V6VG5UdlFuaEJhMS1xVHo1d0tHT3Q5d0c4cWtXM0pKeEt2eUlXT2FuREZWcHlmTHVLbXdFM2lzVjZpM0dZbXcyc3pDLUJMWnFfWUdlWWQyZlkxQXRNcnhqTWhYQTNQbjhFQUxpNXd6ZXRrWUxxLUVTSUtNODJhWF9GeFVfVmVRR2xzX3EwWHJDLTQxZFh0ampMc01J?oc=5",
+      "tier": "none",
+      "title": "Vietnam raises the chances of a landmark Pope Leo visit - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 10:34:58 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -17743,6 +18975,20 @@
       "relevant": false,
       "first_seen": "2026-12-01T13:43:25.635966+00:00",
       "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
+      "key": "kazakhstan appoints ex astana mayor to head sovereign wealth fund after corruption arrests",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORFBueGJlRXFHZ01ITkVkQ2lZTGVSaERqcjI5aHY3NGVWVWV0ZWZFZ0FWZ0wyajFLN3VmWkVvNy1jYTFDNlFDQUJGcG5SazFBN0NZOGl3QkVMTWtCUHd0YUxSdGJZbzFMQWdwOEoxRjN3THRWMTBKUkpwZ2x4eHJXdHJWVWZmcE1ZYWRqVm5idTZkOVJYS3pHZ2NDd2dldXo2NTE1N0dLNEsweXdMSmVMWUJsRkh0ZGpxTmtJSTlsZ2JyLWlrWDl0c2V0dUlfVUk?oc=5",
+      "tier": "none",
+      "title": "Kazakhstan appoints ex-Astana mayor to head sovereign wealth fund after corruption arrests - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 10:23:42 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -17897,6 +19143,34 @@
       "relevant": false,
       "first_seen": "2026-12-03T19:14:24.017142+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "us issues advisory saying china is riskier for business",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+      "tier": "none",
+      "title": "US issues advisory saying China is riskier for business - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 09:26:43 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
+      "key": "myanmar military strikes central heartland to crush resistance",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTlVdTJOaHlFdWRjUGFTSFViY29FV3ZwQko2aDYwRS02UWtXQ1o4VnFkbmdaTFJrTDY1N2ttVXFaSDdTMmdiMzF6dDNZV08wTEV1LTVXelUtQXR6VjlyWFRoZlZLdVByVnNPZ0tsX19na1o3ekNXZENoZlBEcWsxYlF4WUtwbWVEaE5vNlVfWmVONG5vbENHcFJab2pxajVfZXFhb2piY2Q3TlZhazdjZWh3eHE?oc=5",
+      "tier": "none",
+      "title": "Myanmar military strikes central heartland to crush resistance - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 09:25:43 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -18303,6 +19577,20 @@
       "relevant": false,
       "first_seen": "2026-12-01T13:43:25.635966+00:00",
       "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
+      "key": "the slow train from north korea how kim jong un travels to china",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWFHdFpuR21wTWFxcXFHUGxOd0s2OC1LTHVSVU92LTFlQjdaS3JIUlVsdVpQUDJIekxaUl9UUGdKXzBEUzhZWk1hYmp3d01KVnNLcG1NbkszMHJBRVh0aDZtek9vZnBPSHhvTTNMcVMxbm5kYXJzbDduekpRcXJidEtfeU9EUGN2UGsyOFJZb0ROR3dhMV83TFFhbUtENjJzTVE?oc=5",
+      "tier": "none",
+      "title": "The slow train from North Korea: How Kim Jong Un travels to China - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -19076,6 +20364,20 @@
       "text_archived": false
     },
     {
+      "key": "belarus president set for vietnam visit to advance strategic partnership",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWmRqd0ZacUpYVDBUQnI3d1lJUlhCQlhPbEpfbWk4MlVSUERQTmxJTVFzTlBYdDRiRUdjVEY1YWVsWFVhWXFreGZqcFhWeDk3dzNWaGctcHVUY2RjQ0xvUkJNUmJRT09PNDQ3VlZwaW5DTEZWWXhaNWJMOU1Fc05NRm81M1dfcnVBeDQwZ3Bjai1YUVpqVXNEZ0RINHZiTEJLN3E3eHhpTTFfTWdTekdxLTZwb3dmS3N3c2V2Tw?oc=5",
+      "tier": "none",
+      "title": "Belarus president set for Vietnam visit to advance strategic partnership - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 02:25:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "australia imposes 1 000 onshore visa fee to curb migration visa overstays",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnpKRldmVko2WGJrWHhhWVVqUlpiak5tV2puQUdqdDdBNEdMWkZRei1aekZlNmotT0xNQ1A1djdkLVR0TmxSdVpXbVdfTkdVRTJWaGJUc2ZON0VNel9GZTlOb1RrTUZ0dDhEMzc0YVZfanhqNC12RDd3ZF9sRlBLNUJxeUhmMzVnR1VQbWpkYkt2VVZIU3h0R3lDNk14QW5rNnFsMUZGaW9DTnZNeHlXSmlnQjVOQUFiY1hhWlVGWEt1Zw?oc=5",
       "tier": "none",
@@ -19272,6 +20574,20 @@
       "text_archived": false
     },
     {
+      "key": "india weighs easing airport access as delays hurt aircraft repair firms",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3VOYldjWC1HM1JvRFNwQW5oSGJHelpzZDlLdlNHMkNMZXJPVFJiOXNWM1FqVG8xUkxwT3gzV3U0Q3lZT1g5QjRDNUJpM0hQNnFDUUwxTkVUekNscTdDQmZlYjRpRGpuTE1OOXhRdmFZS1NMVFhFVGotR1dmcGwzVWxRODB4OTRaeUJYSk9GSlg1OWtoaUtadWM2R0xPYnpoUWh6M2VSWEt3bTczZmF1UnByOWFRU1E?oc=5",
+      "tier": "none",
+      "title": "India weighs easing airport access as delays hurt aircraft repair firms - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Tue, 01 Dec 2026 01:07:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
+      "text_archived": false
+    },
+    {
       "key": "ask the tax whiz cut the budget not taxpayers wallets",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOHJTazY4cVpfVFA0bVZMVXFNWERxaVlxS3JhbWdMVXI1R3lJUTJzUEpEdDYxaThrbHFDOWN5RzVZMVRvYzZrdkszLVhUZWNETXl2dWxGOTdKYnlqT2ZoWlJDaE5IcmRRdmdwbkp2VzJaeXhKSGMxb0ZNZ25JZkdaZnFKbXlVY1Uyam40?oc=5",
       "tier": "none",
@@ -19381,6 +20697,20 @@
       "relevant": false,
       "first_seen": "2026-12-01T13:43:25.635966+00:00",
       "source_name": "Zing news",
+      "text_archived": false
+    },
+    {
+      "key": "nusseibeh gains ground but un chief race remains deadlocked",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGlBd1VLbEtGdjJvS3VwUDF0WTRCNDJDOUdPOEJ6Ym9DWTNnOHBwMXN3Q2VEaFNpTmV5Ql9NQkJvU2RRa3RLX2lXNDR5c0FLVks5MVlIUms0blhOVUxjMFMteUdtLWJQdkswTGZvNjFqT1Q0TGJ0S3ZQVnFGaU9HaWI2M3NYSkdmanBySTI0Z09PV09DenIwcUFpV3lrU0UxTzlSNXhR?oc=5",
+      "tier": "none",
+      "title": "Nusseibeh gains ground but UN chief race remains deadlocked - Reuters",
+      "domain": "reuters.com",
+      "outlet": "Reuters",
+      "country": "INT",
+      "pubDate": "Mon, 30 Nov 2026 23:14:58 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Reuters",
       "text_archived": false
     },
     {
@@ -21386,6 +22716,20 @@
       "text_archived": false
     },
     {
+      "key": "đồng nai chuẩn bị phát triển vùng đô thị đặc biệt ra sao",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYzFyNkpWYzhWNGdGWVBHbEFiYTVsRDFaVlQ5MlV3RXMxUTBsdTZhSnRpUmpxeks0ejlWZFNnVlEtbjc4QjV4NDdsRlFia2h3N05PS0xaekxDYURNa3E4amx4QVZTZGdKbUppVVJYdEJhTldwNkJwaHF5QkVzZHUtaWVJX1R4cmczeW5KT0cxT0JpSllIaVBuQzEtRFNrTlU?oc=5",
+      "tier": "none",
+      "title": "Đồng Nai chuẩn bị phát triển vùng đô thị đặc biệt ra sao? - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Mon, 30 Nov 2026 04:01:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-06T23:49:30.293762+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
+    {
       "key": "all the rare earth elements in deep sea fish teeth where do they all come from",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR3Z1UUJXRHFmWUt6dmRsbTB1S1lrVkQ1cUtQVHVMT2dmTnVnT05vemYxQVdfc1BjaUlBaUNsZmlGUlFmbmtXV0c2Tk5odzQyTlNzZ3NKcGl1UmJ1ekJjRFR4a2RnSkFWSWZJUjNpV0o4ekoxM3l2cGdrWEkzcVdvUjFWeXdQMm5Zd0M0MDN5NWNfU1I3czJ4MVdpQTlILTN3RnR4T0hWSVdteEJSY1lvYjhFaFpuQUhpQ0FTMk1zMm9fU2FleXQ0SjdsU0JGTkJFbXRSeW1icXgyTmJ6NkpkMFM3ck03bDd4NFE?oc=5",
       "tier": "none",
@@ -21957,524 +23301,6 @@
       "relevant": false,
       "first_seen": "2026-11-30T05:42:56.093776+00:00",
       "source_name": "CNN Indonesia",
-      "text_archived": false
-    },
-    {
-      "key": "kế hoạch thủ tướng luân phiên ở israel của ông netanyahu đổ vỡ",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYklybjZHaDBIOHhmSlA3bVVsNmdNbUxMMEp4Zk45VnYxWVlnTzZCR1prdjFCNEtzak9CbXRHMmRLZzNzNUxJR01Db3NjZ1d4bVkzR2JYV2l3eG9BY3pfODRJXzJycXBSREdvOUpBdmZhOGNic0g0N2JFZm5xdDNpVXdMMFpVSU9iQkV5aEF1S0s1a21Eb2E3ejRQYl9HQQ?oc=5",
-      "tier": "none",
-      "title": "Kế hoạch 'thủ tướng luân phiên' ở Israel của ông Netanyahu đổ vỡ - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 23:20:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-04T12:30:33.976340+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "quốc thiên bật khóc ở liveconcert đứng hình với màn xuất hiện của nsnd tự long",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmp5ZERrZDE2TnJ2X2JfcWgzYWJqczJFYWtQbS12X3d0WndjV0R2RzRuejR4cGVYNkw0TnBsSmwwNDk5UFZYel9vU0l3VUt2VEgxQ2pMVk9lNDVoT2QzSnJfQTVNWjExRi1vbXVLYlZGejlzRVdCclRfU1RFdGdLT0l4RjUwX1U3V1JBWWRDWkJRdGJ3eUJBTDhNdVBMNzBJ?oc=5",
-      "tier": "none",
-      "title": "Quốc Thiên bật khóc ở liveconcert, ‘đứng hình’ với màn xuất hiện của NSND Tự Long - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 23:15:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-01T13:43:25.635966+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "căn nhà không mái che tập 22 hạnh sốc vì tình địch thề không bao giờ lấy toản",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbE1EanhKNThZNjAyXzdBM0IyV2FrUHJuZ1dyd2F0SnU1eDNiV183SHd4SXNscFVudUhubmdBcnN3UzNXZk5wejVWcUpJTUF2Z0RXYUtyd1o4OHYxSmc4WHJiQVZHQnhOX2xWU05kVGVQSGlxS1dncHU0elp0SmFhSDlyR1hOd2t4NlV1aXFvbVUtSzI1TDg5U3hHQUNOczFEM2ZuU0U5bw?oc=5",
-      "tier": "none",
-      "title": "'Căn nhà không mái che' tập 22: Hạnh sốc vì tình địch, thề không bao giờ lấy Toản - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 23:12:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-05T00:30:04.341476+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "xe tăng t 80bvm của nga thích ứng ra sao trong thời đại uav ở ukraine",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRk9rSnpHRXBNYXl5djUtaDNsMDMxM3ljTG0wbVduUWJfdkN6U0FaTUFNcDdOMDRqeWEwei00ZWNIN0Q2TnVoeFN1d2ZxSXpJMDFiaDA3VlA3eV9DYjBwY1ZmakR6SlVFVTNqenpBVWlyM1pHcFhBdnk0dEdPMGc4VU9yLXpQci1VcUNoY0ZJdnVIeTJwYXZ2Z29FZ0xqNmU1alE?oc=5",
-      "tier": "none",
-      "title": "Xe tăng T-80BVM của Nga thích ứng ra sao trong thời đại UAV ở Ukraine? - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 23:08:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "西班牙總理桑傑士承認敗選中右翼人民黨與極右翼席次合計過半 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NEo0eFI1aHRQQ19ndWJINlFpTWkxNHliT1VXN2p2Z3ZZSXBrX2F2UVdRY2ZscXlCUzZTSVlHOHplbWczNW51M3c5MXNWc08zQmlpNmxuUm16YUMtQjFn?oc=5",
-      "tier": "none",
-      "title": "西班牙總理桑傑士承認敗選中右翼人民黨與極右翼席次合計過半| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 29 Nov 2026 22:58:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T05:42:56.093776+00:00",
-      "source_name": "CNA",
-      "text_archived": false
-    },
-    {
-      "key": "diện mạo tuyến đường nối 2 cao tốc mở thêm lối đến sân bay long thành",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaEJBVzEzVnBuYUk3OXNBOXk5Z05rdzdfOVJFWkZsY3pWY0thSVhrbW5zOXN1SnNwN1dvZUd3dmpYd0VheHRya0FGNlZuX0kwQ1pPV1hsLTBPSjNjV0k0Q1Rvb2V1VUxLQnFsWFoybGsxTEtwQmRxNjhCY25SOURRcDhxNzJoVlpnSG41S3JoUk95RzR0eWlDM010ZkpwWGs?oc=5",
-      "tier": "none",
-      "title": "Diện mạo tuyến đường nối 2 cao tốc, mở thêm lối đến sân bay Long Thành - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 22:52:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T18:04:05.386556+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "wamendagri tekankan pentingnya ekonomi berbasis identitas daerah",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORG5TajE5U1NUZlhwV3VldllpZDBfNGRKQ0syV2hYQUdkd0FpSnV2VzBWdUZJNVMxeGxNVHk4V083b0h1MEVyRFdCTzhqSXJVakt0ZUVnRUdBZGI2R2o5VXNpNHlqVTJTUHZSMDJ2Y200c0g1THZobVlOSVg0VTFLX1puWURldEJOaXdiWk1FWTlnQmFzbUVkUjAxQnNiZmM3RUtQQkZ4SVF2UdIBrAFBVV95cUxPV2x0ejRsU25JUVEwYTdpSk8tZndnU2tzSW1OREplc3Z1RW9CeERKb19DLXVGek43YkJwaTZxdzhpLXkzX1NhQTdoZjFmdHF5TnlPZWNsTEZ4WXd0UlhYell1dDhxMXVJOVZBWVlsMjdWMWVXVF9TN25PNExneGJaNDJXeHdRelB3YThxazVlV204VWl1c2dEYWEwWGRyYlFsSTRWMFhBMmRIeWEw?oc=5",
-      "tier": "none",
-      "title": "Wamendagri tekankan pentingnya ekonomi berbasis identitas daerah - ANTARA News",
-      "domain": "antaranews.com",
-      "outlet": "ANTARA News",
-      "country": "ID",
-      "pubDate": "Sun, 29 Nov 2026 22:47:36 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Antara news",
-      "text_archived": false
-    },
-    {
-      "key": "4 tháng ở tphcm của nsnd quốc hưng ở căn hộ cao cấp có ô tô đưa đón đi làm",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb2YwWTJYNm5zQUNNR3A1al9pWUtPOU8xNXZ5T2RsVmpwX214NzQtVC1YVEFhS3ZtVGpkWmV1MUNrTkdIMVpfbHYtdnprOUthNHdpTmg4QjRCTlNmX1VaVHBrc2p3bEpzRVZ0WUdKSUtlQzU1VXBMbm55WjhNNjgxRXFIdjlsUFEydzhkTHhuUkcyU3VpMlhsVVF3?oc=5",
-      "tier": "none",
-      "title": "4 tháng ở TPHCM của NSND Quốc Hưng: Ở căn hộ cao cấp, có ô tô đưa đón đi làm - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 22:39:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "thuế vào mỹ 35 mới là đề xuất chứng khoán việt nam đối mặt áp lực nào",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONzJvSDI1U2sxeDdmMTlvWi02ei1qdnRSaEZEVldHYWthSjZqUEdDSlJPbzBJeG5lc2lFV0dpbFhWZ0FZTklJWVVIRnVIMmdzWTc0Tk9XVDVRSWFBc0tWWUxfa1ExYmUzdXBvNWU4WTg5S2JYdGFEajczODlEc0xxb254SWJuQ2xqQVI4MGNNZmhub2VEVGgtWVFFRU9rZw?oc=5",
-      "tier": "none",
-      "title": "Thuế vào Mỹ 35% mới là đề xuất: Chứng khoán Việt Nam đối mặt áp lực nào? - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 22:30:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-05T00:30:04.341476+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "dự báo thời tiết 30 11 2026 miền bắc ấm dần trung bộ còn mưa lớn cục bộ",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOEtZdl9Lei15dC0taW9OSnFkMEM5cktkY3ZiUkZHRUxfMmw5Q1pRQlh1X1JoMnRfM0hrbHJYSnJ3blptT1BCT0xueGwxck5Tc1BzdEQ5QXllVmgwdk5yTkRBSHhCRzhBcjdESzdQUXFscFdPazhaeGpzR29HS2xqZ3JMMkxjOUtnWnRWcW1rY2Z6SU16bGhOM2JMYnNDV3c?oc=5",
-      "tier": "none",
-      "title": "Dự báo thời tiết 30/11/2026: Miền Bắc ấm dần, Trung Bộ còn mưa lớn cục bộ - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 22:15:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "bứt tốc trên loạt đại công trường giao thông trọng điểm phía đông tphcm",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFcxS3pqUW9pTXAzQi1Zai1IVy1YMkpObFVfd0lXWHNTeVZ5cjlQQmtjUDZXMERZWThnVzRqRlhOYTFsekRmQmZmTkRzQVdFTkMwZ0t4Wno4V3NZMEg2TmgzeUJsWGh6Vm9rWk5hMXlXa3hlWEF6SmNUVXRiVVJrT2hNUmR5Rlp2V1hQdWpfVXRjRzRiYW9nXzhVMVg?oc=5",
-      "tier": "none",
-      "title": "Bứt tốc trên loạt đại công trường giao thông trọng điểm phía Đông TPHCM - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 22:06:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T18:04:05.386556+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "pcg confronts chinese research ship off ilocos norte",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUFlKdkdtRjRIdVpyc3N3QW9GOXIxU1ZWYzJweDg1V3FBY2tKbXJjeWloUzg5ME5DYUlwZlYxa1VZT0I5MEFJU3praGYwUU50Vl93Smk4YlZXVElVcV9aYTRLWVpKWURTN2hlZkxzck9NZ0ZiMWdIWVM3RE5jbjRmZWZEdEJpQVI2RkhRbzFR?oc=5",
-      "tier": "actor",
-      "title": "PCG confronts Chinese research ship off Ilocos Norte - Inquirer.net",
-      "domain": "inquirer.net",
-      "outlet": "Inquirer.net",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 21:40:12 GMT",
-      "relevant": true,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "Inquirer",
-      "text_archived": false
-    },
-    {
-      "key": "my take the eu is in decline asia shouldn t be celebrating",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbUJBLTlOUXl4VlRJVWwzUFhFR0ZmWUg0N0NTN2Q4bHNYSzJ0RmdyNTB4UzVjd19qbmV0MElYUFhocHJpNERPU1E5NlJCaFRkMW1hTktTcmsxQ3F3MlIwQ1dDU0FFUnFQNXJxelNzU1ljZGZydDQ1MzhNUXdDN3V5TWFua0UtelV0Qmh2NnRWUVpBNmc5RUZzQWZsZzBjUHfSAZ8BQVVfeXFMTTh3VHJicFdxU2E4VjlqZVpvV2J4RXU5WnRHZE04ejRpSktqcXJFWjMwSFBJLTN2SHpxUFE4T1J1V3ZnWldabE11M0Itd2JOemdqd3AzTTZWOThRS3hTd0s4ZXlwRy1YS0NQdTJZSU54dTZIQWRwUWt1ZDZDWmR3LUREZFdXZi1zeFh5bUpmQjA0QVFObTVxdEppRUtLbHhN?oc=5",
-      "tier": "none",
-      "title": "My Take | The EU is in decline. Asia shouldn’t be celebrating - South China Morning Post",
-      "domain": "scmp.com",
-      "outlet": "South China Morning Post",
-      "country": "CN",
-      "pubDate": "Sun, 29 Nov 2026 21:30:08 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "SCMP",
-      "text_archived": false
-    },
-    {
-      "key": "prabowo rockefeller institute sebut mbg investasi terbaik negara",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVVZHbXUybE1IRkpCa0NoaEh6MHRSODJXT2pkcl85d3VRTTktWjNKVzRSU0pkV0M1UExIWHYwTHdHNGVjNUNKWXdiaDAzcXAtNTRFRHBkam4yX3VCdmlsaE5UM1FQZHVmOGtDSkxIRVE1S2drdFp0aGNiVHRSVXl6d1dHYktpUVpocE5reWJmTm5DejlXQXB5RWRHZ0dWNHg3Zk5zczAtRnFQQdIBrAFBVV95cUxNbnR3RVRoVFJSb0MyV1I1TVV2ck95TUZIdFAxeGVTVm5pRlBid2tfc2wzWG5YbTJMR3QxNlp5ZGJyVlZiNGk2RVhLUnAzay1mRl9GNHhMNDJaM28tdGI1U1BKOFdURlI5THRhdWttR0tCa2dITkZ6dkNGMzNJTHZZeUYxM1dHeVUzMEdLVDMzdUkxSkJfVS0wRndpUF9OVTZSaUg2M2V2S2NOVXJL?oc=5",
-      "tier": "none",
-      "title": "Prabowo: Rockefeller Institute sebut MBG investasi terbaik negara - ANTARA News",
-      "domain": "antaranews.com",
-      "outlet": "ANTARA News",
-      "country": "ID",
-      "pubDate": "Sun, 29 Nov 2026 21:12:36 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Antara news",
-      "text_archived": false
-    },
-    {
-      "key": "以色列內閣批准國際穩定部隊先遣隊進駐加薩 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UUnlnZEdSRWhIMnE1bWFBSVNTdG5uQ2ZoOTZrOEotbFM5YTZOakJka0FqRkxWVGk3RVEydFZzUXU5SFdLeE5hc0JXMTRGc09LTlkwdnU2bjhpMmpoLUFB?oc=5",
-      "tier": "none",
-      "title": "以色列內閣批准國際穩定部隊先遣隊進駐加薩| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 29 Nov 2026 20:59:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T05:42:56.093776+00:00",
-      "source_name": "CNA",
-      "text_archived": false
-    },
-    {
-      "key": "華郵 黃仁勳聘菁英律師團隊備戰國會聽證與川普私交可能搬上檯面 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CYjBHdkJpX3h3c1FOTEc2eVZqM3dMc0NYU2pjamxDNi1lMGlBRURQSDVaSTFqSGROd092Qkxxc0x4NHZaNzIzekxBRV94dlp0em9sRmtVX2pHZHBOWUYw?oc=5",
-      "tier": "none",
-      "title": "華郵：黃仁勳聘菁英律師團隊備戰國會聽證與川普私交可能搬上檯面| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 29 Nov 2026 20:38:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T05:42:56.093776+00:00",
-      "source_name": "CNA",
-      "text_archived": false
-    },
-    {
-      "key": "世界秩序 共助 で守る時代 強み持ち寄り危機拡散を食い止めよ",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mM2dBVV9kSVA0aGc0Nlcyek5wYjBnblJtX3cxWGVZSXBYLXctSGwtajExT2s4VjY1U0YwbnRxX0VGUlFDdC1SSWZNVmFoalg4akZJUnA1cDVpclFCaF91bk5scjIwRGtJTnd6YQ?oc=5",
-      "tier": "none",
-      "title": "世界秩序、「共助」で守る時代 強み持ち寄り危機拡散を食い止めよ - 日本経済新聞",
-      "domain": "nikkei.com",
-      "outlet": "日本経済新聞",
-      "country": "JP",
-      "pubDate": "Sun, 29 Nov 2026 20:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "Nikkei",
-      "text_archived": false
-    },
-    {
-      "key": "世界秩序 共助 で守る時代 強み集め危機拡散を防げ",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mM2dBVV9kSVA0aGc0Nlcyek5wYjBnblJtX3cxWGVZSXBYLXctSGwtajExT2s4VjY1U0YwbnRxX0VGUlFDdC1SSWZNVmFoalg4akZJUnA1cDVpclFCaF91bk5scjIwRGtJTnd6YQ?oc=5",
-      "tier": "none",
-      "title": "世界秩序、「共助」で守る時代 強み集め危機拡散を防げ - 日本経済新聞",
-      "domain": "nikkei.com",
-      "outlet": "日本経済新聞",
-      "country": "JP",
-      "pubDate": "Sun, 29 Nov 2026 20:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T05:42:56.093776+00:00",
-      "source_name": "Nikkei",
-      "text_archived": false
-    },
-    {
-      "key": "spain s right appears on course for majority in election survey shows",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLV9MNkg3RmRYc3ROTGQzMVBrTmdfaTVhRUVEdW5sZ3VjemZhbmNkMjF4Mnp6WUVGYjVUTUJsclMxRmVGQzN2cGEzaHZqX2d6OTc1NjFSdjN6NVpReW92RnhKbkRpN1dQVjdNcFFIUkNIc3hSUmN3OURBc2hELXZicE8wZU4zdF8xVFVYNHF3M2Y3LU1QcHJCekNRZ05oQWNWUWtheEtGQlEtLW8?oc=5",
-      "tier": "none",
-      "title": "Spain's right appears on course for majority in election, survey shows - Reuters",
-      "domain": "reuters.com",
-      "outlet": "Reuters",
-      "country": "INT",
-      "pubDate": "Sun, 29 Nov 2026 19:09:43 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-05T23:43:16.844759+00:00",
-      "source_name": "Reuters",
-      "text_archived": false
-    },
-    {
-      "key": "prabowo ungkap banyak negara ingin tiru program mbg",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHBLVlg0ZnNNdll3MGhZeG9VbE1pSkxqajVqUkNyRGRxSmZWYWRTT01QVnZCcUFPbzBwLWljNjI3NWpsYzVaYk0tWUNzRWY4VTlOeGtsQl8yeUdJcE93LTR2eGJFb1A4ejJXNzBRY2VBVTVMRnhEaDZxcVNZM2dDMVVsMWpGRDFuMjN2UlNDeC0wZWRNcEpRRNIBmwFBVV95cUxOckUxakM5aDBSQk5yTWVmMmRIR2tOaTZUSXdOT0dlS0xKWnNiVXE0bHNzYXEwMTRwMkpkR0p1d0VlUjlMUV9sUEZVVlU4dU4yRVg2RDB0NzAtTUpSaEY0VlBRMUthNG4yV3B0ZkJfUWxnUUdDX2taTkxPTllHdm1SckU5N1ladlNUOENvcUZqMXhILUtiU1BWeFBEbw?oc=5",
-      "tier": "none",
-      "title": "Prabowo ungkap banyak negara Ingin tiru program MBG - ANTARA News",
-      "domain": "antaranews.com",
-      "outlet": "ANTARA News",
-      "country": "ID",
-      "pubDate": "Sun, 29 Nov 2026 17:48:52 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Antara news",
-      "text_archived": false
-    },
-    {
-      "key": "prabowo sentil influencer korbankan rakyat demi kepentingan pribadi",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON1NUYXFLc0x5MzFpMFR1bC12VVAyd1pUZHFxUHpYWUEyb1NrWVRFY2dKMzdRbzBDdGVHSGY2RXBYenp3ckszcklrNWg1RUJZTUtMODJBdV80U3NUeGtSeXRuZUNmQ29UU3R1UW02N21yRVhaMXNYVkVoQlI1ZExBSkhKR0F3cWp5UDA3ZTFnZGctakdXOHdEcDBTMWNKckhsLUtMLWp4c1U5TkHSAbABQVVfeXFMUHBVNjd3YnJXdkRYRks5aEsteDN6cTdRMm0zbDZhbmZ0TE5IZzBNZVY4blV0S2RuczV1Tk55Y2wyUXZXWUpiS3FZUXJ3V0VCMWlNeUtsRTJqdmh2OUhuY0tQbUkyemotWDQ0cnpSMGdydmdrQjlWS2tOS3BGYVNNTkh6aUZrSDhIX2NvaXU2QWh5R3dwcDhDVER4UWd0QVd2em1tS2lXTjlwYjJuRzVYOXQ?oc=5",
-      "tier": "none",
-      "title": "Prabowo sentil influencer korbankan rakyat demi kepentingan pribadi - ANTARA News",
-      "domain": "antaranews.com",
-      "outlet": "ANTARA News",
-      "country": "ID",
-      "pubDate": "Sun, 29 Nov 2026 17:33:37 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Antara news",
-      "text_archived": false
-    },
-    {
-      "key": "hai cô gái bị phạt vì nhảy múa giữa đường trên đèo mã pì lèng",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVTdfV1JpWURKUEF2ejY5ZkNpQ1BVRXo0alZqV2JVZHBISW1BZTFrVnM1bWJZVnRmdEZOU082alNnX1lPNE9hMTZYbGNITlNDSTZ4aDViNjJBUEs4MDFrNGZkUk5tX0lkaXRVckFTS2VleDFOOUY0Mzk2V0lvLW9uSEt3cHk5S3VxYWZXUDJrZDhudXhIdldyeUZqclc?oc=5",
-      "tier": "none",
-      "title": "Hai cô gái bị phạt vì nhảy múa giữa đường trên đèo Mã Pì Lèng - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 16:33:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T18:04:05.386556+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "duterte s icc case what to know",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYm1tNmlMbTlSUTUtdHhyWld3N3RuNnBnMDFrWlY1aEMzRGU0RTFmbTZyWFBrbnhHelNzNjBkSV8wdmNCaXJUakhHOEFOS3dwX1dEQWJTcjk2WHBoSjR2RmVZQXB3RFVIY0pKTXZ0T19LNk9hSGhTTkZZTkJMWVRWeUFfeFZ5Tzgt0gGPAUFVX3lxTE1pUmRzaGNVZWxlQnYtQnZ2ZnFramV4cHRGejlJMTFCQzhHbjhjOXRNR2EwbURwRnZUN2RUY1ljbzZwS096bEFxRHlSbDZGZjI0emRTZmlCVWpZYkhiWGM1eUpCdUQ4czdrV1ctSVN1eVYtcmxvdGUyMEF6cERVTUI4QWw5MUVwZ3FYazFhQy1r?oc=5",
-      "tier": "none",
-      "title": "Duterte’s ICC case: What to know - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "duterte s icc trial begins",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHNmbmpUdEo3U0lLRXRMSF9YNzZHcXY5VXVJSWpNMHdTelVBRTd1ZTRBTEpGZEhBX1JmaUQ3RkR6Y3ZVRHVsTUw4YWxNOHJWMlRLblpUR1dTX3ZVeDVDTWg4RVN4cWJsOU9yWDJLcmgydWt1VEJ4cENIUER1YjhvU0pTSksyUdIBjAFBVV95cUxPMWM4STBFS005dDQydFctTktVdjA0c0tfMEt5OV81T1RvLWhMcW4zekJ1dFF5U2JlZXE0UWlkX2lhWFh3QnJ4XzEzNzRacnN2MHZocnJHQWp6bVlXVnBLYU5HWUNHWnY3R01ldFdTQUFQRFBZbW9sY2lsUDdZVFE4OXpoRnNocFNxbkpqVw?oc=5",
-      "tier": "none",
-      "title": "Duterte’s ICC trial begins - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "senate may impose lockdown if vp takes witness stand",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXpWNUVmQ05kMTJXOVpmNHlQRFRmVjhIUDZpUW14cF9SdjVudkMwZjBtNzFRa3JISmt4WGtjVUFRT285c1J4eHFjSlF2UHc5NGp3TlhKcGY5cnFoMVpWQXFjdnZlcFVkWGVVOXlzTktxekpIWDFlbFFvUER2ZmIwNjFKUllhNm1CVjUxTGtRaC1Mc3dyLTlEVnBVbGJrUHp4YlZHMkFGeU80Z9IBsAFBVV95cUxQSU5YbmNtRmU5a3pkLU4xWU91R3pXNDZzVGJ3STFFc3R1SG9QVTQ0eU9aUFRWeHZyaWlhUXdHMEtYc1NpVzVtODdGT2M0VVpkRUI2UkVUa1NueGE2Uk1WVHU3V254SE4tbzBrVnVwaHBUZUJRTG5DU2JKUHZPaFZaa01PbUROcVU5ek5aeWZMcTJVbkhfdUNNU3JNM1V3cnN6ejFkY21UTUF4VUQ2aUVtTA?oc=5",
-      "tier": "none",
-      "title": "Senate may impose lockdown if VP takes witness stand - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "ping mahiya naman kayo 2 0 needed",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN1liWV9oSkY0LXJoQ25xQWtEX1o4SmdNRzdFYXJXNERENjlYanQzV05ITEhQbWJycUdmQjh0RDIxeFg3ZE0zSkdSS1pnZXRONFFjLVgyeDdYeEtVZTR3YUhQSnJpcmhLM1paaEpXcW82ME8yQ0RESlZUejdpVGdMOGRDMUhzMFh1WGRMSHljRQ?oc=5",
-      "tier": "none",
-      "title": "Ping: ‘Mahiya naman kayo 2.0’ needed - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "sara to testify in impeachment trial on december 4",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUdGWUxWMm9IdmVaM24yZXZRNFdBTDAwWnhINVVpT0ZwOHVrS1JFOE5uX3EtaTBxWm1DdEMtcC1vOXlXbWJvQU5KQjF5MU5tSE1jaS1rTkJjSEZ2TDhOaHY3elFYaWxsY1MwanlhRWRDT01sM0hYdndOZ1NsSTV3T0oyeG9wWmhCWTlqZW1vaWxsX0hrdy02NXc1NNIBogFBVV95cUxNd09QbUNoSkY2UHRCWGZfRmRvSjdxcmRwTGJoSlFObUNrdlpsb0hsSUNyUXdYamRQdElIbmd3TXc4Zm4tbHE1ZmFzdmh6Wml5dlpjV0lBbEh3cjJKZXMtOHQtSlFNbmxESTAxWWw5d2VpZDVPZGJGaXBaUWRLWEczZ0ZQaE9MMUhYdVZzUFowZm5NT0NoRGNMWDV3VExtREMwUUE?oc=5",
-      "tier": "none",
-      "title": "Sara to testify in impeachment trial on December 4 - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "palace 30 pinoys lured into russian war located",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSlRLSDRhMjFvU3BZNXhZVExtSGZ4OFhNLVBXRkxQREJidXJZb000bGZYSHNQd1BEa2g0X3VOV2ZtalloeDlybGJ4azZPXy1zTDNqMFlsbHh6enh3eWlQVWdFckZYc1JLeHhrNlVRRUo5OW1rTjVyR1dMZ3dveWZBSmdZSm1FS3dnNFlRcEdmMDZIb2JPcF8zSGJNNy3SAaMBQVVfeXFMTkFIY3VqUlQxVkg5eHEtWTc1bWNodlpJY05aakRmNy01Q040dXY0dk16bVljX0FiTW1CTGJfQk9xZWYyQm9CWW1oZmpueXM4ZmFkeFB3YlRXTkxOVGh2LUdHbXVtbTRDMWFLbGU1WUdvbDhHdGsydktEbF80XzZxcXF3bEhiSU1aeXI2bTVuSkJneWFEZlpKaWpLSVo4TWtsY2N2Yw?oc=5",
-      "tier": "none",
-      "title": "Palace: 30 Pinoys lured into Russian war located - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T05:42:56.093776+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "martin to get bail ombudsman slams propaganda",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTVfVm9KZmZyUHpLak5FZG5aRDE4UU85WXpjQXBoaWo2LXpmeTBpOENQS19uT1BoVWUzUHNCQXFIU2d1UHExcmNzc2JJYlp3ZWtRbjRndTFYLXg0RUs4U0FZZS1aeTFYQUlDTjdhejVBZnhPVDJvOFczM0RoXzQ1YVNENG80Y2pZajlEc3RQc3MxRVY4QWY0VFV1anXSAaMBQVVfeXFMUDI2cWxObGVqeWlWMmdDbHFkUWtaY3NtZHRVMTZTTmctdHUwQnR2MFJFQ09CaFR4dDFpOFhhWTFRWXVHbzVibVRyUUFINUdXeUdvNVo1ODJvcjhoLVNVN1h1TktLbWlQZi1JSFlOQkt0Y3ZXN1ByS0VRYnBNQlFsMkNDa05uaHhhS25PemMyQ1VVTWxvbDE5aXIxQi0xV1YzQld0SQ?oc=5",
-      "tier": "none",
-      "title": "Martin to get bail? Ombudsman slams ‘propaganda’ - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T05:42:56.093776+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "pcg challenges chinese ship off ilocos norte",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3RXTXRzaUtySWtUQklRaTB2OXFSTG9HNnlIR2R1eG5sTWtpQVdNRFQ4WHlrdDNHbnBtdnFULUc4aDlhZjRweC1fVDZYVlg5XzZ0UnZxdV9TcG94bmtrVzN1a3JQdXQxSWJCLVNpcnk3ejIwQy1TX2VtcWhsNnpxaTFDaEpydUp0SXhNV1NjcUJmbHJxdzY5ZGR30gGgAUFVX3lxTE1BbFFZSE5BZVdFVzVtRm9Ka3hPQmRWTjUtYzZlbGxTZm1iZU5nQ3N5Qk9UdEFnd2FjWTNKSFpCSUh1S3FDSlUyNGhEWUtTQXFwMzlQMFJkUDA4elRyenBhQTlncm9pRFhiWHRfR2ZQLTRlNE40blBWQWpMd2VvZDc5b1E1UEFacjV6d3JXTDZSaVNuZG42d01hWElmQnlQUjI?oc=5",
-      "tier": "actor",
-      "title": "PCG challenges Chinese ship off Ilocos Norte - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": true,
-      "first_seen": "2026-12-02T14:47:36.986874+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "mvp mpic expects p30 billion profit this year surpassing 2025 level",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTNqUjlDeEVMSXRIclMyWVNCd2ozb0xjVkhFak8yNlg2MEpmdWlJTWJrbF9NalpTamtMRngzSU5IVGozZzdEN0RPYzFSNDNNYmlheUZzOWhlU2o4ZndCUVRwNlc4ZXI5N0xGWXFvRGlYdzdsem44SEFKSUZjMG95bVc2a0QydThESDFmTjJPQmFtbWVoTWRpOVRjX1I1UnFiNFVQNVNxeVNSYXVRUDJKOGxqZUREZ9IBvAFBVV95cUxQYm9tYl8zbko5MjF0d2llZFNFbktjNGpCX1lZNWpDbUlSM09EdXBGRGNfMG5qd3RaUmZLcEs2OWR2MVROOTk4Wm1zOG9NQ3RBRkNseEJzYXR1T2dfdG0zWWxEbUlDRWVQajFWYjNySXFDWHp3T1FqRFpIZXh2YVRGUjFVT2pTeWl5dGVldHVNeW12RklRUmpnT0lnNWZZak0tSmJXMFRrWXBsQmNvc1ZnenpkSUFwMFRCZTFBSg?oc=5",
-      "tier": "none",
-      "title": "MVP: MPIC expects P30 billion profit this year, surpassing 2025 level - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "binance eyes philippines license for stablecoin services",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTU05aW1aOGxvcUxpSjlWcWlHQVJJTm9Eak1sR0wxd05EVmVhREVBOEV3WGF4QWU0Q2xpTExkT0hJdlE3RUJXUzhGTDNOSWlvQm5WTWJ6Ri1rZ1pJc2h4TGJiNlFsNXhndGhEam5TRHdRYWlEcnVHelc0RXNKZ3F0ZS1OdzRMTFRCR21YNlAxSmlRWFpLSVM1MXJLdERKRGhveDVmNFlfd3DSAa8BQVVfeXFMUG5JeHBrMTdpbVJaM2pNUnFiMUluMUdWbzlZZHVJeFZfZEg0TnVsaFExdnpPRVBRVlhmV19tNVc3YTc2OEtlckN6NmdNZkxnc3hHNmFiSmtLOWVyMHpQUVBTRlByb1FNbjNWQmE2YTRBQ0VqT3lGbE9jdXVVd0JoNVJsNW1Qb05GOUprT1JvUDM4OWhhLURwYU1rLXZmQ1I5am9OYUJuTFAzZjZmNGtMZw?oc=5",
-      "tier": "none",
-      "title": "Binance eyes Philippines license for stablecoin services - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "our shipping industry needs help too",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRUJTYTBRcDVDRDgwVVI3WVJIYVhrVFh0TjRVcnBYVUtjNXZ1Y0laaFFBSlVXeWNCeWt0T1U5MVdiUG9GM1FZd21wTGNJWG9MMzlqekxJbjlaUHY2MHR3UW0xV3VLTzlaZHFlTGU3QTE3c2VuTkpxb2FhTnlpSlhMS2U3cUF3TEZndFgya282OF9SbGvSAZoBQVVfeXFMUEpzOXAwRHh4MjVNSWdKX3A4TDhkbG5nYVFJYUZiQ2RmQVQzYlVKSG1IcjZfQ3RDSlVpbUVCMWFsZUFPTU02VmIxYlNkY05uYUk5MHlzRWlsS1pkNHlGM1o2ak5FX2VzVmNaMURtb0FiZU1maFEzRTFWLXE0R0FVYXV6VUN5MUtubXJxd2RESGNwT2JLUWx0NWV3UQ?oc=5",
-      "tier": "none",
-      "title": "Our shipping industry needs help too! - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "marcos to pinoys live out the spirit of heroism",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjlJZDVOY25XX1ZjQnFBWExGZGFoM1hlT1puTjZYX2VNNDFiTnk5ZnNXQVF1a3pMSjBsVVpRSEFoTmNob2RoWlE4RjF5bnRBeFNsMkxzbzV2SWJrMGx6S0g0TDh0T2QtU0lJMWswTzZvWUprRGNCR3Y1TV8zb1NRSFE5U3l4c2o4U3JMc3Z5VVBkeFBEQUHSAZwBQVVfeXFMT3VreUI1WTRFX1M3MGxoS3dRMWhrbDVqYXlLT1Roa0VRZ2dEOHFLUkFqby1kTHlibVZCUjFrVk9YZE90OTFXRWdfUEhlTm9CNDExLTFDa242WWhleXhvb05yNFIxUUJlb3JYd2NrYkp3S1h3NjY5d2pwX0hPNWhWWGhWRFZEd0RnVWdKQ25DV1VLdmIyZGIzT0dpM3Zs?oc=5",
-      "tier": "none",
-      "title": "Marcos to Pinoys: Live out the spirit of heroism - Philstar.com",
-      "domain": "philstar.com",
-      "outlet": "Philstar.com",
-      "country": "PH",
-      "pubDate": "Sun, 29 Nov 2026 16:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-04T12:30:33.976340+00:00",
-      "source_name": "Philstar",
-      "text_archived": false
-    },
-    {
-      "key": "cháy ngùn ngụt cửa hàng thiết bị chiếu sáng khói đen bốc cao ở bắc ninh",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXFYOWd2eG1TT1JqUUFibWlWRjFrMWtXOV9xQndSU3FTSGxyZ0kyY19qRFVVaVp4enp5UzJNcGpKQnBWZ0FqMk5vTFNFMXp0ZnFDVVdqUWQxQTdSTk1FbFpudTBXdzVuRm92ai0zWF9RUHBWQVBrSGVWUmxJOFptV1RaT1BFZEE5WFdmZ09pNkFBQQ?oc=5",
-      "tier": "none",
-      "title": "Cháy ngùn ngụt cửa hàng thiết bị chiếu sáng, khói đen bốc cao ở Bắc Ninh - Báo VietNamNet",
-      "domain": "vietnamnet.vn",
-      "outlet": "Báo VietNamNet",
-      "country": "VN",
-      "pubDate": "Sun, 29 Nov 2026 15:39:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-03T19:14:24.017142+00:00",
-      "source_name": "Vietnamnet",
-      "text_archived": false
-    },
-    {
-      "key": "馬斯克 google有興趣向spacex租用更多算力 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBranZpX3JlVzVQenh5RlJQQnFJRUNqaEZDSVJ4VUxJOUZIME8yem54SEMtSEppLWJYdzdGQk9rRFRxNGhjRmc4LVJYam1RWjQ2UjlDczNKbkNad1VIRUJN?oc=5",
-      "tier": "none",
-      "title": "馬斯克：Google有興趣向SpaceX租用更多算力| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 29 Nov 2026 15:29:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-29T23:37:28.930393+00:00",
-      "source_name": "CNA",
-      "text_archived": false
-    },
-    {
-      "key": "西班牙國會大選開跑4大黨領袖呼籲選民踴躍投票 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uRDJEYnZpNnZKZDJpR29KbENTdmN2V1dlRjgxT0QtVmlTSm0zajFtNHFaeWdvdm1SVk1KRzBzQUdxT1F1Vkw5MUhtcmJuZUpRWWI5ZFBpVUJQQ01xanRv?oc=5",
-      "tier": "none",
-      "title": "西班牙國會大選開跑4大黨領袖呼籲選民踴躍投票| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 29 Nov 2026 15:14:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-11-30T18:04:05.386556+00:00",
-      "source_name": "CNA",
       "text_archived": false
     }
   ]
