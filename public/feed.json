@@ -1,12 +1,110 @@
 {
-  "generated": "2026-12-18T17:24:30.658471+00:00",
+  "generated": "2026-12-18T21:42:49.816384+00:00",
   "window_days": 7,
   "n_sources": 0,
-  "n_items": 620,
-  "n_relevant": 23,
+  "n_items": 652,
+  "n_relevant": 22,
   "new_this_run": 0,
-  "archive_total": 15347,
+  "archive_total": 15388,
   "items": [
+    {
+      "key": "asean 4 0 confronting a world of normalised disruption",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFJVdU55bkVQZTdFdTFLMlYtNi1ha2wxWndOdzlOVEN3YktDQk5GNktPOXR3UHhkUWhoVXI2UTdESUREV2tYSklicld4SzJIdU5NZHpzOUdNQ3dZeVZpd0sxU3pSR3FKSHV3WDZOSVl6U0YwM1JhSVc0aUFweGFTLThZZFBiLW9KMWlJcFFHZGZjRWVvalE?oc=5",
+      "tier": "none",
+      "title": "ASEAN 4.0: Confronting a world of normalised disruption - The Straits Times",
+      "domain": "straitstimes.com",
+      "outlet": "The Straits Times",
+      "country": "SG",
+      "pubDate": "Fri, 18 Dec 2026 21:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Strait Times",
+      "text_archived": false
+    },
+    {
+      "key": "breaking china asia hk news opinions and insights",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zelI0TEI0cnR6azBOaDVaVktOUmxyd3Q2Z25MMFdPNHJzRG82dnNrOGZZWlZZMHdzSDRuWWJWSUFDRVA3V25yYldkaTdYSUZ4MDllRVQ0OElSUHAyREc3N1hsZnI?oc=5",
+      "tier": "none",
+      "title": "Breaking China, Asia, HK News, Opinions and Insights - South China Morning Post",
+      "domain": "scmp.com",
+      "outlet": "South China Morning Post",
+      "country": "CN",
+      "pubDate": "Fri, 18 Dec 2026 19:49:58 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "SCMP",
+      "text_archived": false
+    },
+    {
+      "key": "what happens now the philippines vice president has been impeached",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbzZSVEdmWjlkOU41RVJSVHYtZE9mOERCMzZOd0syX3I3ZERtbjJHbmRDbzV0ZF9IUnRyZDZYazdnR0J4VFhfWWdRd3FZdm5RbmJ4TlY3SkhtRDZKdEhSUVQ1VGVJRFB0WVB0T0JFaklUNmdKMWZONkltd1c3eS1fZXgwUHlrZlFNZURz?oc=5",
+      "tier": "none",
+      "title": "What happens now the Philippines vice-president has been impeached? - ABC News & Headlines – Australian Broadcasting Corporation",
+      "domain": "abc.net.au",
+      "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "country": "INT",
+      "pubDate": "Fri, 18 Dec 2026 19:13:57 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "ABC News",
+      "text_archived": false
+    },
+    {
+      "key": "air force officer explains decision to become a conscientious objector amid iran war",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzhKRzJWZjlXdmZlVUk0RmUzT2doemF5cUE0RkVhOTFXd1BtLUNoam1wWjA0MWxvRDJhY0RmZDI3NjVLUGh3MlJMT0NmZDBpZVRiOVhlU1NpU21mNTZjaUxkOHFsTkFnZllBMzlFajlVdlB1WVFXMjRmQk82ZzltNXpOMVNsX0gtQWFrQlJTbTc0RnVQLVdlRlRFVGFnT2tqM2pPa3NGN0ZRVV9rUE55bnRIR2UxcDJKeWl1TWNRMkctQTFyUHNSMDNuRnRzdHNxOGZmMkxOYmtLV3JEVXc?oc=5",
+      "tier": "none",
+      "title": "Air Force officer explains decision to become a conscientious objector amid Iran war - Military Times",
+      "domain": "militarytimes.com",
+      "outlet": "Military Times",
+      "country": "INT",
+      "pubDate": "Fri, 18 Dec 2026 18:35:28 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "president is dead wrong for supporting putin in ukraine negotiations senator",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzFtLUlSS2lqajZ2MjNTbEtDOGtUdTF2S1pPUTU5bUxUbWZmV1pYN29SNzhfamtITnRFSmJPZGxhWk1DQ1EzTjJDZGZFTFV3MU5zLUhwVTZZNkpNWEpiX0h4eEdCWTZzczItUWtUcHFVQkx1Z25RLXd4VlAtWG1mSXRDTXhHWl9GOERuNmlxb3lEWTRxV3Q0bmlyc25NdXItcE5QQmh6TnpYeGZxX296MU1kWnR5TDczTkg5RHZYN3N6Zw?oc=5",
+      "tier": "none",
+      "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator - Military Times",
+      "domain": "militarytimes.com",
+      "outlet": "Military Times",
+      "country": "INT",
+      "pubDate": "Fri, 18 Dec 2026 17:36:40 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "tử vi tuần mới 21 12 27 12 top 3 con giáp được thần tài độ trì công việc có tin vui tình cảm thêm viên mãn",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc19OZlR5NjNCLUIwX3pldTl2M3cyTHppbHFkMXBvYWpoNmZVQ25Nak56blhEU1RmN2djbndjVjN4RlJGQ256eFUxZDZHOG1VcGdibEV1M05uLU9sNVRFNVlmQTdVczhWVzZrd1J1dnA4SmVzZGc4VmtQUWV5WXAzTWlqaE5PQzZiaXNtSTFhYkhzNXdtSndjZlBtXzh2aFREb0lFRkZWMXV6b043RHl2Rjg2VGlBenJGVERXNVRsd2ZkRTZlZHRTM1NMZTFidFIwczAtRjk3YmltNWV4Mnc?oc=5",
+      "tier": "none",
+      "title": "Tử vi tuần mới (21/12 - 27/12): Top 3 con giáp được Thần Tài độ trì, công việc có tin vui, tình cảm thêm viên mãn - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 16:59:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "company pledges to donate psilocybin depression drug to va pending fda approval",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZDNobG5kdFlvRERTSTNia0dmRUVfTi12NVFlUlgxMmF0SUx2ZGZPQzMydENTdnpfTmUzQkUtMmI5QXYyTFN2cy1RSXlzUnlyTzA4SHpMdkh5dGlraXVZX2lKN2xLa3ZGQzdKUFVSWDRpSjNDYXJfejhBZUhhYWpNQVluS1Y0cUhkWU5GSFpwbnBCemtldFd5eVpQRDVzSFdRaUVjNWpfOGh4c0NETTZIR2JiUk4tNklyRXBmdW9rTjdYcGhjOFBIU2Zn?oc=5",
+      "tier": "none",
+      "title": "Company pledges to donate psilocybin depression drug to VA pending FDA approval - Military Times",
+      "domain": "militarytimes.com",
+      "outlet": "Military Times",
+      "country": "INT",
+      "pubDate": "Fri, 18 Dec 2026 16:48:50 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Military Times",
+      "text_archived": false
+    },
     {
       "key": "cụ ông 70 tuổi nghỉ hưu với 8 tỷ tiền tiết kiệm lương hưu 51 triệu tháng vẫn cảm thấy bất hạnh cả ngày ngồi thẫn thờ ở một trung tâm thương mại",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPb3JZWUdZLTVYX0tXUmNNd0Q0bFdKMWgtMVVTdlByT2tyVVRjY25EVHMxOW5JZlR6N0pyOTNiMzlSTzg3M0QxNXhyUEpZeExmaGFadUU2dV9zbmd5YjVSZlNOTS1xV3RXX25VWVMzcm9HOFRQcmtzTTFnUEV1ck1Wam1vcFVNNHo5X1dxaHV0OHJCemx2a1Q0VkNQVTJWSVR5SVNCLXJVS0NOUGVsMW5JendyUTZiZnF6TlozVDFPamlEM2puUzNhZ3NSSDgzSU9maW5xNFZTbEZGRWstbDExV2dqUWJTcjB5cE9xZmxXSTRZalNtMTdMX0dURjlYX3pTMm8tRFVCVklTUHFNSFNZ?oc=5",
@@ -19,6 +117,48 @@
       "relevant": false,
       "first_seen": "2026-12-18T17:15:22.973929+00:00",
       "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "finding the signal through the noise",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFd6TWxzT3Rsc1JnR3kxT2YxYkZLYW1mMXFKVVFURW8tYkN2QUlSbjhKdklLSU5udkd4WjNNUWZTYll5ZHpJY09XbkxlbFIzT0N5VFNmTXByNG9CeVpOeFBlNFdUTFFuUkdiMzBac3NQNGU3Rk9GcGZseTFrXzFia1daaFYyenc4X0xCVFpiQ1I?oc=5",
+      "tier": "none",
+      "title": "Finding the Signal Through the Noise - Military Times",
+      "domain": "militarytimes.com",
+      "outlet": "Military Times",
+      "country": "INT",
+      "pubDate": "Fri, 18 Dec 2026 16:34:05 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "động đất mạnh 7 2 độ tại nhật bản mỹ đưa ra cảnh báo sóng thần",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTElJMHI1el9WbVplRTdSTUJTOHJMdWpKRnY5ZDdrQ2xicUxoOXQzN0xXOFYxcW01M2U1YWFWd1djckhvV1QzQk84aVNuUFo0OG9XdVNJM3VRSG5xc2c4b2pVanAyVTJNc3pCVUxFRzNuRk9ySEVvVkQzbkJPaWJ2eHhUd0ttUE5FdVhPVEctRW1vTnRrZGVRZjFuSThzUkp6Smc?oc=5",
+      "tier": "none",
+      "title": "Động đất mạnh 7,2 độ tại Nhật Bản, Mỹ đưa ra cảnh báo sóng thần - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 16:20:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "powering forward",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS1lMV3haVnRGemExbGlmY2ZkcG1nTmMtd2xDeF83UDNrSTRDZGNUMkEzaVR4UmNycWh4MnlBTmV3Rlh0bERtcnRESmRENExTaEdERmUzRnF4LVFZeTl3N1IwNU5DWW5naFoyVDl1WnR1eVc1NHlOeV9vc0otVVFYMGp6RzlrVXBDX29ZanVyakRRY0I2aUNz?oc=5",
+      "tier": "none",
+      "title": "Powering forward - The Star",
+      "domain": "thestar.com.my",
+      "outlet": "The Star",
+      "country": "MY",
+      "pubDate": "Fri, 18 Dec 2026 16:11:06 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "The Star (Malaysia)",
       "text_archived": false
     },
     {
@@ -106,6 +246,20 @@
       "text_archived": false
     },
     {
+      "key": "càng bước sang tuổi trung niên càng vượng tài 3 con giáp nữ càng có tuổi càng giàu không phải lo nghĩ chuyện tiền nong",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQelM4dGpWMC1xUnFjbDJ1MXN5NnZpc0hWcDJDSWM0NkpCUzN5c0lEME9rdDBRR3diTFpMbUd6SThYZ0lkLXFaMzJoYnZCanBZZHU1WGJia0lzWGI4WjF0bjIyaVA3M0pwNThQbkx6aE5PaG1vSFpNSXVBLUlMNmRVSUJqZzR0YWptOFB6eGc0QjBscDlrU3RNUWJqSl9sMW9OVU9keUFRMnZLdVBXWVk2SnJtRW0wU01rdTBwaWpIbFk1Vk5fMEtGSkVla1lIN1ZfcGlGakVWTEo3RmprNzNubmJXeDA4SHRHTkJfcUJn?oc=5",
+      "tier": "none",
+      "title": "Càng bước sang tuổi trung niên càng vượng tài: 3 con giáp nữ \"càng có tuổi càng giàu\", không phải lo nghĩ chuyện tiền nong - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 14:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "will philippines next vice president be opposite of sara",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNVpKSDd5OXFWUDFWbDBxcllMbW9kX3FZQmI1Y1laZG9WS1htV2h2UFA1ZkstNUxFUEt2amdGQmZ2MW80M01EM25EQ3l6MnNPYnJYZU9tellRT2VYVzY5MjJoSkRwMzN5cEdtYkJkX3NXZVV2NUpfdGxQREVpRGlnbnJFeG5CZGVKTFBGdEJBOXpldHhQem5USkhHNDlnT0dhc3ZlR0NIczVfdHpzZ2VwMWFnMERubFRyOEMtQnh30gG-AUFVX3lxTFBNSGVWZDR6RzU0ck5hbnI5RDZZNDhZM0J3amlfR0o1LVNVbTdPX0pOT3pzMkM0WWZFak1lWldFby1XYWpOOE5XTW9FenhGREFQRWhTSW41QzVCaDRoQlB5M2FpNmF4Ty1nZWtIMGNFcG9aNTR2UzVia2Zfc1FuUVluNGcwSnRsbFA0OE9TTGJrV2ZVUF82WVAtLTlucnZvZWRFY0pRWHJCS250bHRxaWs3V255UDFwdkVGUDFoQXc?oc=5",
       "tier": "none",
@@ -162,6 +316,34 @@
       "text_archived": false
     },
     {
+      "key": "doanh nghiệp việt bắt tay với hãng xe điện trung quốc từng vượt tesla về doanh số xây nhà máy pin trị giá 130 triệu usd ngay tại huế chính thức vận hành chỉ sau 11 tháng thi công",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRmluZVlBVTgxbHg1aG42YzF5TlZoZlVKVE9iUDZBdnNlLU10WFhCc0ZQVzVJUVQzNjI3ZzV4bHlfQ29jTUR2TVVMTkRISl9WS25oZXB4RDBQWmhtWU14RDZWQUdjNjhSb3I2TGFXTnk5bHdqbTFMSFNQMXhWTmhnOVpXTlQxcXZEYll6OXN4YW16TEJFQTZDVWFxelYyanBQZTFGa2oyTzVWa0UxQW84cXJCdmVSdGJRZkVYcXFnVThfSmZtX3cxY0phbXN4NFF0RUdNR1hDWG9WM3J5a05nOGQxRDF2d1hwNXZkbmJxNllYZzl6VmFsMHA0RnRvQnJYRFF5LXI0YW5Xd2VNQzVwRXotSUkxc2NVYmZUWDF4QWxCbFMtTy1ZdzdUQ0NiaWNwdVNxcHhJdDc4SGZVcEE?oc=5",
+      "tier": "none",
+      "title": "Doanh nghiệp Việt bắt tay với hãng xe điện Trung Quốc từng vượt Tesla về doanh số: Xây nhà máy pin trị giá 130 triệu USD ngay tại Huế, chính thức vận hành chỉ sau 11 tháng thi công - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 13:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "đi chợ siêu thị nên mua tôm thẻ hay tôm sú",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT2JzMm93dllHTUlWdmg0LUlQVXZ2RE1iQ2NMTk1KVmhEbFJ2UlVxZHNzWnJPc0xCWk9ieFNEaWlpaTdac3JRanByWGlLcjlKMnplTVNfQ0ZsYjFnWTE1S2FIZHl3bUVES2V5QXpmdVhOYXVmUHlKaG1CWkFEWkhKcDFPUEt3VnFK?oc=5",
+      "tier": "none",
+      "title": "Đi chợ, siêu thị nên mua tôm thẻ hay tôm sú? - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 13:25:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "hợp tác quốc phòng việt nam philippines xích lại gần hơn nhưng chưa đồng điệu",
       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOR1ZhT1A4NFJNaFdzalFDN2JzWXAyZUxIbDlGMjdBQk9rVkRmY2pQeU9GTmRJckJ3aE1hdnNJNW9GdzVqSHZkcHNFMGFocmc3eG9lNnZSX0h1MGRKT01KZDhKcGhzNFpQMV9fc0tEOGszM3h6Q0V2ajAxWTltcDRYa29nTDIzekdWNmR3angwWGZaMVlweUJvbXlVOERPOUNoTWZkX2RJckpHcXEwMGltdkNMaTk5NVoyNW1FbWtZVEkwZG5ZNWNzdEJuUmNISTF3QnZVMWZOREZ3b0k4VGtlRUdiZkZHekZqSzBjRFY5M2tyclNwNklHeXFGeGdSb3lMZ1FuTUhJWDQwVFV4Mi0yUDZjaWp6SExsZXljWk9MQWNhWVd6OUMzdWVkUEJyZkdad0g1eWNhendtOWpQTjNiV0d3Yi1FZHc?oc=5",
       "tier": "none",
@@ -186,6 +368,20 @@
       "pubDate": "Fri, 18 Dec 2026 13:00:00 GMT",
       "relevant": false,
       "first_seen": "2026-12-18T17:15:22.973929+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "1 giờ rạng sáng hôm qua 17 12 sân bay nội bài ghi nhận một máy bay đặc biệt cất cánh vượt hành trình hơn 3 200 km chở theo 190 người",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVjBreXBFRXl2d0UtVHRUM3I4SWlxbEVkTmZhVzVwdVh5LUliR0xQM3l6SWd5WGt0dUZJNS1VYWUxV0F4TW5oU1NkRUdTMUc1YVFROXJyZEVzal9GVjg0RHNZTnpZRGVoOXVjZzE0VUY5NmtRaFdkbjQtbVo3a3p5VXhtWENpT3FtMXdxeV9TcnpOSFgtalY4ODFRb193U0ZCZTd6SlBwQldCbVhwN0tPYXB4NTVkeWxZb29QZk5Eb19GVGlHMl82UnpwUE45QzBmUjlJTjM4ZXZzblExaXVyLVJIeTdrXzRjM05SYWNlUVVzaWQxRXA3b3ozMjBucVE?oc=5",
+      "tier": "none",
+      "title": "1 giờ rạng sáng hôm qua 17/12, sân bay Nội Bài ghi nhận một máy bay đặc biệt cất cánh, vượt hành trình hơn 3.200 km, chở theo 190 người - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 12:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
       "source_name": "Soha",
       "text_archived": false
     },
@@ -232,6 +428,34 @@
       "text_archived": false
     },
     {
+      "key": "con tôi chỉ chạm nhẹ thôi những đứa trẻ hư thường lớn lên trong những gia đình mà bố mẹ cũng không biết đâu là giới hạn",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOTg1cWJQVUZtWFJQOU5aZlg3Y2h5Y3ZOQ1ZGRWh2NGVIRktTX2Zhclg0MGJBQ1k3d0NSX1JIVl96eXNkZFNzYmNsT004b3MxN2VOWHlob0hYQTJrRkx6ZkdaMUtjb0dTdERLb3N0WVBFU0h2UXBZZkZISDVMcDdwQ1VIY3FXVEVnRDZ3UTREWlB2aU9SNmNGT1BSSUVua1E3OFhTem5uam81Vks4YjhKd0VMWVZyU1RZVkVGNFdIenBkWW5JQkNVeEVGUXFkdVBLTm52N0V0Nm5wVFdmSkV2Z25uaFQ5SEQ5ZWFWU2tJaw?oc=5",
+      "tier": "none",
+      "title": "“Con tôi chỉ chạm nhẹ thôi”: Những đứa trẻ hư thường lớn lên trong những gia đình mà bố mẹ cũng không biết đâu là giới hạn - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "cfo công ty công nghệ 45 tuổi bị con trai 16 tuổi đâm tử vong",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclVIY3ZCczhwUENOZ3FDd2dqcDJDMFhhUTA5dE1xNzU2S2tPZWJEWWlMbDVDQlJyRDIxMUJ1NUJzbzlmemVKT2sta3NJV0RQUFc4eHdDRGY5b1VVQXdaQmYtaHQ4TVU5WUZ2VzRfT3NpTmxSdk1tRmZlc21DVUE4MFFNejFGNmdiWlRwQVJ2MEk5QmJMUTdyZHVLcGNqbEdC?oc=5",
+      "tier": "none",
+      "title": "CFO công ty công nghệ 45 tuổi bị con trai 16 tuổi đâm tử vong - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 11:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "china carries out 64 sea trials involving 60 vessels to test new generation of digital navigation services",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWVCd0l4UjRNMWltWGF1WE5pLXpBZGZfOXNSRFBxRk9jWGtHR0tpVVFnNURpbmp3MUVnaXdDTUQyc3RYdkFINDE3R0lRVkc2MUNvdzlQSWFHdU9uMzNEMEN3bS1iUVZzV0l0UGJ6U1g1OHkwM2dTVDg5djdoWV9Ma1lR?oc=5",
       "tier": "none",
@@ -274,6 +498,34 @@
       "text_archived": false
     },
     {
+      "key": "chỉ cần vượt qua tháng 11 âm sẽ có 3 con giáp bước vào thời kỳ đổi vận tiền bạc rủng rỉnh",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2swRTV2enB2R1F6S3FBT3h6a2ktYzU1alRVY0VZV1Fkb1BLWmdIbEhtMF9lRTREVnV4cDBXZlE5NXRhWnpHWUtDTGVmVC1xVlZmdkFCMXh6a1JyV3R6QUU1OXdqUDY5b2V2MkVCNFVSVkl3UVlXa2VROVhMTUFycFYtX2UtbW9INVViQWJHbjRZVjQ3Y3k1bUtxLXBxYlhQTW55dG5sX2ZHbzhrYmNvandxREJPM21GX3plQ1pHbzBvR2hjYktZ?oc=5",
+      "tier": "none",
+      "title": "Chỉ cần vượt qua tháng 11 âm sẽ có 3 con giáp bước vào thời kỳ đổi vận, tiền bạc rủng rỉnh - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "không khí lạnh mạnh tăng cường khi nào hà nội xuống 9 độ",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeDIzc1o4ZDNFVDBYalFhRE8tU04yeENMQmRZVGJwWkZYRDVTNHIxMVFoYTlKS2g5X0xQdjUyNWNDdmpPdDhFM3hXVDJPUGYzTVQxT3lwZFNITUstOE9POFlDZVl0blY3Z1BMbFFSYnlpRjJWVmJOcG5RcVY0bWRmalF2c0tCZGY2bmY1aEFPUUlCSTNnMnc?oc=5",
+      "tier": "none",
+      "title": "Không khí lạnh mạnh tăng cường, khi nào Hà Nội xuống 9 độ? - Báo VietNamNet",
+      "domain": "vietnamnet.vn",
+      "outlet": "Báo VietNamNet",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 10:56:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Vietnamnet",
+      "text_archived": false
+    },
+    {
       "key": "vì sao hà nội trồng hàng chục nghìn cây có quả bán 300 000 đồng kg ở australia gốc cổ thụ 1 270 tuổi ở trung quốc",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQ05RQ0FVczJJSDRVbXgyQXBLSDZiY0ZpMU9JdkF5dGJTOUItRDJGTFJsTVVXcnB2aFE0OVhaNmZSTlhSV0pXdU1VQXdsdE5OUnZuV094QjdjUjRXRzBBOGl1TGt2UnlVQzVfQmdrdWpoemdHSUk0b0RuWkdONVpvZXhrY0pFQkJsMC0xa2VZbVVuLVo0OWNGc3NaQnpJc01SclpGZ2pPdU9fVk9JWTFtbHhnVGNGM1ZVMk1YTHRHSDRFemYzdmtrV0hKdXJKd3lrdUUxdVlhc0lvMWZrV1dYU2pKcDA?oc=5",
       "tier": "none",
@@ -302,6 +554,20 @@
       "text_archived": false
     },
     {
+      "key": "nghi phạm 15 tuổi bị truy tố trong vụ hành hung đầu bếp gốc hoa ở new york được trả tự do",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGwxal9QTDZkQkt2WExhNWdtb2p4NU1wVG5Yb2FmMjUtQVdlM2dMUVo1Z0dvd2xHUklwVjZHSzlkb1NOdGZKVUhYcWhvQlVEckxETUFYNGtheDZFU3hldE9aSktXLWJCaTl2R0FIVk9rbE9HbFNYOUlEQmg4R3BFWWhST1QtUTZuTFcybm1OckkxVWxKeUhVZ3dmdTVPMUl4Mnc2S0RuQ204X3E1S1R2ekc5V3U2VUlnZ1pTX012NTFfVkZKLVg4?oc=5",
+      "tier": "none",
+      "title": "Nghi phạm 15 tuổi bị truy tố trong vụ hành hung đầu bếp gốc Hoa ở New York được trả tự do - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 09:10:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "tỷ phú 42 tuổi sở hữu khu dinh thự 170 triệu usd điền trang hàng trăm mẫu anh và cả một lâu đài cổ gần 200 năm tuổi",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQm9LRlZQY1dFVXZBWTJZUG9LM2hCUFZmSmc4WGQzcEQ3enlOckdnR21BcDhxalVGTjBHRE9EXzFEWkN5M2lMLTN4dldkX2FzeWhweGJDRkJOR2FxMGhMSUczc0JnaWJ3VlhkU0VDME1uSlgtN2l2RjNTc1k2SUNoMVpsME9SeTVwTHBhX0JITDd1TGNoNmFmVG5tSHpnRTBVUUI2YndPMHRxbGUwOFdRb2hXVkYwX0JQcGJvTlJTR21XR1FnS2g1VnNaLUFpcXlJTDdzUUw3WDNIeEZWWjdhd2x0eGk2MjRQQ3c?oc=5",
       "tier": "none",
@@ -312,6 +578,20 @@
       "pubDate": "Fri, 18 Dec 2026 08:50:00 GMT",
       "relevant": false,
       "first_seen": "2026-12-18T17:15:22.973929+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "lời khuyên cho 12 con giáp trong năm đinh mùi 2027 người nên mở đường sinh tài người cần giữ phúc dưỡng thân biết tiến biết lui mới là cao thủ",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZUUya0kyYkFvRmVhSXhYbUpNSnZKcXNCdDB5ZWR6SmRFT1l5VWdyRFBhWUZTX19TUWdvRFlzSVpKTzgxRDRZZkNWNWV6bldLVmF0QUVhNWRhVGczUkRQV1FIcHY1Z2tsbUdnYmhZYXNrY2NFR1pTOXZIcFVRWFk4cDF6UzFsZVd6TGpnRk1qVmJxSGtsYjdtVEUwdjhSWHRISmt1ZklZOGNicnE3YUwyV1BjWlNmY1JtZUhCUFFHZmRZMUNlU1VLb0xjNWpYWUFuU3BBWDZrUTVRWjNwcHBLekN6VUpNVXhfM1ZuS2ZpeU9jQXZ1eHF6VGxIWkcxeGE2XzU3XzdFalp6UEgwd1E?oc=5",
+      "tier": "none",
+      "title": "Lời khuyên cho 12 con giáp trong năm Đinh Mùi 2027: Người nên mở đường sinh tài, người cần giữ phúc dưỡng thân, biết tiến biết lui mới là cao thủ - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 08:30:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
       "source_name": "Soha",
       "text_archived": false
     },
@@ -386,6 +666,20 @@
       "text_archived": false
     },
     {
+      "key": "việt nam ghép 102 tấm đá xanh dựng cụm tượng đài cao gần 10m nặng 700 tấn tại điện biên",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVTVkRFhOeGNXY1ZpQ1ZKOVNLZThyU0JsZk9OMzI0RjkzMGhQZXRZdmFXTkZsaDZORWFxVlNOYm9ObERyOHZQdjFXYnlqdFNaRHI1Q2VkakJ4ZVFCVEpCRUhWWGQ2QTNRT1d6bFRtZnBKQ3BrNXFUamp0eE9FeEtnR0NNUmlWVmowVFoyd1ZfMmxwMHVwV2luRjF1WjFPWlROcmZ3RzR6X05ma0M1TXJYVzY2a2tvcldrM0NDdHFsT0VaTzhJ?oc=5",
+      "tier": "none",
+      "title": "Việt Nam ghép 102 tấm đá xanh, dựng cụm tượng đài cao gần 10m, nặng 700 tấn tại Điện Biên - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 06:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "the twin trials dragging down a filipino political dynasty",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGxGNWZVVWh6TkNMQlNrMHNsR2lOTVZveDJ1dnpvbDdqQzVFTWY2UGExZ0dOTC1obnN2X3cxaGR6WktrN3VFbDFZNmluOThraXROWjExRXFFYUM1ZG5zTGhfTTE0WllUY1FuSjhwUnUybXNhY3lPS3BtSjhNV2hWdUo3cjBvcGJTd2QyM0EwbDliNHV3NjA3ajJhQWlGbXRu?oc=5",
       "tier": "none",
@@ -411,6 +705,34 @@
       "relevant": false,
       "first_seen": "2026-12-18T17:15:22.973929+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "thế giới đón siêu trăng vào đêm giáng sinh hơn 200 năm mới gặp",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWxzVWJtaENZeXh5aC1vOUtuZzN6R2l5ajMtZzhuNmZvRTR3ejRGWElCSGlYVmVpWjFEUVlGM1BzbVdlNUVlVHcxV1BLaU5abktWX1pDN3VjTXlLSXBWa1AzM0phR0FPbnNuUXFYZ0ViUVBqM0lWSm5ySERwZ0pRTDNVYTFidFd2YVZwdEVUMk9pelhOYzdmbXhqclRLYTE1SGhN?oc=5",
+      "tier": "none",
+      "title": "Thế giới đón siêu trăng vào đêm giáng sinh, hơn 200 năm mới gặp - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 06:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "kol 23 tuổi qua đời sau hành trình chống chọi ung thư bị bố mẹ bỏ rơi ngay khi biết tin mắc bệnh cô gái kỳ tích để lại nhiều xót thương",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOR1RlTDFFSmllTGJ0UWpVTWhxMzAwNnZTdEpIdEpfLTNfX0ltaUF0aW5QaDdldWg5cnlVWmNJZWxWMmNNZVpBOXJsSkxLZDVLRndWS2lWeWx3cF96VHBwdy1aMlNjWWg5Y2liYWZ2MW0xQS11ME5XR0JNdGgySzB2ZDBBZ0FLYnpxbmpiX1dCck9NUlNPZ1Z0LVpvTDNWdTFzSW5XUzQ3STIzNjAtMVRrdTBTdmlJa1MyeVlvQ0tZTzJjSzNBbVNlRjlkWW92RVY5SXNFNXM0MmJHY0J2dFJpb245NTVIbkYyQXBEdmNXSVZIaVVnMDdpRXJBY3djRjA3RWo2UA?oc=5",
+      "tier": "none",
+      "title": "KOL 23 tuổi qua đời sau hành trình chống chọi ung thư: Bị bố mẹ bỏ rơi ngay khi biết tin mắc bệnh, “cô gái kỳ tích\" để lại nhiều xót thương - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 05:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -481,6 +803,34 @@
       "relevant": false,
       "first_seen": "2026-12-18T17:15:22.973929+00:00",
       "source_name": "Philstar",
+      "text_archived": false
+    },
+    {
+      "key": "3 con giáp may mắn nhất thứ bảy ngày 19 12",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3EtdkNiamNYaWNkWHdNak5xaUdjZVZfc0ZRY2lvcGloRzdIYndJZFh0dkZyZDFtdk9aRGZxakREYmJodGg1M3dMRURTWXlmamZTR2dHNnU4WTIyWDRFOG1aYjVJajdldGtPb1gycHhJaFM5WjJJdWJ2eWhaNFZrci1mQ3o1QW43?oc=5",
+      "tier": "none",
+      "title": "3 con giáp may mắn nhất thứ Bảy ngày 19/12 - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 04:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "không khí lạnh mạnh sắp về miền bắc lần đầu rét đậm rét hại diện rộng",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWGIxN3dkTVlzVkNLZW5nZnlKWmdvdk5KcTQ1blVhTnl3LU85clNQcTA2Mm41akdXTk5qUWRnTG05b1dsdHNLODladHBCbHktTHo1c0s3dFp1ZUVobEFSc2VPYWo5elVJWTNuQktHQlE4aVVmNEdrbkoyR3BNaUtRV0VDSDhTX0FtWEt4YzRYQ21hdFhN?oc=5",
+      "tier": "none",
+      "title": "Không khí lạnh mạnh sắp về, miền Bắc lần đầu rét đậm, rét hại diện rộng - Báo VietNamNet",
+      "domain": "vietnamnet.vn",
+      "outlet": "Báo VietNamNet",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 04:38:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Vietnamnet",
       "text_archived": false
     },
     {
@@ -708,6 +1058,20 @@
       "text_archived": false
     },
     {
+      "key": "3 con giáp nhận tin vui trong ngày thứ sáu 18 12 2026",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcDN0Z25ERlRNZTVTeEpxcS1MMEFVY2VMU3FPRUwxSUtmbGptZHBlZUdKS3NiMUVuaE5QUExfOU8wZnUwbE1GR2dzQnVaSUdaVFBSUG1tUjlhakFHY1VDRnlISXNucl8xaFFnaURWWXRlWWlRY0pFdXdiS25UWEtySGVLamhGNzBhTmZHSXB1MnczOHpkUzNB?oc=5",
+      "tier": "none",
+      "title": "3 con giáp nhận tin vui trong ngày thứ Sáu, 18/12/2026 - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 01:30:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "cả nước sắp đón đợt không khí lạnh mạnh nhất từ đầu mùa hà nội giảm còn 9 độ c",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX0Vsb3FPaFRyM1F3bkpIaHVUV0lIWUhXcVlwanZFTDRQZkFGcE9CUWtqcEJyQUFnYmhMak9PbkpBU3U3Z09VWXF6dzBoTWJOeXBQYXpfdlpmTjVOMk1QTFEtU1RzYlQ1ZjUtblNIYXdlaC1BNmhkeW1wU3VLM29WQVRsODZncWNYSE1XM19uSHotMGVtd1hOaXpmMTV1QzZ4OE4wV1VaRUZBcVBmSXY0OGY3X0k2RUU2MXRj?oc=5",
       "tier": "none",
@@ -831,6 +1195,20 @@
       "relevant": false,
       "first_seen": "2026-12-18T03:37:59.748145+00:00",
       "source_name": "Rappler",
+      "text_archived": false
+    },
+    {
+      "key": "người đàn ông nghỉ học đi sửa xe từ năm 15 tuổi 41 tuổi sáng lập thương hiệu xe máy quen thuộc với hàng triệu người việt cán mốc sản xuất 500 triệu chiếc trên toàn cầu",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPWVBWQ2hwS0phdEVPcktVVjRoM2syY0hFS2VmZzZ5ZzVQWDI4Q25EWUo2MmpsZ0JiUi10WTRLWndlSVZRYVpaUHM2d1U2MF9pc1lZc1VHNjhKNmNsRmZJeTl1SUJlZDRHOFZIeVlkT01kbkJfZ3hpZWJJMXNpd21CSVNUUzY4RFg0TEdxMVpvT3U4NTBOMVRpSnFuS2F6VEphUVhWbG9Cek9mRUNkM0VfUmFialVuZXQ2ay1ORGdDWXcydjVySzlIZzFnZTNLZGU0SG9JWGNxaHVDRFQzQ1RSSE9SaEJwQ19sc1BVQVlqVWFQbWxKNHJUVUxJcXcydXZtVm9YdTNDS3NxQjNFWWpVU1g4c3hWWG96SWRkdnF2cHkzajhGM0VEX3dtTFdEUTg?oc=5",
+      "tier": "none",
+      "title": "Người đàn ông nghỉ học đi sửa xe từ năm 15 tuổi: 41 tuổi sáng lập thương hiệu xe máy quen thuộc với hàng triệu người Việt, cán mốc sản xuất 500 triệu chiếc trên toàn cầu - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -1083,6 +1461,20 @@
       "relevant": false,
       "first_seen": "2026-12-17T21:42:37.810782+00:00",
       "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "chán cắm trại giới trẻ thành phố rủ nhau ra đồng làm ruộng mót lúa hái rau thành thú vui cuối tuần mới",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUkRVelV1ZWZJc2MxTmJxaVNGbGJibDZoVTdCRVRnY3d5MW1BVVRFMXRIRVoxNjk4WVV5VFpaaTloT2dGeWF5QV9GYXdQN19CQnJJOHV3SzlYYm9hd0NPUE40QkRyVXBmdk1QdWR1aVVIcU5TdUdrTG5PemNmNGZYbUQ1eWdLekprQ1c2Z0Z1YnVHQTgwZEd5aGo0c012dGFsbHk4LUx3bEtJbEtxU0FaV013eV9CeXBXc3FXNUNmTW9zMlFNUzJkTkRoT1hkclJMalVfc2NEUDU?oc=5",
+      "tier": "none",
+      "title": "Chán cắm trại, giới trẻ thành phố rủ nhau \"ra đồng làm ruộng\": Mót lúa, hái rau thành thú vui cuối tuần mới - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Thu, 17 Dec 2026 16:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -1506,6 +1898,20 @@
       "text_archived": false
     },
     {
+      "key": "tỷ phú giàu đến đâu cũng chỉ ăn một chiếc hamburger",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWhUVzJwZjVzUHphbDVLSFRhNXNGMHYyNHAyQWlYZ0xTOXk1U1g4QTlVRWk1cVdhckxOdDIwOWJMUl83MEt6NDZIVnFhT0lidnA3UFFJQ0xIN2dpV1FJbGV2WGg0REhBSHFRTmJGQlpEQXBMYUFDbmJVaENSQkp1YVVMZHlSMnV3U0VSeVNBMUdYSERf?oc=5",
+      "tier": "none",
+      "title": "Tỷ phú giàu đến đâu cũng chỉ ăn một chiếc hamburger - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Thu, 17 Dec 2026 06:44:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "trung quốc thử sức chịu đựng của thủy thủ trên tàu sân bay liêu ninh bằng hành trình kỷ lục",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlZ0S0dyY25hMXg5bEhla21jRHBTSElRVGtSWTRCUE5ycmlUd05ScjhaRzRoVHhPakdYb3VGOG5MMTh6TUhOcFpnOGZVNDlZT3V6S0gwT045ZlhUdHlxRF94R2VpVW1NSTVXRzBpbmNXWnNVT2l4bEY0MTNrUElsT1k4OC1OeFFmT2lBaWNlUGdpQTFRN3cxS3ZGZU9BWEd0UU5scUUwdldhNFlyQ2dkSEhUSUtRMXY4NDU2M0sxdndFc3ZLUDcw?oc=5",
       "tier": "none",
@@ -1926,6 +2332,20 @@
       "text_archived": false
     },
     {
+      "key": "đông chí chưa sang lộc vàng đã ngấp nghé 3 con giáp càng gần cuối năm càng có duyên với tiền bạc",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2I2LVE1TUVNQjJWUkdjdzVYc0hGeUxGX2VDWXRlU1F1VkxuS19KakdScHFPMUlLZXVuR21oU0IzbjVvbzhlRVhCU1ZRY0xfVHRTR3FnNmdDaHd3enFoZDRUX2VaZE5jMklOTVVTd2NBN29NRUgwYjB5cS1KTXVqeGpTYUZIdTAxZExPcG9zM3FjelVCakN4d09aSDBvcGo2SlNWbG5aemx5ZF9sNVNPa1p1ZzI3Z3dWbmhLNFpra0xuZ1FBS092d1NFUlJCQUQ4?oc=5",
+      "tier": "none",
+      "title": "Đông chí chưa sang, lộc vàng đã ngấp nghé: 3 con giáp càng gần cuối năm càng có duyên với tiền bạc - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Wed, 16 Dec 2026 22:15:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "commentary asean fanfare over philippines marcos jr needs to deliver economic gains at home",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObmxOZF9NS05LWkJrNWNhdHREeUp0TE05cU8tU010QjNvRlY3NjZ6amlVUktIMkQ2bzNnaTdXQjNYYnJyd0JhUjhVcXlPbWpFMDJUYVhhRFM1R1BvdWZybkJHY0Z3WG5PRWpCeFFwaTFqY3EtOERaV2RMeHB2cWFfY3hJSWZKdjdyYXFwZWEwa29CdjFQSEZnbg?oc=5",
       "tier": "none",
@@ -2329,6 +2749,20 @@
       "relevant": false,
       "first_seen": "2026-12-16T16:36:40.634493+00:00",
       "source_name": "PNA (Philippine News Agency)",
+      "text_archived": false
+    },
+    {
+      "key": "video thiếu nữ được hành khách bảo vệ trên tàu điện ngầm gây sốt",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObjhWeDlpY1c0cTNvNUxwcFl3bnlxZEllVW11UHJPaG5JM25UbklLN1d5Nlk4VG1sV3Y1eDZ1NGpSRk91ZllJbFUyQ1lmMGJiWjVmSzlFcTdRWl9vcVhocHhWR2tJNldHdFlXYXVoTHk3VERIWlUwYnVNV1laXzFlRERaeHhTZjBBSGladm0yMm9DcWI2dFoxd0FkVm9TaFg5dVhNdjhB?oc=5",
+      "tier": "none",
+      "title": "Video thiếu nữ được hành khách bảo vệ trên tàu điện ngầm gây sốt - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Wed, 16 Dec 2026 10:40:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -3088,6 +3522,20 @@
       "text_archived": false
     },
     {
+      "key": "sebastian sprenger",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wd3VGSi1LUWZnbVR1a19yaURabnZCcnFVZ2hkZkctandSZlhoX1ZJbWtxaGU3eXg2YjU0bVFlRUROVFExcWNHSVRvNnIxMDhESUpRTlA1R291d29GUGhsQlBVcjZOQVMyNUF5M00teGU?oc=5",
+      "tier": "none",
+      "title": "Sebastian Sprenger - Military Times",
+      "domain": "militarytimes.com",
+      "outlet": "Military Times",
+      "country": "INT",
+      "pubDate": "Tue, 15 Dec 2026 22:46:17 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
       "key": "teodoro chinese activities to persist in wps in 27",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWtseGJqZEhkUlV5QUpDeXp5S3c0UlQ4X3N4bzRBOFJGaFQ1NVNNbnVrak5SSF9VRkdhNXIydmdIMjhVZ1BHSDhmVHZkTEVGQXliczE3bE5UV0NLT3ZNbDFkWWdzMEU4Y1dfa3FlekJvS19lVWVsUVUxcGcyWllYdzREUDV2b2dNamNn?oc=5",
       "tier": "sea",
@@ -3298,6 +3746,20 @@
       "text_archived": false
     },
     {
+      "key": "điểm danh 3 con giáp may mắn nhất thứ tư ngày 16 12 2026",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHRYZ012NEN5VmhGMklRMlEwSDRkdS1nTzlzR0N6eHM0ZHlYbXl3UUthNlNfeXFrU2trLVR6cjAtNW56WWhPQ1d1Y1RaNk42b2Z4eEJPUGRIdmVlbTkteWhoUUduREdOTkV1a252YUg4NVVjTUZ5M1gyNG1uSlZuQ3BjeDNXbllBSDNPNEdOR2xHZXV0RkI0bjRCSQ?oc=5",
+      "tier": "none",
+      "title": "Điểm danh 3 con giáp may mắn nhất thứ Tư ngày 16/12/2026 - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Tue, 15 Dec 2026 16:59:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "miền bắc khả năng rét đậm rét hại trên diện rộng từ cuối tuần này",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2FXdlRTeHpIaTN1bkx1VXZZSlhVRVpyNlJTQm5BcE93allZbmROTEZDY2U1dW5CbWNQMEdEckZIRjZXMUFReXdKQUY5UEd1eFJpS3BVMzlZc2x4eDJGTW13M0E5Y3NPNjhoRlFmM2NXaXN5ZVZ4S2lzX0tJY0xRSjRuNzVGQzQ2bE9HYm1YLTR1RGhfRmFURVk0T25fTzFvTlVvN2dvMy1oVXM?oc=5",
       "tier": "none",
@@ -3449,6 +3911,20 @@
       "relevant": false,
       "first_seen": "2026-12-16T05:29:22.109863+00:00",
       "source_name": "The Jakarta Post",
+      "text_archived": false
+    },
+    {
+      "key": "có 6 thứ nên mua cho mình trước khi năm 2026 kết thúc món đáng giá nhất đôi khi chẳng tốn một đồng",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTk9vTm9ZY2pKOVJFODdqMC1SWHR5QXdTU1MwanBnSjg5ZmRRcVIxLWdvUHBFVXd6ajhETFF5RGlSdkk0dTlmVkF3b0dwT2pWTlkxYy1SQ25yOUh5ZjJ0S3h5LXFtUEw4dVBhUEZFODc2anZjYmtabTlScURjdGF5M3J0clNrTlBTZ2QwY2trdW14Y3JvclBKelVIeDlkUVZhRXYxc0lNNmQyYjlkSV9Jb1JHSWMtRldhSk1XSXF6SGYxTWM4bGZobjZSUm42TjdFZ013?oc=5",
+      "tier": "none",
+      "title": "Có 6 thứ nên mua cho mình trước khi năm 2026 kết thúc, món đáng giá nhất đôi khi chẳng tốn một đồng - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Tue, 15 Dec 2026 13:01:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -4289,6 +4765,20 @@
       "relevant": false,
       "first_seen": "2026-12-15T09:43:06.958959+00:00",
       "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "có nên lắp rèm che bàn thờ không",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XZEhHV1J3UGZqM2pkMFNHdThRRUduLWRIY3hLN0YtM2QzcUJOTTM4RXZ4eENZM194ZGlWU2dSM2RfcFA5SWFkaFR2TTdSZjBrdEh2aF9pRmNLRjhmc0trWnk4cjZTeC1XZjhRVlNHMjhIRjYwOE5qM0xJOA?oc=5",
+      "tier": "none",
+      "title": "Có nên lắp rèm che bàn thờ không? - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Mon, 14 Dec 2026 15:54:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -6882,6 +7372,20 @@
       "text_archived": false
     },
     {
+      "key": "nhà thờ ở tp hcm đón giáng sinh với rừng thông hồng độc đáo",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWx4b1AxZk1NUW1zQ2U2NFl0Szc1WEtWbWt0RGFHSlRQMjZkd2ZpaTdFN3VSXzJCQVN6aDN6NWk5UnhWTEdYR00xQmNaR1I1VHhlcUxBTzgwa0QtckpvbG5fWlkxdFBLS21GRUFra3V4cWZhTF82UWt1bTktQjJnRFg1Z1YyYUxrSXp5WkNMbEkwT2w4LVVmTFBOczI5UQ?oc=5",
+      "tier": "none",
+      "title": "Nhà thờ ở TP.HCM đón Giáng sinh với rừng thông hồng độc đáo - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 12 Dec 2026 23:30:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "us naval academy s goat mascot began with a taxidermied pet",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcDZZbW1VdHFKcEdrT0tmZXV5ODU4ZmdmWTRSaXhlaF9MQTBWamFRbzZJNm1rTmlKOTZSMmZRckdLcGRsdVc4R3ZYakFXNWE2WVgyUjVBYUlSWmpiUjduY1BLNmpldnVSQWFqR3JNWlFjQUl5d2ZLX3FrVGJ4TUlfVzN1OUp0Q3VxN0I5U2NWS212MWxjcXZnUkUyRmduRlEydlJjOXRrakFOdE5DZVdlQ09PN2V2RUFibmhV?oc=5",
       "tier": "none",
@@ -6907,6 +7411,20 @@
       "relevant": false,
       "first_seen": "2026-12-13T20:46:03.484695+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "suy giảm khả năng lao động từ 81 đóng bhxh đủ 20 năm khi nào được nghỉ hưu và nhận tiền",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWmdLOTBnc3V1UTZLdDVQNDVQXzdHeW9XaXRRTVgwZG5mSEVNNkNINzRiUTUyLWNMbktWTUlYM1J5TER0clJOZHVJYklTVVB5djJzUFo1MGpvbXZXcERmY19mcUdTTy04NXhhc3ZneTdaUGZLVnJyT0QtWjdQM3BtSmljOU5UeDNTSzhOSlJTVjdWWGdzX1FqQTJxQjRmbDZra0JoZjJ4ajkwWFluRUpUS3FacWRvcWRQaWc2YlIyaTNGVVdE?oc=5",
+      "tier": "none",
+      "title": "Suy giảm khả năng lao động từ 81%, đóng BHXH đủ 20 năm: Khi nào được nghỉ hưu và nhận tiền? - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 12 Dec 2026 23:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -7274,6 +7792,20 @@
       "text_archived": false
     },
     {
+      "key": "22 giờ đêm qua 11 12 sân bay tân sơn nhất ghi nhận một máy bay đặc biệt dài gần 63 m cao tương đương tòa nhà 5 tầng vượt hành trình 4 300 km hạ cánh",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQUVXR0I5WXJwZWFYM1BmWklyZGpiZnpLUmZ1Nl95ay1ndHg4Z0lCMkZZc2g1VkJlTlk1WnZWbXRuTXJBYXllV180VnlnUEg1ZDNfODE3RVFLY3VzZEU3Tjk3bkQ5T0tTQndzcWxCaHAxYjlkNmNpMTNkNThxMWpRcUJwSVRVQkgzYlgyYmVXcDd3ZUNUQ2FxUS1jcmN6dmdINlluWjFuQmxMTmFEX0VfcW84VHNwVHo2dDZuU3JXbDg5MGxfVWstRXZYM3pXcE5PSHVTTUNfMkVUYjBJaXp6MlcxMFk2QzM2dEZtUW1zdEZrYmtXVDZXdmREdE5WZHlTUjI3UFBLT0NUYmIteWUzRUlUOWQ?oc=5",
+      "tier": "none",
+      "title": "22 giờ đêm qua 11/12, sân bay Tân Sơn Nhất ghi nhận một máy bay đặc biệt dài gần 63 m, cao tương đương tòa nhà 5 tầng, vượt hành trình 4.300 km hạ cánh - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 12 Dec 2026 13:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "推營養午餐快篩補助引議北市教育局 分流傳染病與食安問題 地方",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjMWVwejBBSUpiX2ozY1RuMHRvRElYaU04RzhSb2xCcDJFR1lIOVl5cmtsRXB1MTNhdEtiUHRZbUlWSTFSVjU2cHJKZzQya0gzdzQwUUVYUTJERVlMSlRj?oc=5",
       "tier": "none",
@@ -7523,6 +8055,20 @@
       "relevant": false,
       "first_seen": "2026-12-13T20:46:03.484695+00:00",
       "source_name": "CNA",
+      "text_archived": false
+    },
+    {
+      "key": "vì sao hà nội chọn trồng loài cây có hoa làm hương liệu thuốc trị ho lá dùng để điều chế nước hoa",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUUJpMXE0S25QZWN4TDg3aUNiYmdVNWo1Y2Q3U1o5enR3QWZ1VE1tWldZcDRnUUM0Rmg5Y09VLWoxbE1yUVpSVXpQRWdBek45SS1mNmxMX2xCbFpXV0VrcEI2ZWdlblF6TVJhb3g4LXo3eTdpR3RiTS0zZVpoSzJJTjQydUhuOThyMVNPQU5xU0NMd0NkcWtfVG9DZzdoM3ZJOEZzaE1ST2txZ2ZLN3QtckM4ZkE5SnF5TktESERFVHpSR2hWenp5VEdsd0VROE9XYmc?oc=5",
+      "tier": "none",
+      "title": "Vì sao Hà Nội chọn trồng loài cây có hoa làm hương liệu, thuốc trị ho, lá dùng để điều chế nước hoa? - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 12 Dec 2026 09:36:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -8310,6 +8856,20 @@
       "text_archived": false
     },
     {
+      "key": "việt nam sắp có cáp treo vượt biển đưa du khách ra hồ bơi vô cực giữa đại dương trên hòn đảo rộng 1 2km2 đầu tư gần 5 000 tỷ đồng",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRC1xUnJNOFB2TG41dnFJb3EtLVF1RzNJSDRkaHpSVnBSOFljQTBhcTFjdXdOQndMcklXNldiRkoxYVVZRzNPU19fbnFCN3I1TExvb3phX2pyXzl2dFp1RGhPOXVxWFVMcXBhT0FtZXh1SGh1LW15XzB0RDhzcVJPZElpNThiR0MwbUdrUzdHMlV6blFSTHZHdTBNTmJGNXVGemFMZi1PaHo3X25WTEFLdmhESjdxUjNyOHZVbXRfODQyYjE0ZjFuLWp1ZDVEZEJNaDA5SzdRUHRwYWdyQ1FKM3JsNGNRXzE0TExhVlZDTk9aNzRBaUdZ?oc=5",
+      "tier": "none",
+      "title": "Việt Nam sắp có cáp treo vượt biển, đưa du khách ra hồ bơi vô cực giữa đại dương trên hòn đảo rộng 1,2km2, đầu tư gần 5.000 tỷ đồng - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 12 Dec 2026 01:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-18T21:30:00.407857+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "latest indonesia news today breaking hot news",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GR1podnlEekVCRVBKOEZTQlFxMmk3cy1ONl9kNU0xQ2pUMFRIczZhSHkyQ1ZHOWxTaTFBQTVST0NaNl8wTGxBX2ZIc2tQYXFTSG1wWExPNzhWVUk?oc=5",
       "tier": "none",
@@ -8573,118 +9133,6 @@
       "relevant": false,
       "first_seen": "2026-12-12T09:04:16.695582+00:00",
       "source_name": "Inquirer",
-      "text_archived": false
-    },
-    {
-      "key": "a political question why sc let new conviction threshold stay",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN2huV0Y1c0tBWGpEUS1BQTVKQUV0LTBmeGxFMjNyNVJIMlk0UG5rRHFwSElCZDhTR240b2V2Nks4Z2Z1T09yd2RTeWZxSG9KTkFRazBLTlYzTmJGUlJhVE15QkZCYkF4V1BadmthVjYtaGRzY1pTNXpMZ2tWNjNCdW1oeHY4WlE1MFNvNUFvZDN6b2lUZVdCaWdDODZGOGU10gGmAUFVX3lxTE5sdjMtRzRtc0NXWTc1dXFyUmpMaFhidnJ5cFhMT004SUlXMmctQ2pwMkhrajJEWTQ1ME5iemhwZGFyNVdqOWMwbUJFSUxqVGppMG1QVHQxRW9UMEt5Q29sQnJ4SERSTWpRRGloaTlDS3ZPTHQtWXA0TmMxRUxNQzkxQjRtWXpFTjlSaUhPcTIzSGxzSmlueEswb2tIcDVIeUlEVl9aM1E?oc=5",
-      "tier": "none",
-      "title": "‘A political question’: Why SC let new conviction threshold stay - Inquirer.net",
-      "domain": "inquirer.net",
-      "outlet": "Inquirer.net",
-      "country": "PH",
-      "pubDate": "Fri, 11 Dec 2026 21:32:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-13T03:44:27.567455+00:00",
-      "source_name": "Inquirer",
-      "text_archived": false
-    },
-    {
-      "key": "free concert for wps front liners at up dec 14",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSjZzRGNINmNHZUlzUnlxMXRpX1NmaUdJbzROUHhRY0ZPcV90RlNqNTBqRDJ3MjkzQ0NVd2x0NFFXdGtMcEJ6SGtqaXRKNl9RdFhKYjEyMFY1cE0tVldiYjBpLXFNOWNQa1lvUHRvUHpLeHJvVWNlVGoyazg1QTJMNVNmQWctdw?oc=5",
-      "tier": "sea",
-      "title": "Free concert for WPS front liners at UP Dec. 14 - Inquirer.net",
-      "domain": "inquirer.net",
-      "outlet": "Inquirer.net",
-      "country": "PH",
-      "pubDate": "Fri, 11 Dec 2026 21:08:27 GMT",
-      "relevant": true,
-      "first_seen": "2026-12-12T09:04:16.695582+00:00",
-      "source_name": "Inquirer",
-      "text_archived": false
-    },
-    {
-      "key": "adversary drone cooperation expands amid new higher casualty numbers",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLUJELWRibERQa0EzVE9oUENQbWJOWU5vX1BlTmtjTmdZTkNzYU53YXRRXzN2WVFPZC1DRl9ZX0EzaHF6LUtibEV6TllzekkwZ2dmbmwyMFkzR0tzc1VvZllrcDM4engxTWtNZWo5aklmYWY2bkJ4elNGVjRoTDRqcVVoQndZZlBqRlJDUE9xb3ZPN1BubTBrN3kwMnFtNkpOSHN1Q2tkU0hoRURiZlFDYVNKX28xN3BQNUE?oc=5",
-      "tier": "none",
-      "title": "Adversary drone cooperation expands amid new, higher casualty numbers - Military Times",
-      "domain": "militarytimes.com",
-      "outlet": "Military Times",
-      "country": "INT",
-      "pubDate": "Fri, 11 Dec 2026 21:01:42 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-12T09:04:16.695582+00:00",
-      "source_name": "Military Times",
-      "text_archived": false
-    },
-    {
-      "key": "troops pay raises outlined as congress debates budget headlines",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUNvUE5JZU9RdGpWX3ZsTVdtWkpBODlZYkNib3A3QklNVm5MUm9SRmE0bU44VGtOUTlRMFlDaXNWZW9RVUliV2hvQl9kTDNKd1hNYjZ2LVdoRlZOSUZQeWw3NFVZWHVoUjlJMGhTNUlQbk1nNEhXby00YVYwUG5Zb19WQ2F6czJfNFM4cTJMdkdyNDdUZWVtTy1QOFd5eU9RdWNjTjNIWVBRUmhxeklCbw?oc=5",
-      "tier": "none",
-      "title": "Troops’ pay raises outlined as Congress debates budget | Headlines - Military Times",
-      "domain": "militarytimes.com",
-      "outlet": "Military Times",
-      "country": "INT",
-      "pubDate": "Fri, 11 Dec 2026 19:16:12 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-12T09:04:16.695582+00:00",
-      "source_name": "Military Times",
-      "text_archived": false
-    },
-    {
-      "key": "measure gains traction to end remarriage penalty for military spouses",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdTlsY2JHNEJyNmRzc1lyRlppTjBSTGFGeFRvYkt1cGpVUTlRVDFxSjJ2Rlc3VUwyd0M3V2hsLUJmLVp5enpBSXpWUmh0Ny1xSExobTFvQXpieERSZkU2anZGZmJJc2dXSlRBNWluTHpGaGcyQU8xRUJOeUhTNHZ2NG9CTWY5TFNJV1VxeURoWS1UbldOLURqTDJreW9pUFRGWWtMcDRrZkxKQXV6NzBjYTlid3ZvSVdWZUtQSUVaeUZOZExjb2JqLW5FV09FYnM?oc=5",
-      "tier": "none",
-      "title": "Measure gains traction to end remarriage penalty for military spouses - Military Times",
-      "domain": "militarytimes.com",
-      "outlet": "Military Times",
-      "country": "INT",
-      "pubDate": "Fri, 11 Dec 2026 18:43:25 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-12T09:04:16.695582+00:00",
-      "source_name": "Military Times",
-      "text_archived": false
-    },
-    {
-      "key": "it takes one to know one",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS3hVUjhYb3pudWE0ODNLVU42Rm5VWG9iNkhiYUxFajBBMGtTV1o3TGcwUlZOQ0ZKWFhtU2JzTzVfQnlMY2JQMVozNUlKZEpJOWhaR1NtYXNESmdjQVcteGZaSTRPaTVqSjVldl9FWE85b0l2N3o4Z05lY3RsZ2NCQVlMTnNVcHkxZHc?oc=5",
-      "tier": "none",
-      "title": "It Takes One to Know One - Military Times",
-      "domain": "militarytimes.com",
-      "outlet": "Military Times",
-      "country": "INT",
-      "pubDate": "Fri, 11 Dec 2026 18:42:09 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-12T09:04:16.695582+00:00",
-      "source_name": "Military Times",
-      "text_archived": false
-    },
-    {
-      "key": "historic right beijing s surveys may be clarifying its claims",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ1hGRXNGQzFfeW5zM1RkZGJ1NXZuRWktVWR1Nkd2R2psZFV2d1lrV1lHeGotWjZTcnM1VUJGbVN4bURSOHhLMGpVWDRBdzh5R2ctYTZhSWFzSHA2ZHFPYTJudjhQYmhZZExpclI0TDk3MENrR1BhNWNqUGZEYS1uU3I0bEdLOVI3cjhB?oc=5",
-      "tier": "none",
-      "title": "Historic, Right? Beijing’s Surveys May be Clarifying its Claims - Asia Maritime Transparency Initiative",
-      "domain": "amti.csis.org",
-      "outlet": "Asia Maritime Transparency Initiative",
-      "country": "INT",
-      "pubDate": "Fri, 11 Dec 2026 17:52:48 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-12T09:04:16.695582+00:00",
-      "source_name": "Asia Maritime Transparency Initiative",
-      "text_archived": false
-    },
-    {
-      "key": "what military families carry this holiday season",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWk9zR3BOMlZFTXViX0FuM2l4UDVmdFNKRjhfUTZwWlZFcUxIN1RUNXEwTnh6RVUwR01Zc00yNDN6VlEyS19NSzhQZUZCTmhQV21TTGVVVXI4cXFwSGtoRlRxZnFVb0FLcTBzX2lNZi1OcklnWGxXOU1GUHFjd3p6alI3cFZabU1Ha0praDlDdDA5SUhjanJQZWRRX2hvVklZWGpZcEZOUzdGOHpHUVVhdzB3?oc=5",
-      "tier": "none",
-      "title": "What Military Families Carry This Holiday Season - Military Times",
-      "domain": "militarytimes.com",
-      "outlet": "Military Times",
-      "country": "INT",
-      "pubDate": "Fri, 11 Dec 2026 17:41:01 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-12T09:04:16.695582+00:00",
-      "source_name": "Military Times",
       "text_archived": false
     }
   ]
