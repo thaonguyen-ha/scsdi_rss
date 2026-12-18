@@ -1,36 +1,180 @@
 {
-  "generated": "2026-12-18T11:52:54.669622+00:00",
+  "generated": "2026-12-18T17:15:22.973929+00:00",
   "window_days": 7,
-  "new_this_run": 0,
-  "new_relevant_this_run": 0,
-  "archive_total": 15288,
+  "new_this_run": 59,
+  "new_relevant_this_run": 3,
+  "archive_total": 15347,
   "per_source": [
+    {
+      "domain": "soha.vn",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 38,
+      "new": 27,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "cna.com.tw",
+      "country": "TW",
+      "hl": "zh-TW",
+      "fetched": 37,
+      "new": 4,
+      "new_relevant": 0,
+      "status": "ok"
+    },
     {
       "domain": "chinadaily.com.cn",
       "country": "CN",
       "hl": "en",
-      "fetched": 0,
-      "new": 0,
+      "fetched": 7,
+      "new": 3,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
-      "domain": "cgtn.com",
-      "country": "CN",
-      "hl": "en",
-      "fetched": 0,
-      "new": 0,
+      "domain": "kumparan.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 76,
+      "new": 3,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
+    },
+    {
+      "domain": "antaranews.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 31,
+      "new": 3,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "channelnewsasia.com",
+      "country": "SG",
+      "hl": "en",
+      "fetched": 10,
+      "new": 3,
+      "new_relevant": 0,
+      "status": "ok"
     },
     {
       "domain": "scmp.com",
       "country": "CN",
       "hl": "en",
-      "fetched": 0,
+      "fetched": 44,
+      "new": 2,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "mongabay.co.id",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 2,
+      "new": 2,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "detik.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 7,
+      "new": 2,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "philstar.com",
+      "country": "PH",
+      "hl": "en",
+      "fetched": 13,
+      "new": 2,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "thejakartapost.com",
+      "country": "ID",
+      "hl": "en",
+      "fetched": 51,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "cnnindonesia.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 5,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "reuters.com",
+      "country": "INT",
+      "hl": "en",
+      "fetched": 4,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "thedefensepost.com",
+      "country": "INT",
+      "hl": "en",
+      "fetched": 3,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "pna.gov.ph",
+      "country": "PH",
+      "hl": "en",
+      "fetched": 10,
+      "new": 1,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "tuoitre.vn",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 12,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "zingnews.vn",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 3,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "rfi.fr",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 4,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "cgtn.com",
+      "country": "CN",
+      "hl": "en",
+      "fetched": 2,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "en.people.cn",
@@ -39,7 +183,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "takungpao.com",
@@ -48,25 +192,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "thejakartapost.com",
-      "country": "ID",
-      "hl": "en",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "cnnindonesia.com",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "search.kompas.com",
@@ -75,7 +201,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "gatra.com",
@@ -84,16 +210,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "kumparan.com",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "bbc.com",
@@ -102,52 +219,16 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "antaranews.com",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "mongabay.co.id",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "detik.com",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
+      "status": "ok"
     },
     {
       "domain": "tempo.co",
       "country": "ID",
       "hl": "id",
-      "fetched": 0,
+      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "reuters.com",
-      "country": "INT",
-      "hl": "en",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "abc.net.au",
@@ -156,16 +237,16 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "amti.csis.org",
       "country": "INT",
       "hl": "en",
-      "fetched": 0,
+      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "militarytimes.com",
@@ -174,16 +255,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "thedefensepost.com",
-      "country": "INT",
-      "hl": "en",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     },
     {
       "domain": "nikkei.com",
@@ -192,7 +264,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     },
     {
       "domain": "nhk.or.jp",
@@ -201,16 +273,16 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "asahi.com",
       "country": "JP",
       "hl": "ja",
-      "fetched": 0,
+      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "nst.com.my",
@@ -219,7 +291,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     },
     {
       "domain": "malaymail.com",
@@ -228,7 +300,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     },
     {
       "domain": "thesundaily.my",
@@ -237,7 +309,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "thestar.com.my",
@@ -246,25 +318,25 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     },
     {
       "domain": "rappler.com",
       "country": "PH",
       "hl": "en",
-      "fetched": 0,
+      "fetched": 4,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "mb.com.ph",
       "country": "PH",
       "hl": "en",
-      "fetched": 0,
+      "fetched": 9,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "inquirer.net",
@@ -273,115 +345,52 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "philstar.com",
-      "country": "PH",
-      "hl": "en",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "pna.gov.ph",
-      "country": "PH",
-      "hl": "en",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     },
     {
       "domain": "straitstimes.com",
       "country": "SG",
       "hl": "en",
-      "fetched": 0,
+      "fetched": 8,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "channelnewsasia.com",
-      "country": "SG",
-      "hl": "en",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "cna.com.tw",
-      "country": "TW",
-      "hl": "zh-TW",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "thanhnien.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 0,
+      "fetched": 8,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "baophapluat.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 0,
+      "fetched": 15,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "anninhthudo.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 0,
+      "fetched": 7,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "tuoitre.vn",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "viettimes.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 0,
+      "fetched": 2,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "soha.vn",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "zingnews.vn",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "vtc.vn",
@@ -390,25 +399,25 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "voatiengviet.com",
       "country": "VN",
       "hl": "vi",
-      "fetched": 0,
+      "fetched": 8,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "bbc.com",
       "country": "VN",
       "hl": "vi",
-      "fetched": 0,
+      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ok"
     },
     {
       "domain": "vietnamnet.vn",
@@ -417,16 +426,7 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
-    },
-    {
-      "domain": "rfi.fr",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 503: Service Unavailable"
+      "status": "ERROR: HTTP Error 429: Too Many Requests"
     }
   ]
 }
