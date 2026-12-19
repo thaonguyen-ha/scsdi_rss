@@ -1,16 +1,43 @@
 {
-  "generated": "2026-12-19T16:25:04.205081+00:00",
+  "generated": "2026-12-19T20:48:15.057837+00:00",
   "window_days": 7,
-  "new_this_run": 21,
+  "new_this_run": 15,
   "new_relevant_this_run": 0,
-  "archive_total": 15518,
+  "archive_total": 15533,
   "per_source": [
     {
       "domain": "soha.vn",
       "country": "VN",
       "hl": "vi",
       "fetched": 100,
-      "new": 16,
+      "new": 9,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "scmp.com",
+      "country": "CN",
+      "hl": "en",
+      "fetched": 43,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "kumparan.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 53,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "inquirer.net",
+      "country": "PH",
+      "hl": "en",
+      "fetched": 16,
+      "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
@@ -18,8 +45,8 @@
       "domain": "philstar.com",
       "country": "PH",
       "hl": "en",
-      "fetched": 14,
-      "new": 2,
+      "fetched": 15,
+      "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
@@ -27,16 +54,16 @@
       "domain": "channelnewsasia.com",
       "country": "SG",
       "hl": "en",
-      "fetched": 11,
-      "new": 2,
+      "fetched": 12,
+      "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "thejakartapost.com",
-      "country": "ID",
-      "hl": "en",
-      "fetched": 47,
+      "domain": "bbc.com",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 2,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
@@ -60,15 +87,6 @@
       "status": "ok"
     },
     {
-      "domain": "scmp.com",
-      "country": "CN",
-      "hl": "en",
-      "fetched": 42,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
       "domain": "en.people.cn",
       "country": "CN",
       "hl": "en",
@@ -82,6 +100,15 @@
       "country": "HK",
       "hl": "en",
       "fetched": 0,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "thejakartapost.com",
+      "country": "ID",
+      "hl": "en",
+      "fetched": 46,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -109,15 +136,6 @@
       "country": "ID",
       "hl": "id",
       "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "kumparan.com",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 48,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -198,7 +216,7 @@
       "domain": "militarytimes.com",
       "country": "INT",
       "hl": "en",
-      "fetched": 86,
+      "fetched": 84,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -243,7 +261,7 @@
       "domain": "nst.com.my",
       "country": "MY",
       "hl": "en",
-      "fetched": 3,
+      "fetched": 2,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -288,16 +306,7 @@
       "domain": "mb.com.ph",
       "country": "PH",
       "hl": "en",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
-    },
-    {
-      "domain": "inquirer.net",
-      "country": "PH",
-      "hl": "en",
-      "fetched": 15,
+      "fetched": 9,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -306,10 +315,10 @@
       "domain": "pna.gov.ph",
       "country": "PH",
       "hl": "en",
-      "fetched": 0,
+      "fetched": 9,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
+      "status": "ok"
     },
     {
       "domain": "straitstimes.com",
@@ -324,7 +333,7 @@
       "domain": "cna.com.tw",
       "country": "TW",
       "hl": "zh-TW",
-      "fetched": 22,
+      "fetched": 21,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -397,15 +406,6 @@
       "country": "VN",
       "hl": "vi",
       "fetched": 9,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "bbc.com",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"

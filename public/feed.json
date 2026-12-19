@@ -1,12 +1,40 @@
 {
-  "generated": "2026-12-19T16:36:21.259762+00:00",
+  "generated": "2026-12-19T21:00:09.973525+00:00",
   "window_days": 7,
   "n_sources": 0,
-  "n_items": 655,
+  "n_items": 666,
   "n_relevant": 21,
   "new_this_run": 0,
-  "archive_total": 15518,
+  "archive_total": 15533,
   "items": [
+    {
+      "key": "philippines page 7 của 7 bbc news tiếng việt",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLak4xRF84WDZ2M3dXekxnMWkzX3lkUTMtVVNsZFdlLWkwMUhjd0J5bWNnRlNha2k1RUNOU2FvcGVTZWlfRHdLZjdhOWZMOUdhY2puTkZ3aHJHdFZNR0loWFRmSktSdndU?oc=5",
+      "tier": "none",
+      "title": "Philippines, Page 7 của 7 - BBC News Tiếng Việt - BBC",
+      "domain": "bbc.com",
+      "outlet": "BBC",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 18:23:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "BBC Vietnam",
+      "text_archived": false
+    },
+    {
+      "key": "lương hưu 11 triệu 2 tháng chu cấp cho con gái hết 36 triệu người mẹ quyết định không làm máy atm nữa",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ1dHNEVXLXI5bU1EZHZkSG95Q2NNYkd5LXJXb0dPdFJqaWJDVzJvenBIUjNSZm8tRzIyaWZjMnMydmtvakNUYmhJWVR4MFJVVlM3MEQzVjNRTXdpTlhxYlFtOHNNelBtMTk1UUxWejg1VUZ2ODQxbVJCOGtSNVNMUzhwdl9RX2hGSHd0Z0FuT3RUeEE5cjdYT3g5RGl4RGRxOEF2cEtGWFcxR1NjZkxDZEZMcUw4NF9LNDlZa005WkpKcXJKd0FmclViTmtQZ3dENGVhSVBhUQ?oc=5",
+      "tier": "none",
+      "title": "Lương hưu 11 triệu, 2 tháng chu cấp cho con gái hết 36 triệu: Người mẹ quyết định không làm “máy ATM” nữa - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 17:01:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
     {
       "key": "dự báo tài vận năm 2027 của 12 con giáp tuổi dần mồ hôi hóa lộc vất vả hóa vàng chỉ cần bớt lo chuyện thế gian",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdXR1Zk1xZGJqWUVQY3dHeTlXZG9iU3ZyMUs4QU9TVlFJRGRGcmNjVHA4SmNXMldGcmdIdlJfdy1NbjAxR1lDNEpzZjl3c0tnN1phSXdxLUZhWDAwdF9aWm1pVEkzV3lfYmc3akgxa251Y1RLU05fLWl6MldvcG9HM2FDNklhMWVfOE9GZ1dRNDg3NHJEZ2lMNUZQb0lXbWotX1dhQUhieFdFWHR0NXJyYkd0eG1IbGRORFZZRHNVRTJXRkczU2JvUzltdmVUVVcyZFFJbkRTNzFmTVp4cDR0MV9zSQ?oc=5",
@@ -50,6 +78,20 @@
       "text_archived": false
     },
     {
+      "key": "guilty finger ni sara",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmF1c19qYkZlbExITUFsUS1nTlhibVM5SUxNRHFYSnRFc3RsYWtfT3A1dWVlRVF5dUlqcnR1SjBESXVHd2RJbm0zak81aTRMMU5sV1BjYlEtNExBMzFIMDJ3VldXQ0p6cWNQY0hZRGFoZDJrTVFHaFM1c2dmbUdMN08zdk5fLXBuaW93emdn?oc=5",
+      "tier": "none",
+      "title": "Guilty finger ni Sara - Philstar.com",
+      "domain": "philstar.com",
+      "outlet": "Philstar.com",
+      "country": "PH",
+      "pubDate": "Sat, 19 Dec 2026 16:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Philstar",
+      "text_archived": false
+    },
+    {
       "key": "cuối năm rồi 3 con giáp này tuyệt đối đừng cho vay mượn hay đầu tư theo lời rủ rê kẻo mất cả chì lẫn chài",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNUplUkNCSkJ2N0tpQkM0aVFXaFM3TzlkZXZ2ZUw1N1c5TFZ4NnZkS0NJTGZXWlVCNnh1eDc4TW5uUl91TGxBRFczMjBjN1pFYmVsbG9tblZNZmp3YzBBc0ZnbWxIR3BzSnEzSFZIdGxhVmtFRjFkLW92bUdSSDk4bUJTWjY5cnQyVEdxdWdXRll5ZEJYLUJGa2gwNWVGLUpUM1BIT0Vyb0E0a0FCc2ZUMC1nay1PTFBOYi1vM0F3Y29CU0RQeDFDbnBiLVVHT200VTZuRDRpSnFpSkhn?oc=5",
       "tier": "none",
@@ -60,6 +102,20 @@
       "pubDate": "Sat, 19 Dec 2026 15:44:00 GMT",
       "relevant": false,
       "first_seen": "2026-12-19T16:25:04.205081+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "kể từ tiết đông chí 3 con giáp này vất vả qua đi tài lộc đương thì túi tiền thêm rủng rỉnh",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNHBpTTNXLWJWakZWQnN1YWMxa0VsUzBrMEdCVTY4N21UeHR4V05lN0w4eXAtT21QZW0zNHdHX1UtS2FselNNT3dJMm5CRkJkM0tfRzdHQlBqWjFVeEJYWldIdzByYUM4R1BscGdqNFFmVW9FYktNLU9wRVdhakFTbE5qTlRsV05GajA2dGFXTW5JczRLLXpTSXlNRXN6anNTUkZMS2hKbjFGSkUyTEZtX01mbVZDSXZCdjlhRkZRUFlwSk5EVDVUdg?oc=5",
+      "tier": "none",
+      "title": "Kể từ tiết Đông chí, 3 con giáp này vất vả qua đi, tài lộc đương thì, túi tiền thêm rủng rỉnh - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 15:01:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
       "source_name": "Soha",
       "text_archived": false
     },
@@ -120,6 +176,34 @@
       "text_archived": false
     },
     {
+      "key": "china s fujian carrier boosts far sea strike mix with yj 15 supersonic missile",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRWR6NVNGVE1SdE96b0hoaGxzYWRoeEVJcWdwUTZEMkdBMnRGbnZPNW9tMEFHSnZRa0xBbmEwazlCRm1aUUJ4UGV1b2R1MXg0WFlTaUMzYWtIUnRhWnBUSWtrdWtNTzQzdTBDY2czMzREWkc0ejdtTmszb3NabnNlZGNSa2YtZUlIRWpFU0JxTGZsWGJHVFZlSXFGRTgwamxoYVhlbi1GUDRGeFhNOHhiZTl4dlJKZ0VDMDdad2V2bWxNWWlEaTdHVjVJRVAyd9IBzgFBVV95cUxNRWR6NVNGVE1SdE96b0hoaGxzYWRoeEVJcWdwUTZEMkdBMnRGbnZPNW9tMEFHSnZRa0xBbmEwazlCRm1aUUJ4UGV1b2R1MXg0WFlTaUMzYWtIUnRhWnBUSWtrdWtNTzQzdTBDY2czMzREWkc0ejdtTmszb3NabnNlZGNSa2YtZUlIRWpFU0JxTGZsWGJHVFZlSXFGRTgwamxoYVhlbi1GUDRGeFhNOHhiZTl4dlJKZ0VDMDdad2V2bWxNWWlEaTdHVjVJRVAydw?oc=5",
+      "tier": "none",
+      "title": "China’s Fujian carrier boosts far-sea strike mix with YJ-15 supersonic missile - South China Morning Post",
+      "domain": "scmp.com",
+      "outlet": "South China Morning Post",
+      "country": "CN",
+      "pubDate": "Sat, 19 Dec 2026 14:00:10 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "SCMP",
+      "text_archived": false
+    },
+    {
+      "key": "đúng 3 giờ rạng sáng nay 19 12 sân bay pháp ghi nhận máy bay đặc biệt của vietjet cất cánh về việt nam đã có thời gian dự kiến đáp xuống tân sơn nhất",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQa2x3RkdzNXd3MlpjX0l6YS1uaXo3N2dUeWNEQUhSZ29mSHlPRl9pSlRpUkVEUTc2TUNmWFRneUFHdXJtbUpnOXlHQmw4dVBQMGgxUnFFLUtmQmFVejdXTkU5am1rRlRyTVY0UDI0OWQ5cnAycExMaE5uaUV5OTVRZ2lfMXZVdTFHOURWTmI1bXQ2ZGc1Qk5Xd25nMDBWNXh2bkVMWEVXRm96R0dRUmNXZGxGTlZUa0FwWWxDS3RPRUE0TnNhWTJrcHR3UlZKRFB0VlUwVTlDZnFIVEJfeHV2V2N4enhQRzlZZkdaNWZhWUVUd2dLcFptTVlvTXBDck03aXh0NjFhU1JVNjBjVkc1cF8ybVBIRWM?oc=5",
+      "tier": "none",
+      "title": "Đúng 3 giờ rạng sáng nay 19/12, sân bay Pháp ghi nhận máy bay đặc biệt của Vietjet cất cánh về Việt Nam, đã có thời gian dự kiến đáp xuống Tân Sơn Nhất - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 13:53:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "một doanh nghiệp thưởng tết 2027 cho nhân sự 58 triệu đồng người kèm thêm túi quà 19 5 triệu đồng",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3paWXZGY2s5NDNZTG5wWnQ5VHJLMkluQ1hwOEF3UnBQQ2gwSTZEN3hvbXRubE1Fbzk1Q2I2eUZnUTVZdXJwS3dueUduZy1TdUEzWFBGTC10ZFFwRTkzTWoxemxJM1lfbjAzclhRcVk0dnN4RElSbG1GMzFqT01ELWpLSmRrbkU1Q003YTk3eHdDNERYbXY4N0tLczNhR1BKZ0VwX0o4MkRlVldGbzBoTHBHaGJOSUloeDlWdGRfUk9WekpaVUxILXN2Sm45Mkhj?oc=5",
       "tier": "none",
@@ -130,6 +214,34 @@
       "pubDate": "Sat, 19 Dec 2026 13:33:00 GMT",
       "relevant": false,
       "first_seen": "2026-12-19T16:25:04.205081+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "vì sao thi thể người đàn ông mắc kẹt trong sông băng hơn 70 năm vẫn còn nguyên nhiều vật dụng cá nhân",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTlhDY1dWYWZVMmNVMkpoU0NFYTgxMkxnV2N1WXdZb3pGbmpsZHMtaVhvcE5wMEZmM2ZWZnExNUVlMjBuNi1IMERTNFNFdXFKS2g3dmhMVFhQa2hHVTE4dUY0dzhkekM4RnlKNHIwdGdCMHF4TVh1WmNqVkV4eVlrdGlVVnd4b0ZQRGdNY0FDT25EVFZ0TUE4a0FhTUxfaXlHTnB1VDZReDdXU09iT1lVOG9vcHg1cmpET2dDNkU2NnE4MUN4ZHRheDZXTW9BUEtZRVJuWmd6OA?oc=5",
+      "tier": "none",
+      "title": "Vì sao thi thể người đàn ông mắc kẹt trong sông băng hơn 70 năm vẫn còn nguyên nhiều vật dụng cá nhân? - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 13:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "côn đảo hòn đảo bí ẩn của việt nam trong danh sách điểm đến hấp dẫn năm 2027",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWmplNlQ0ek9uaEg1ZE5lUThkemRTMDZvOEdXWDBuNTR3Z1NHdElsMFNYM25ZX0twelZTUFFIcFI5bVBodEJLQ1pxclRMNW1EbWxDdlZVVl9DUjI0THRIMVVmNGx3T1pvZC1hS0pzTDNSUVN5NnhHVUdxZ01oUUtRcWVGSzFkSC1wcWpLTWNFWDVrSDRuSkk2R0E4WEtpT2NuSEJVaEo5Sk9CTHYzOUtWblJUZW00V0NmeWJNdE9EZ3ZMWm9YYWdjWUdHbXI1Rm9TRkF4d0U3MVRFWGRZcnZYcE9obGgtb2RuTTBoWFRlYlBqa0VzTTBSMUgzUm16S2RpaEdhS2Z3?oc=5",
+      "tier": "none",
+      "title": "Côn Đảo - hòn đảo bí ẩn của Việt Nam trong danh sách điểm đến hấp dẫn năm 2027 - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 12:41:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
       "source_name": "Soha",
       "text_archived": false
     },
@@ -330,6 +442,20 @@
       "text_archived": false
     },
     {
+      "key": "3 loại quả người trung quốc kiêng thắp hương nhưng người việt vẫn dùng bình thường",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTTVDVTdITFZObC1sZjRTdWhKaU9XSGpOQ2xzTjY4MTc5Y3dSY3VFb1BmOHlDamlDLWVwa1dRZ3NVZ1NOUm1UVWZ6Y1o2U3h4WlAzaTFIRDB5RGRkd2p6aWpqXy1pQ3d6WHYwTFppY1V3dWtxUnJrdHl3T2tHSTMxVmVyQkE5cVpiVE9FRnBEVGhDN0FGTHdEcUludGY2MWRibERhQXZ0a3VMSko0blV0VS0wZzFFUQ?oc=5",
+      "tier": "none",
+      "title": "3 loại quả người Trung Quốc kiêng thắp hương nhưng người Việt vẫn dùng bình thường - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 07:05:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "4 con giáp càng về hậu vận càng có phúc tiền bạc không thiếu nhà cửa yên ổn tuổi già bớt lo toan",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUNCNnA2MnFuSGl4d1RseEdnbE5GNWZNV1ppbHFhR0hHTUNaRHdVaF9lRWVOQnc4NEl0UGl2Z0VHeVlnOTdGODZuS3MyeG8yWnZFQWl2YVNyWDJiZVAzNUc3QVZrX2VmeXJZQWNmVno3RlNPREFNZ3p6cjF6VnBORGQxM2ZNX2xiamo5bjNLWEFSb1oxX2xqa1cweGEyZTY1X1l2cVZ6OGFsSW1Sb2xVeC1iSFp6ZWI2TlBBZTZGc1d6RDhoOFpxbjNRVFpvU19C?oc=5",
       "tier": "none",
@@ -456,6 +582,20 @@
       "text_archived": false
     },
     {
+      "key": "vì sao giới chơi cây săn lùng gốc duối cổ thụ càng xù xì càng có giá",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVEp2WjhyeGFWLWVnOUViLVI3bDZYb21BM2FHUG5FUkhRaEN2TnlQdXd4RnVNQS1HRDU2b3lLZHNDZ0pxR3lDV3pBTTV1dlQwTDI1UFVrc1FOSWp3bmd5Q1VRLU51YWptMFRMd1Vva2lQUFQzVmZEeFI3V2F0bGdnVGp1bjdzYVYxa3dDM0VKWkxMeUpwSjdubkc1Sk91bUtfOHptNlEtLXpJWnc?oc=5",
+      "tier": "none",
+      "title": "Vì sao giới chơi cây săn lùng gốc duối cổ thụ, càng xù xì càng có giá? - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 05:20:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
       "key": "điểm mạnh của người tuổi hợi",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Nb1k5RENHbnNWVHBpYW0tNWlnQWhlMVVyNUdCamhrWnR2eDZNaDJOS21uTG9ZSURDc1VfNHNqdHZmTWkwQmFCRmp2SzdTLUd0dU9USU4xUFUyTjFpaTc0ZThPSmdSRkV4ekpCZnBCaEdpU0FCVmc?oc=5",
       "tier": "none",
@@ -540,6 +680,20 @@
       "text_archived": false
     },
     {
+      "key": "insight 2024 2025 can indonesia rejuvenate its outdated navy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblUwTFUxUHhzLWIxVWhrbmI5cVBlVkRYMGc5bVJDOW92dnpXcnpqdjNiUElRNUxFeXdmRlZKeVZkVDZzUHBzRmJoMk94ck9reVV2WkttMDZxSVdFLWtCTnpPZDJ5OGJjSjBqNFhhRExFMmdiRHhrRWdvcVJNSzB5UDNYSUwydmlCZDhMREZtY21zb2pMOWRoeGUybnduZmVVOUYtem0tV0k?oc=5",
+      "tier": "none",
+      "title": "Insight 2024/2025 - Can Indonesia Rejuvenate Its Outdated Navy? - CNA",
+      "domain": "channelnewsasia.com",
+      "outlet": "CNA",
+      "country": "SG",
+      "pubDate": "Sat, 19 Dec 2026 03:42:03 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Channel News Asia",
+      "text_archived": false
+    },
+    {
       "key": "cơn sốt áo dài đồng dao cho bé mẹ bỉm tranh nhau chốt đơn mở order 500 đơn mà có tới 14 000 lượt bình luận đặt hàng",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYlJDbEZHQU43RG1NQm9sRVRUM0I1M0YzZVB5ZG5OYWpnalI1UEtVLU1wVEtrWTJqS09Jb2VPblFkMkJBcDNRLVpTVTBKMGtGd2dsSENVRmVDSTNNMUo5RE9GQWJ4aXhRS3ZwZGRHdWw5OGlaMXZNYU5KNmVBbXBpeXZkWnlueE1xNDJTVGxvZk5SZjFfbVNBNktxcERLUGVmcnBYVTVEcGZFQnVmREhkN05zSG82SnFfYjhjM3BKWUJWNXRCMHVSdXJKWGIwOUFqWi1DMnhCTlNSMmJlV0w3d3hpTHRJN053?oc=5",
       "tier": "none",
@@ -564,6 +718,20 @@
       "pubDate": "Sat, 19 Dec 2026 03:20:00 GMT",
       "relevant": false,
       "first_seen": "2026-12-19T03:32:27.427015+00:00",
+      "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "việt nam huy động gần 5 000 lượt người dựng 22 lò nấu đồng ở độ cao hơn 900 m giữa vùng núi tạo thành công trình nặng 138 tấn cao tương đương tòa nhà 4 tầng lập kỷ lục châu á",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOX2oxQ2t6V1VsWmxJV2NDMnQ0Z2FVcXZFOXZ1eHFvSjM4d1hHemg1M0VWd0hjZ3dzMGFhOExUZlRfSDFqMHVuekhGYnV2RHVRUy1GNFJvLTlaZG5sLWVwNkpfS0hUNlF6Q1l3aEJDdFdYTWdLTFRGOHhTRGhTOE1DWThfWkRuLVNaSENfcVo3bEZ6VG1kQmNBRDdiQ1JtWGlNNF9EUlQxa09PTDRHSnc5UElEMjl2dXItUFkwUG5JTnJLUFVhc3VXU0ZuaDFXaVF5akdvVFdMRnU5V0hlc1l6TUVOSDFoVk9YTUFGZ3dNSHktWE96cTRCUWNJX3lTemxuaHdjMnJyYURhVDB6Y0xBVUlpUVVJYi1MSkgwbDdlNTZiMExZYTVDczl6Ni0zZVNiVzlNVlhLTQ?oc=5",
+      "tier": "none",
+      "title": "Việt Nam huy động gần 5.000 lượt người, dựng 22 lò nấu đồng ở độ cao hơn 900 m giữa vùng núi: Tạo thành công trình nặng 138 tấn, cao tương đương tòa nhà 4 tầng, lập kỷ lục châu Á - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Sat, 19 Dec 2026 03:20:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
       "source_name": "Soha",
       "text_archived": false
     },
@@ -1195,6 +1363,20 @@
       "relevant": false,
       "first_seen": "2026-12-18T17:15:22.973929+00:00",
       "source_name": "Soha",
+      "text_archived": false
+    },
+    {
+      "key": "inquirer net archives page 1457 of 1868",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6clB4U3VIS0N0Q3V0MXBoWXE0WmJFM3JsWWIxakxSaEtzc05wdWZxeDdad1hRSFgxOUlJaVNVWmxFdmJuUkFBa2s5NWdlZkoxUWl2YkJWeHhVbk1zTU0yc3F4VWVpODVlS0U3bjM3UWY?oc=5",
+      "tier": "index",
+      "title": "INQUIRER.net Archives | Page 1457 of 1868 - Inquirer.net",
+      "domain": "inquirer.net",
+      "outlet": "Inquirer.net",
+      "country": "PH",
+      "pubDate": "Fri, 18 Dec 2026 14:57:12 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Inquirer",
       "text_archived": false
     },
     {
@@ -3018,6 +3200,20 @@
       "text_archived": false
     },
     {
+      "key": "nama laut yang terletak di antara pulau jawa dan kalimantan beserta faktanya kumparan com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQblhMVHF1clllYkhnSmNiUjMtazMwb2llMkFOdXFILUg3bmNhcGZfelZlR2JtU01KYU9KajFqcGVTTGtxYnFHRXVDcTRvdk5sLTV6SkJpc2NreUV4NlF4bHl0aU1yTFV5bXZ0VWc5VjltbndaWjg3eDdwb2JtV1VMQk9sdjM3MTFVX2xXUnpVVHdoYmpXSEI1OEdVNUV4cmdEUU9sLW9YN0t0UDdDbDM4Yl9sZUZJdW1nVkhvTnJPVTZuYnE0a2M00gHPAUFVX3lxTE9KeHI4dzVNRUh2NFpXUFFZQklXWUFPWEN1SU9ReWUxdXVIaWdOSzRjekhKYXVWdFk5elY1X1U0WFlSTFZDTWxrSWJHMGFpRk8tcUdYSnNvOFBBY0dVRlpGVDAtYURvRDhvSlAtaHFWd0d5RlUzR0FkYlh4Y3lzNzFfNl9QMVlpaXRjZHBBZ1hpcUVENDdielg3VFBROWhJTVlYZFBBNUtjUjZ0ZUNqU1o0dXNRWkp2cktSY0cwa29hY0h0bXR2SGVNTldRRVlaMA?oc=5",
+      "tier": "none",
+      "title": "Nama Laut yang Terletak di Antara Pulau Jawa dan Kalimantan beserta Faktanya - kumparan.com - Kumparan.com",
+      "domain": "kumparan.com",
+      "outlet": "Kumparan.com",
+      "country": "ID",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Kumparan",
+      "text_archived": false
+    },
+    {
       "key": "nimitz archives",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdnEwU3o1Sy05RFluQW1XU01pUmRneVhHb2ZkYUdCSkl3bEQ1cDdKeWtDUzRlWXVtUVIxTHpUN2c0VHg0M3otYUQxOERUMEM2VkZybllGRVFFMGt2?oc=5",
       "tier": "index",
@@ -3519,6 +3715,20 @@
       "relevant": false,
       "first_seen": "2026-12-17T04:17:07.423562+00:00",
       "source_name": "Military Times",
+      "text_archived": false
+    },
+    {
+      "key": "phụ nữ có quyền viết lại cuộc đời mình bất cứ lúc nào đừng sợ quá khứ không ngại tương lai và sửa sai từ hiện tại",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaTY2c1Y4OXZSbzYwdUtrR0hNVVpyc09xbzJTRzdoVnA0SVJaUDZRTFdBM3dVNUxjZmlBNlZOVThyZnhMS1MzSTE5THpFMXhVcXR1Rk9fX2FVME0weUx5V0FqN094T2JRaGVJaTVXYTVVTjBvclFLekI5cmtvOXZoVnBGa2VJeXJRRTg1Q2d0UFF2Znl1OU9yN3dXZUpjMl9CRF9XVkx0M0pSZ2lFdVBZYWlxWFBZN25zWHJtc2h1bjMtWEdtTU9mUExMOG5UZlZ2dmE3Z0JTY25aazI3ZElaRXFxTzRTRHM?oc=5",
+      "tier": "none",
+      "title": "Phụ nữ có quyền viết lại cuộc đời mình bất cứ lúc nào: Đừng sợ quá khứ, không ngại tương lai và sửa sai từ hiện tại! - SOHA",
+      "domain": "soha.vn",
+      "outlet": "SOHA",
+      "country": "VN",
+      "pubDate": "Wed, 16 Dec 2026 22:33:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-19T20:48:15.057837+00:00",
+      "source_name": "Soha",
       "text_archived": false
     },
     {
@@ -6487,7 +6697,10 @@
       "relevant": true,
       "first_seen": "2026-12-14T11:58:22.901980+00:00",
       "source_name": "PNA (Philippine News Agency)",
-      "text_archived": false
+      "resolved_url": "https://www.pna.gov.ph/article/teodoro-hails-pcg-role-in-securing-phs-vast-archipelagic-waters",
+      "text_archived": false,
+      "wayback_attempts": 1,
+      "wayback_last_attempt_at": "2026-12-19T20:57:06.503004+00:00"
     },
     {
       "key": "news on indonesia global business regulations tax policy",
@@ -6697,7 +6910,11 @@
       "relevant": true,
       "first_seen": "2026-12-15T09:43:06.958959+00:00",
       "source_name": "The Jakarta Post",
-      "text_archived": false
+      "wayback_url": "http://web.archive.org/web/20261219205830/https://www.thejakartapost.com/opinion/2026/12/15/indonesias-red-lines-in-the-south-china-sea",
+      "resolved_url": "https://www.thejakartapost.com/opinion/2026/12/15/indonesias-red-lines-in-the-south-china-sea",
+      "text_archived": false,
+      "wayback_attempts": 1,
+      "wayback_last_attempt_at": "2026-12-19T20:58:20.359209+00:00"
     },
     {
       "key": "vox populi the secret behind kansai airport s perfect record on handling luggage 天声人語 ロストバゲージ ゼロの空港",
@@ -6795,7 +7012,10 @@
       "relevant": true,
       "first_seen": "2026-12-14T11:58:22.901980+00:00",
       "source_name": "Manila Bullentin",
-      "text_archived": false
+      "resolved_url": "https://mb.com.ph/2026/12/14/general-nafarrete-checks-morale-facilities-of-troops-in-more-west-ph-sea-outposts",
+      "text_archived": false,
+      "wayback_attempts": 1,
+      "wayback_last_attempt_at": "2026-12-19T20:55:32.198018+00:00"
     },
     {
       "key": "ocbc named bank of the year 2026 in indonesia by the banker",
@@ -6823,7 +7043,11 @@
       "relevant": true,
       "first_seen": "2026-12-14T11:58:22.901980+00:00",
       "source_name": "Philstar",
-      "text_archived": false
+      "wayback_url": "http://web.archive.org/web/20261219205601/https://www.philstar.com/headlines/2026/12/14/2576788/philippine-coast-guard-prime-target-china-linked-cyberespionage-ops",
+      "resolved_url": "https://www.philstar.com/headlines/2026/12/14/2576788/philippine-coast-guard-prime-target-china-linked-cyberespionage-ops",
+      "text_archived": false,
+      "wayback_attempts": 1,
+      "wayback_last_attempt_at": "2026-12-19T20:55:52.415969+00:00"
     },
     {
       "key": "how china linked hackers tracked philippine ops in west philippine sea",
@@ -7355,7 +7579,11 @@
       "relevant": true,
       "first_seen": "2026-12-13T20:46:03.484695+00:00",
       "source_name": "CNA",
-      "text_archived": false
+      "wayback_url": "http://web.archive.org/web/20261215140305/https://www.cna.com.tw/news/acn/202612130153.aspx",
+      "resolved_url": "https://www.cna.com.tw/news/acn/202612130153.aspx",
+      "text_archived": false,
+      "wayback_attempts": 1,
+      "wayback_last_attempt_at": "2026-12-19T20:53:00.416742+00:00"
     },
     {
       "key": "ai疑慮衝擊 金融三業10月持有股票市價大減5200億",
@@ -7915,7 +8143,10 @@
       "relevant": true,
       "first_seen": "2026-12-13T20:46:03.484695+00:00",
       "source_name": "PNA (Philippine News Agency)",
-      "text_archived": false
+      "resolved_url": "https://www.pna.gov.ph/article/afp-chief-honors-kalayaan-troops-leads-christmas-gift-giving-for-kids",
+      "text_archived": false,
+      "wayback_attempts": 1,
+      "wayback_last_attempt_at": "2026-12-19T20:51:46.124827+00:00"
     },
     {
       "key": "台灣拳后林郁婷31歲生日許願取得洛杉磯奧運資格 運動",
@@ -8305,9 +8536,22 @@
       "country": "PH",
       "pubDate": "Sun, 13 Dec 2026 05:39:33 GMT",
       "relevant": true,
+      "text_file": "archive/text/dd424bba9bf4e658.txt",
       "first_seen": "2026-12-13T20:46:03.484695+00:00",
+      "text_chars": 2832,
       "source_name": "Inquirer",
-      "text_archived": false
+      "text_source": "publisher",
+      "wayback_url": "https://web.archive.org/web/20261219205101/https://www.inquirer.net/498842/west-ph-sea-afp-chief-honors-troops-ahead-of-christmas-anniversary/",
+      "resolved_url": "https://www.inquirer.net/498842/west-ph-sea-afp-chief-honors-troops-ahead-of-christmas-anniversary/",
+      "text_archived": true,
+      "text_relevant": true,
+      "text_scs_hits": 29,
+      "archive_status": "ok",
+      "last_attempt_at": "2026-12-19T20:50:51.913627+00:00",
+      "text_actor_hits": 2,
+      "archive_attempts": 1,
+      "wayback_attempts": 1,
+      "wayback_last_attempt_at": "2026-12-19T20:50:52.831393+00:00"
     },
     {
       "key": "美清真寺槍案現場爆衝突右翼分子朗恩等5人被捕 國際",
@@ -9119,62 +9363,6 @@
       "relevant": false,
       "first_seen": "2026-12-13T03:44:27.567455+00:00",
       "source_name": "Military Times",
-      "text_archived": false
-    },
-    {
-      "key": "zac brown band to honor military at army navy game halftime show",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOElmelFKMDBpdlotRnRxcHN6SFZaWUV4RGZLTjc5SmpxLU9jNlAwYlVlU0hJWEowZ1NRcXVERTFicGlmd1FRLU5LNkZEVnFvXzFyWnRxQk5lZnVXbW5pRUJBS21pM1A4LVdsd1B5Z2FSRTVIeTUzcnJjbEZRTWpFX2hMTzVNSTc5end5RUJPVkhUNUpER3BmclF5Y2dvaUppNjZTa01YMGpqdUx6VnA5Z0p4dks5akJYc0FwcXRuY2dWMUE?oc=5",
-      "tier": "none",
-      "title": "Zac Brown Band to honor military at Army-Navy game halftime show - Military Times",
-      "domain": "militarytimes.com",
-      "outlet": "Military Times",
-      "country": "INT",
-      "pubDate": "Sat, 12 Dec 2026 19:13:01 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-13T03:44:27.567455+00:00",
-      "source_name": "Military Times",
-      "text_archived": false
-    },
-    {
-      "key": "asean community finds common ground under ph leadership",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2lYbmx6TjkxQlpGYzBSbzFERHNBTm5waGJsM2c1RW1Ic1dBOXFFSHA4ZGpULWR2aEd4QWpuT2ZsWlR4eFRUQmtiVlNxQUNCSzJTa1NycTJpQ0VRWFd2ZkRjNzZJUjFqVmlxNnBucTFJV0J6Q2luMWJxSHBzMnJoVnBkOHFkdW8tZmQ5Z2Y4ZFNBbG9oazhZ0gGcAUFVX3lxTE1neGdpNHlyTURVcmFBdDJWNThoR2xjUFRmdExra2lCMVhCYjE2S3dzYmZEVTdHV2F0d2djaFRJNk1GTzBodWp4LU9HaGZWaWVjeXlsWE4tV0JWS241Qk1xTTFXMURIMm1Ha2dEVTdRVHB4QkZodUQtaUl3cXR0NTAxVjhGZjdtejAzLUdsdDJ4Z3poM1B1aFBoaUY5dA?oc=5",
-      "tier": "none",
-      "title": "Asean community finds common ground under PH leadership - Inquirer.net",
-      "domain": "inquirer.net",
-      "outlet": "Inquirer.net",
-      "country": "PH",
-      "pubDate": "Sat, 12 Dec 2026 18:04:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-13T03:44:27.567455+00:00",
-      "source_name": "Inquirer",
-      "text_archived": false
-    },
-    {
-      "key": "川習g20雙邊會美官員 盤點現有貿易協議不預期有重大宣布 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SRVBrLWExcC1zeGU4M0w3WElTbFdjWXN6VVZoS3VlSUJtV05YSElBOVltOW9MQ3d4NjMxUXd3T2lMakwzVWdZTEkwV0NLdFR5VXdkRUZaeUt5UTJ6a2tr?oc=5",
-      "tier": "none",
-      "title": "川習G20雙邊會美官員：盤點現有貿易協議不預期有重大宣布| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sat, 12 Dec 2026 17:57:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-14T11:58:22.901980+00:00",
-      "source_name": "CNA",
-      "text_archived": false
-    },
-    {
-      "key": "北韓批日本擴大先制打擊能力擬鎖定長程武器基地 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10VEJ5cUZKUmF6WEd5OWQ3YTQxQ0dPZG93cDZvRWtnb0Z1eVRGdnVrbDgtajFZUUpLWmxQUXdxZzE4R2JMNVhldnJTWGZZcE41WXVSQWFDU0gtdTlfMmNR?oc=5",
-      "tier": "none",
-      "title": "北韓批日本擴大先制打擊能力擬鎖定長程武器基地| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sat, 12 Dec 2026 17:01:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-14T11:58:22.901980+00:00",
-      "source_name": "CNA",
       "text_archived": false
     }
   ]
