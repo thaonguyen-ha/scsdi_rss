@@ -1,12 +1,40 @@
 {
-  "generated": "2026-12-20T16:48:50.738106+00:00",
+  "generated": "2026-12-20T21:05:19.463118+00:00",
   "window_days": 7,
   "n_sources": 0,
-  "n_items": 569,
+  "n_items": 568,
   "n_relevant": 18,
   "new_this_run": 0,
-  "archive_total": 15590,
+  "archive_total": 15596,
   "items": [
+    {
+      "key": "tàu sân bay liêu ninh lập kỷ lục hoạt động liên tục trên biển",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRExtUHA5NnJkSEp0UEpwdmxRMGdsWEEzdG1xWThPTzdxb21Ubmo0VWx6Tjk5ZzIyRTR2RlZUWkhsQTNDOUszbHJsamhBRW1MbU1ucVJQZVZTS2NhVWhuZ0hBb1hHM1VwMmxNQm1PcV9GWFRCc01TaDYyN3VCU3ZDWmx6bkRCandDVkxfUlRPeEZiYTNXSndwVHNPd09PdUdGWUE?oc=5",
+      "tier": "none",
+      "title": "Tàu sân bay Liêu Ninh lập kỷ lục hoạt động liên tục trên biển - Báo Điện tử An ninh Thủ đô",
+      "domain": "anninhthudo.vn",
+      "outlet": "Báo Điện tử An ninh Thủ đô",
+      "country": "VN",
+      "pubDate": "Sun, 20 Dec 2026 20:02:32 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-20T20:59:25.170485+00:00",
+      "source_name": "An Ninh Thu Do",
+      "text_archived": false
+    },
+    {
+      "key": "thời tiết hôm nay 21 12 miền bắc rét sâu dưới 5 độ c miền nam giảm nóng",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW5wazFqb3pLWGdvbXpyRXRhbktEQnh0UUE2NVpiTmJjWGVBTk5hQXkyMUFFbmJkd0d4dG5IZlNJc0t6alg1cjBiU1lSV2tzVkRFREN1eDFlRnlRVFNGNFpsYW9iLTJjWG9odElKM1Jzb1o3ZVU0TXBDdHE5Z2U1YnE4S3FNRWNTenhDTXA0bGhHUVZ1YXp4bEhyQ0NUTk1MMXlVaWdfMGxzUXV1N0k4RERYVQ?oc=5",
+      "tier": "none",
+      "title": "Thời tiết hôm nay 21-12: Miền Bắc rét sâu dưới 5 độ C, miền Nam giảm nóng - Báo Tuổi Trẻ",
+      "domain": "tuoitre.vn",
+      "outlet": "Báo Tuổi Trẻ",
+      "country": "VN",
+      "pubDate": "Sun, 20 Dec 2026 17:27:00 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-20T20:59:25.170485+00:00",
+      "source_name": "Tuoi Tre",
+      "text_archived": false
+    },
     {
       "key": "at 91 the afp s strongest asset is steadiness",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3ctallyN0VrV2R4REU0MGJVR0RlaE1TeGlGcnIyQW41NDlQbTE3NWFqbHF1ckJNbVl3UVVjRTdsblkxbzFJVkV4cEFWSzAyY0puNGhoWW8teTVOZXRhU3ZUVmRyUGZCakRwMG44T0U4TzdUcUJ0b1A2MGJESUNLYWszWEcxZ2NSQ2lsWFlKRGU?oc=5",
@@ -19,6 +47,20 @@
       "relevant": false,
       "first_seen": "2026-12-20T16:39:37.158820+00:00",
       "source_name": "Manila Bullentin",
+      "text_archived": false
+    },
+    {
+      "key": "cna correspondent is a biden trump rematch a sure thing",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmZmX3NzTUdrb0xnU0EyR1NoT0E3MlhHbFBpQU05a1ZUUlpydmFJUHVELUpTMGx0Tll5SUJWVTFTSEtXS1NkYTgxZVU5X3M3aUQwWFdMY3dYUnlRd2FrMUs1LVRQcTdxXzI2RnY0N1lfTVBKTFFLUHYycDE4OERpUXlEYkVHMWpoV1ZkTEM1bnJ3N0hzQUZodjVZWWJkamVOXzM0eDMtTFJPYU96X3lsa2tIZmVmVDlRbXBXMWVHQ0FfbVVLRjJj?oc=5",
+      "tier": "none",
+      "title": "CNA Correspondent - Is a Biden-Trump rematch a sure thing? - CNA",
+      "domain": "channelnewsasia.com",
+      "outlet": "CNA",
+      "country": "SG",
+      "pubDate": "Sun, 20 Dec 2026 15:29:01 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-20T20:59:25.170485+00:00",
+      "source_name": "Channel News Asia",
       "text_archived": false
     },
     {
@@ -4336,6 +4378,20 @@
       "text_archived": false
     },
     {
+      "key": "bmkg umumkan daerah berstatus awas hingga siaga hujan ekstrem pada kamis",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbkl4Vi05R3VXTS1PRFhvMG5SamdwQ09GbFRZdEJwdnJNUGJ1RzIyRTAyZjQ5QVdSVzdGZUtJVmlmZHYtYndpZTFmbzdkYTN3TjB5SWdyTlBHN3dOZDg0cFAwOUF5OGFEQ2VJamNUOUFGbndsY0l1OVBEeHFZMUhZV1lLYmowVDdRbldaMDdxV2FSOGVDT0YxanlVeHZOdkpJU2t2SGNPeEpkeUxpT21jdXVPbUl3ZXfSAbwBQVVfeXFMTUtzZ0JNVi1mOUlUYllacy0xX0ZNSU52S1N2YTh6eHRNWng5dlpCOEw3TEFocUYwWWM0X2dNTHQ1ckNsLXU2WFMxUG1ZbzhpaGFOR0t6dmhrOTg3cGtXX3p6blZ6TndmNkEzVDEyeVpILXJrcUozOEdBRWgtZHNma3ZRUE92UjVBbDdEV3J6Ui1zbzF2OFdWOVdVR21hRGJPY3drbFhoQkJrOENKSUc4enkwS1hPMGIzd215dWg?oc=5",
+      "tier": "none",
+      "title": "BMKG umumkan daerah berstatus Awas hingga Siaga hujan ekstrem pada Kamis - ANTARA News kalbar",
+      "domain": "antaranews.com",
+      "outlet": "ANTARA News kalbar",
+      "country": "ID",
+      "pubDate": "Thu, 17 Dec 2026 00:43:55 GMT",
+      "relevant": false,
+      "first_seen": "2026-12-20T20:59:25.170485+00:00",
+      "source_name": "Antara news",
+      "text_archived": false
+    },
+    {
       "key": "cuaca kamis bmkg umumkan daerah berstatus awas siaga hujan ekstrem",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDZibjNsN1FtSFVJUkNPVkRCQlJ6QlNNeEdiR04tVkdUSEtYVWhDbEtDRklpNEVFUVBOajZCdGxyYVpzSm5Lc1JjUEt0QkVVZ25WdGdvbkpZbnBkUFlXclpObFRUckRWanFQQnFzZXNpdWhOVER4MWNoMlhRR0h2QklrTFFETEhzWDJpSXdfandjUHdsWGpsaVFPMkpSSnFtbDFyUkllQW9qSjQxSkHSAbMBQVVfeXFMUFUxQmltdzkwZ1RRRGVZQUNBWjlKZ19NQ3g3Qmc1bUMwLUhVYUlHOFpjOG5JNTlQdEJ1MlVDZ09fUTNJVC02SHBVQzhXeUNvVVd0OHFGOHBBeVU4YXhCZFlKckJQcmcwN3RXT3lYVnpwT05ZYzhnOVNxaXJBeEJ1NVlkVzlVU1V3Ui1vZF9QOEVwSDdDQm1UMFBHbERuVk9ZVWtUd1VzVk54SlpGaFUwUU9tQlU?oc=5",
       "tier": "none",
@@ -8088,76 +8144,6 @@
       "relevant": false,
       "first_seen": "2026-12-14T11:58:22.901980+00:00",
       "source_name": "Tuoi Tre",
-      "text_archived": false
-    },
-    {
-      "key": "泰晤士報 英國考慮看齊歐盟大幅提高中國汽車進口關稅 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WZm1FOENZYmROYTA0Z0JackhfZ01CVlo3V09wRUMwZzltbXUzMUxEeExudmZZdGZmM2kzVFdLV05MY3UtQ1hSRjBWUVQ3N213eFcydmNkSG1iTXlkUTQ0?oc=5",
-      "tier": "none",
-      "title": "泰晤士報：英國考慮看齊歐盟大幅提高中國汽車進口關稅| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 13 Dec 2026 20:20:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-13T20:46:03.484695+00:00",
-      "source_name": "CNA",
-      "text_archived": false
-    },
-    {
-      "key": "美前外交官預期川習會提及對台軍售看好川普兌現承諾 政治",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nUmtiQklnMWJxYUFHNW80ZEhxdmExOHRWZXVxbngwZWhqWjlrZWFIc0JwcnZpVTktRFdtaDN6aXhhZVIyZTc2ckxRRUNMcmFvR2VFY2hxNllLd3M4UzAw?oc=5",
-      "tier": "none",
-      "title": "美前外交官預期川習會提及對台軍售看好川普兌現承諾| 政治 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 13 Dec 2026 20:03:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-13T20:46:03.484695+00:00",
-      "source_name": "CNA",
-      "text_archived": false
-    },
-    {
-      "key": "paying off credit card debt your guide to balance transfers",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUFfQjZvN1E3V2dGd0dPXzU3aS1veWJZeUpMOGQ0UzFmMVZESjJKY3NjdHlkaVBndnFtazZLd0R4R0hfanJnTTJxUF9qRlVESTRZRTRuVG1ZcVlDQjhFZU8zU1VERVcta2xRT2x2dWJkeWswWWRJRkQ3RWR5QlRVQWkycDNReElHZ2pqbnhKSVJWM3FCdmdHUU00T083Umg0dnJjc01BWnd2QVVLYWtVT0RaTkVoZE82OHFYdzJ3?oc=5",
-      "tier": "none",
-      "title": "Paying off credit card debt: your guide to balance transfers - Military Times",
-      "domain": "militarytimes.com",
-      "outlet": "Military Times",
-      "country": "INT",
-      "pubDate": "Sun, 13 Dec 2026 19:41:01 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-14T11:58:22.901980+00:00",
-      "source_name": "Military Times",
-      "text_archived": false
-    },
-    {
-      "key": "金融時報 川習g20會晤前夕美中ai對話陷入停滯 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hLURXXzB4TWI0VFV1ZXV2RkdBUzAyTDZMS2NzQnpvVUk4OWhvLTJhSWg5Tmpic01aRXV4cWtWel9qd3hKdnQ0d3hOQXZZeDBDckJQMmhFUjdIcnVVU1BR?oc=5",
-      "tier": "none",
-      "title": "金融時報：川習G20會晤前夕美中AI對話陷入停滯| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 13 Dec 2026 19:00:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-13T20:46:03.484695+00:00",
-      "source_name": "CNA",
-      "text_archived": false
-    },
-    {
-      "key": "川習會前夕美貿易代表 不會因中國威脅對晶片管制讓步 國際",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kZi1RWEpoV0I5R21aY01MVktQNEtUOExPYXA0WkNwVWNjNGVoWDFOQU1vR3FJbWZHU3BOdGh4dWc0T0t6WDl0emxtZ05UdHA2S2RfZWo0enRGZlJRR1E4?oc=5",
-      "tier": "none",
-      "title": "川習會前夕美貿易代表：不會因中國威脅對晶片管制讓步| 國際 - 中央社 CNA",
-      "domain": "cna.com.tw",
-      "outlet": "中央社 CNA",
-      "country": "TW",
-      "pubDate": "Sun, 13 Dec 2026 18:18:00 GMT",
-      "relevant": false,
-      "first_seen": "2026-12-13T20:46:03.484695+00:00",
-      "source_name": "CNA",
       "text_archived": false
     }
   ]
