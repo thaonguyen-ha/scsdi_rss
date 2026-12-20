@@ -1,0 +1,59 @@
+Philippine Coast Guard prime target of China-linked cyberespionage ops
+MANILA, Philippines — A China-linked cyberespionage operation targeting organizations in at least 23 countries directed more hacking commands at the Philippine Coast Guard than at any other identified victim, seeking documents on the West Philippine Sea and U.S. military activities in the country, often within days of their preparation, a cybersecurity firm said.
+In a report released December 2, Apiiro said it decoded 80,409 commands issued by the hackers over two years through GitHub, an online platform widely used by software developers. Of these, 3,696 were directed at the Coast Guard over a year, seeking 248 distinct file names.
+Half of the dated Coast Guard documents sought by the hackers were no more than two days old, compared with a median of 32 days across all victims.
+"The operators read the Philippine Coast Guard's papers almost as they were written," Apiiro said.
+The researchers were able to establish what the hackers sought but not which documents they successfully obtained.
+Other targets identified by Apiiro included Taiwan's three main political parties, a company that builds websites for about 20 of U.S. President Donald Trump's clubs and resorts, a major U.S. industrial union, and government agencies, military contractors and infrastructure operators across five continents.
+Tracking maritime and military operations
+The timing of the requests, as reconstructed by Apiiro, suggests the hackers were interested not only in past Philippine maritime and military operations but also in activities as they unfolded or before they took place.
+In less than a month in late 2025, the hackers requested 121 documents from the Coast Guard's operations staff, including records of vessel deployments in the West Philippine Sea and presentation slides on Chinese vessels at Bajo de Masinloc, or Scarborough Shoal.
+From a shared-drive folder marked secret, they sought a briefing on the Coast Guard's capabilities and readiness, according to the report. They also requested intelligence reports, troop movement reports and a troop roster.
+Among the documents sought in 2026 were a request for an aircraft to fly an official to the Spratly Islands and signed planning papers for a multilateral maritime exercise, two weeks before it began.
+Apiiro said the hackers also requested a letter concerning the Manila port call of a Japan Coast Guard training ship 10 days before its arrival. The Itsukushima visited Manila from July 16 to 19.
+Through the Philippine Coast Guard, the hackers also sought to track the activities of U.S. forces in the country.
+The researchers found requests for a memo on the annual Balikatan military exercise two days after it was written, documents on a U.S. Marine Corps rotation and a report on a joint Philippine-U.S. maritime activity a week after the report was dated.
+Their interest extended beyond maritime operations. Apiiro said the hackers sought a Coast Guard radio message declaring a red alert for a mass rally in Manila. The request came a day after it was issued and a day before the rally began.
+The Coast Guard was not the only Philippine government agency targeted.
+In September 2026, the hackers sought exercise planning documents from an Armed Forces of the Philippines operations computer a day after the final presentation was dated. They also requested a slide on maritime awareness concerning the Quad, the security grouping of the United States, Japan, Australia and India, according to Apiiro.
+The hackers went after private communications as well.
+On October 15, the researchers said, the hackers uploaded software designed to decrypt messages stored on the desktop version of Signal, an encrypted messaging app, and issued instructions to export a military user's messages.
+Apiiro found five instances of the software being placed on Coast Guard shared drives.
+The firm also identified the Department of Justice's Office of Cybercrime and the National Nutrition Council as victims.
+On November 20, the hackers spread through the council's network, Apiiro said, three days after cybersecurity firm Kaspersky publicly exposed the espionage operation.
+What they asked for
+Distinct files the hackers requested from compromised computers, by category. There were 2,902 files in all.
+How the hackers left a trail
+The operation used malicious software called GitDoor, which allowed the hackers to remotely issue instructions to compromised computers through public repositories, or storage spaces, on GitHub.
+Cybersecurity firm Kaspersky documented the software and its workings in a two-part technical report released November 17, naming the campaign Operation ShadowCloud.
+Apiiro went a step further, reconstructing the instructions the hackers had issued over two years.
+Although the hackers routinely deleted their encrypted instructions, GitHub's version-control system preserved a history of the changes made to the repositories, allowing the researchers to recover and decode the commands.
+Apiiro identified 104 repositories used by the operators, 97 of them not previously reported. Of the 104, 92 were linked to victims' computers.
+The records gave researchers an unusually detailed account of the espionage operation: the organizations targeted, the information sought and the timing of the requests.
+But Apiiro cautioned that the issuance of a command did not establish its successful execution. The researchers did not examine the private repositories to which the requested files would have been transferred.
+The sequence of commands, however, indicated that the hackers had visibility into victims' file systems. They would list the contents of a drive, open a folder and request a specific file inside it, the researchers said.
+The full extent of the operation remains unknown. More than half of the decoded commands were directed at computers that Apiiro could not link to specific organizations.
+The China connection
+Apiiro assessed that the operation was run from mainland China by six regional teams, one of them dedicated to the Philippines.
+The researchers based their assessment not only on the language the hackers used but also on when they worked and when they took days off.
+The teams shared software and technical infrastructure, used Simplified Chinese and observed working hours and holidays consistent with those in mainland China, Apiiro said.
+Some 85% of the commands were issued between 8 a.m. and 7 p.m. Beijing time, with activity dropping around lunchtime and on weekends.
+Activity picked up, however, on Saturdays that China designated as official workdays to make up for public holidays.
+Apiiro said that while any one of these indicators could be fabricated, doing so consistently across six teams over two years would have been difficult.
+"That is an assessment, not proof," the researchers said of their conclusion that the operators were based in mainland China.
+The report did not establish who commissioned the operation or whether the Chinese government directed it.
+The findings are consistent with those of cybersecurity firm Sophos, which tracked part of the operation to a China-based group it calls Bronze Sandcastle and identified victims in the Philippines, Taiwan, Afghanistan and Namibia.
+Kaspersky said it had insufficient information to attribute the operation to a specific group but found overlaps with the activities of two Chinese-speaking hacking groups, FamousSparrow and CopperTurtle.
+Public exposure of the operation did not immediately stop the hackers, Apiiro found.
+Within 23 minutes of the release of Kaspersky's report on November 17, the hackers issued another command targeting Taiwan's main opposition party, the Kuomintang (KMT). They were still targeting the party on November 23, five days before Taiwan's local elections.
+Earlier, on April 5, the hackers had requested the final talking points of KMT chair Cheng Li-wun for her meeting with Chinese President Xi Jinping five days later, according to Apiiro.
+In the Philippines, apart from the intrusion into the National Nutrition Council's network, Apiiro found that the hackers had deployed separate malicious software that received instructions through Microsoft's cloud services, allowing them to operate independently of GitHub.
+Apiiro said it began notifying GitHub, Microsoft, the U.S. Cybersecurity and Infrastructure Security Agency, the FBI and national computer emergency response teams in 17 affected countries on November 19.
+By November 25, GitHub had taken down all 104 repositories. National cybersecurity response teams that received the lists of victims had confirmed they were notifying the affected organizations, the firm said.
+The findings come amid concerns over the security of Philippine military and maritime information as tensions with China persist in the West Philippine Sea.
+In June 2024, the Department of Information and Communications Technology linked attempted cyberattacks on Philippine government digital assets, including those of the Coast Guard, to Chinese hacking groups, without attributing them to the Chinese government.
+In a separate espionage case, Coast Guard spokesperson Jay Tarriela said on March 6, 2026, that information passed to Chinese intelligence by a suspected spy with ties to a Coast Guard employee had likely compromised Philippine resupply missions to Ayungin Shoal, or Second Thomas Shoal.
+The Chinese Embassy in Manila denied the espionage allegations at the time, according to Philstar.com.
+Apiiro's investigation did not establish a connection between the cyberespionage operation and the earlier incidents.
+- Latest
+- Trending
