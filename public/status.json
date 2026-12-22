@@ -1,51 +1,51 @@
 {
-  "generated": "2026-12-22T13:20:14.594879+00:00",
+  "generated": "2026-12-22T22:41:54.498494+00:00",
   "window_days": 7,
-  "new_this_run": 13,
-  "new_relevant_this_run": 0,
-  "archive_total": 15901,
+  "new_this_run": 20,
+  "new_relevant_this_run": 1,
+  "archive_total": 15921,
   "per_source": [
+    {
+      "domain": "militarytimes.com",
+      "country": "INT",
+      "hl": "en",
+      "fetched": 68,
+      "new": 6,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "nst.com.my",
+      "country": "MY",
+      "hl": "en",
+      "fetched": 100,
+      "new": 6,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "antaranews.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 39,
+      "new": 2,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "cna.com.tw",
+      "country": "TW",
+      "hl": "zh-TW",
+      "fetched": 14,
+      "new": 2,
+      "new_relevant": 0,
+      "status": "ok"
+    },
     {
       "domain": "inquirer.net",
       "country": "PH",
       "hl": "en",
-      "fetched": 22,
-      "new": 4,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "channelnewsasia.com",
-      "country": "SG",
-      "hl": "en",
-      "fetched": 27,
-      "new": 3,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "thejakartapost.com",
-      "country": "ID",
-      "hl": "en",
-      "fetched": 25,
-      "new": 2,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "thestar.com.my",
-      "country": "MY",
-      "hl": "en",
-      "fetched": 26,
-      "new": 2,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "kumparan.com",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 69,
+      "fetched": 23,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
@@ -54,7 +54,25 @@
       "domain": "philstar.com",
       "country": "PH",
       "hl": "en",
-      "fetched": 45,
+      "fetched": 34,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "channelnewsasia.com",
+      "country": "SG",
+      "hl": "en",
+      "fetched": 28,
+      "new": 1,
+      "new_relevant": 1,
+      "status": "ok"
+    },
+    {
+      "domain": "tuoitre.vn",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 10,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
@@ -63,7 +81,7 @@
       "domain": "chinadaily.com.cn",
       "country": "CN",
       "hl": "en",
-      "fetched": 10,
+      "fetched": 9,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -75,13 +93,13 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
+      "status": "ok"
     },
     {
       "domain": "scmp.com",
       "country": "CN",
       "hl": "en",
-      "fetched": 39,
+      "fetched": 33,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -100,6 +118,15 @@
       "country": "HK",
       "hl": "en",
       "fetched": 0,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "thejakartapost.com",
+      "country": "ID",
+      "hl": "en",
+      "fetched": 24,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -132,19 +159,19 @@
       "status": "ok"
     },
     {
-      "domain": "bbc.com",
+      "domain": "kumparan.com",
       "country": "ID",
       "hl": "id",
-      "fetched": 0,
+      "fetched": 70,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "antaranews.com",
+      "domain": "bbc.com",
       "country": "ID",
       "hl": "id",
-      "fetched": 38,
+      "fetched": 0,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -180,10 +207,10 @@
       "domain": "reuters.com",
       "country": "INT",
       "hl": "en",
-      "fetched": 0,
+      "fetched": 6,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
+      "status": "ok"
     },
     {
       "domain": "abc.net.au",
@@ -204,15 +231,6 @@
       "status": "ok"
     },
     {
-      "domain": "militarytimes.com",
-      "country": "INT",
-      "hl": "en",
-      "fetched": 69,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
       "domain": "thedefensepost.com",
       "country": "INT",
       "hl": "en",
@@ -225,7 +243,7 @@
       "domain": "nikkei.com",
       "country": "JP",
       "hl": "ja",
-      "fetched": 10,
+      "fetched": 8,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -249,15 +267,6 @@
       "status": "ok"
     },
     {
-      "domain": "nst.com.my",
-      "country": "MY",
-      "hl": "en",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
-    },
-    {
       "domain": "malaymail.com",
       "country": "MY",
       "hl": "en",
@@ -273,7 +282,16 @@
       "fetched": 0,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
+      "status": "ok"
+    },
+    {
+      "domain": "thestar.com.my",
+      "country": "MY",
+      "hl": "en",
+      "fetched": 34,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
     },
     {
       "domain": "rappler.com",
@@ -297,25 +315,16 @@
       "domain": "pna.gov.ph",
       "country": "PH",
       "hl": "en",
-      "fetched": 0,
+      "fetched": 15,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
+      "status": "ok"
     },
     {
       "domain": "straitstimes.com",
       "country": "SG",
       "hl": "en",
       "fetched": 7,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "cna.com.tw",
-      "country": "TW",
-      "hl": "zh-TW",
-      "fetched": 13,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -348,15 +357,6 @@
       "status": "ok"
     },
     {
-      "domain": "tuoitre.vn",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 11,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
       "domain": "viettimes.vn",
       "country": "VN",
       "hl": "vi",
@@ -369,7 +369,7 @@
       "domain": "soha.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 41,
+      "fetched": 35,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -396,7 +396,7 @@
       "domain": "voatiengviet.com",
       "country": "VN",
       "hl": "vi",
-      "fetched": 8,
+      "fetched": 4,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -414,10 +414,10 @@
       "domain": "vietnamnet.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 0,
+      "fetched": 10,
       "new": 0,
       "new_relevant": 0,
-      "status": "ERROR: HTTP Error 429: Too Many Requests"
+      "status": "ok"
     },
     {
       "domain": "rfi.fr",
