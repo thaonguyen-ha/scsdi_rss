@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-27T12:39:48.460134+00:00",
+ "updated_at": "2026-12-27T21:57:49.489850+00:00",
  "counts": {
+  "queued": 1,
   "given_up": 1,
   "recovered": 1
  },
  "items": [
+  {
+   "key": "china says it is safeguarding order around taiwan controlled south china sea atoll",
+   "title": "China says it is 'safeguarding order' around Taiwan-controlled South China Sea atoll - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTQyY2ZrQm1kT0JUNy1VTFUxZVVuMHhqVEFFSkl0RDY3ZWpuQjQybnhNSE1UZTdtUXA0bTh2MU5KSlh0amZIaVFiMDhPVi1ZQV9nVG5DaHBVOE1jUS1OUnVzOEFwQUNnY3ljbnBqQkNGM242a21id1pBRk56UUhkeXRFMGZxQzFWYlZJaXE2ZXhoa0tHelh1V2loc19TS1psNjVzMFptQlNBdjJfU3REQzhOSEZUakdQN1NWTEtpcmh0Zw?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-27T21:57:49.489209+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/world/china/china-says-it-is-safeguarding-order-around-taiwan-controlled-south-china-sea-2026-10-21/",
+   "text_status": "http_401",
+   "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
   {
    "key": "siêu bão champi mạnh cấp 16 cảnh báo sóng lớn trên biển đông",
    "title": "Siêu bão Champi mạnh cấp 16, cảnh báo sóng lớn trên Biển Đông - Znews",
