@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27T21:57:49.489850+00:00",
+ "updated_at": "2026-12-28T04:28:33.862548+00:00",
  "counts": {
-  "queued": 1,
+  "queued": 8,
   "given_up": 1,
   "recovered": 1
  },
@@ -22,6 +22,139 @@
    "resolved_url": "https://www.reuters.com/world/china/china-says-it-is-safeguarding-order-around-taiwan-controlled-south-china-sea-2026-10-21/",
    "text_status": "http_401",
    "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "china s coast guard monitors the philippines resupplying vessel at disputed shoal",
+   "title": "China's coast guard monitors the Philippines resupplying vessel at disputed shoal - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTU9McVh3djNpcDhfdlJmTzN0ZVIyX2F0dDRvZ1VRZzZKVVpxRG1pYTFJWjA3OEhzMmg3Umd1WnozUC1rSnRqWG9XaTZnQl9UbHl4UTZSRVpvY2YzUmlkX2FIR3NQbDU0aGljMC0wcTlfYU1jRlp2X3Z1RmdMb1NVNUxVUzhzUXFBRUhKMmFGSWtlTGlQdEFJOUpYTDRzbG5ua3FVR0hISFdQVElneEs3d2JTSVk0ay1xTi11dkJn?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T04:28:33.861777+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/world/china/chinas-coast-guard-monitors-philippines-resupplying-vessel-disputed-shoal-2026-10-21/",
+   "text_status": "http_401",
+   "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "taiwan must bear the consequences of water cannon incident china says",
+   "title": "Taiwan must 'bear the consequences' of water cannon incident, China says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTktd0pMaVp2SWIwWGVsektZX0RyWUFuTmVQYldCb2VMd0JjQnZLRGZmSnVjTkNoanFlQ21HOXRPMU5XMzB3TC1MY2RiRGJoV3Q1T0U2WVJBeEdhMVhqdkNmRm9NUUY2U3VVVW1aUER1UWVKVmxUbjdLbHZTaENULXRKbDNac0tOLVNnWGRYN3Y1M1RmaWUzSlJvNlNObHU1eHJtbDMzODZRaEkwdURr?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T04:28:33.861801+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/world/china/taiwan-must-bear-consequences-water-cannon-incident-china-says-2026-10-14/",
+   "text_status": "http_401",
+   "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "razon moves to shift stalled west philippine sea gas asset",
+   "title": "Razon moves to shift stalled West Philippine Sea gas asset - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRlY1VDgzQS1aazNBbERmZW8xamJidjZfVnREZ2hLX0s1RXh1WGZWOWdNZXFUSGdzNnU0dEdYb3l5UVRtUl9HUHhSYkxFSWRqbHhHZDRXQTBmVkxRY0gxUVQ0NVRPVmd0dFpoODFPUk94d1FVZ2ZHTkR5aHhSWGUtQVZKb0VsX0stV2Zfc2N6ODg?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T04:28:33.861826+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/20/razon-moves-to-shift-stalled-west-philippine-sea-gas-asset",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "latest resupply mission in wps successful after previous attempt was blocked teodoro confirms",
+   "title": "Latest resupply mission in WPS 'successful' after previous attempt was blocked, Teodoro confirms - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1JoY2F6RzlZUENxU1hWazV2Q3hzYWZrYVl6ZExyN0hxbm5aM2JHS2pWcS02bGpRQ0EwaGxPMWlfSXlZak03R1BoRVU5YzZqTVNHX0tuaDZxb1Q1ODJWSndkdEZZTnVyZmN3bDhhbzUzekxldTFxTk03dnFUMEdqLXZSTDVNOGRjSXFqdTdEOUlqVjNRZVE5ZjZvaFBOLWhiaS14Z3R1NjB3dUNmaW1rNGxLSFlaQkdjUXpzaWJuUQ?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T04:28:33.861836+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/21/latest-resupply-mission-in-wps-successful-after-previous-attempt-was-blocked-teodoro-confirms",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "afp japan us complete 22nd maritime drills in west ph sea",
+   "title": "AFP, Japan, US complete 22nd maritime drills in West PH Sea - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNckI0LXNSVVlkcGh1X0ZBMHQ2a3VSamVXVmYxcFpQZFpPbHpIaWl2dTNIZlpDTTlJRFhZWEZBVGtQWDhZMzVZX3l2TjlQSjlWU2ZnN01kM2dvNDQ4ckQwaTZSQjloZ29LNnBLUlJWOUloY29CTkJPMGJYRzBSZHNrcDh6UnBtSE5fUGhSV0FPdw?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T04:28:33.861841+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/26/afp-japan-us-complete-22nd-maritime-drills-in-west-ph-sea",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "pcg drives vietnamese fishing vessel out of lawak island in sixth operation in four weeks",
+   "title": "PCG drives Vietnamese fishing vessel out of Lawak Island in sixth operation in four weeks - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3I2c0wxN2p1LUJ6VkdOMms0b3JCTzRUaHE3VExqRHpNay1OOFk0bFB5UGpXWVN5THI3cWV0c2lKM0hwNE12RU10MDNKTlhTMDJ0QUFhUEhQVGdWUXFDbC14WmV5WnBmeVFSQjNRQmFtQXZDX3NhVUlWdHhrZEhLZG42dUxDOEh4VGVQWGlaak1YQ3AtVTBXN3c2OEhFQ1B2cnBsNUQwSEg1ZHVJWHZVcjJxTDRGRjU2T1E?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T04:28:33.861846+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/24/pcg-drives-vietnamese-fishing-vessel-out-of-lawak-island-in-sixth-operation-in-four-weeks",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "chinese military frowns as us littoral combat ship passes through escoda shoal",
+   "title": "Chinese military frowns as US littoral combat ship passes through Escoda Shoal - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUNDM0lYQy0wR2pLVGZKU1dSRGQ5QTJhVEhUeHVMMTI3NjJSRTVCbVZkYUptVFNFOVBmR01fa3ctZFdBOUkxSFkyc0tWWDVVWmN3dDY4cTY0Zy1qc0prSGdET093Nngta2laWllteGJZaGhFZWE1M3J0d0RkaFhmMWdjbXh0WjdHdGFaaTlHRjYzTFZzUUpSb2JEelY4VjJsbWJERlZ4ZkJNSkk?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T04:28:33.861851+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/20/chinese-military-frowns-as-us-littoral-combat-ship-passes-through-escoda-shoal",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
    "text_attempts": 3,
    "wayback_attempts": 2
   },

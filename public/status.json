@@ -1,60 +1,51 @@
 {
-  "generated": "2026-12-27T21:47:31.272200+00:00",
+  "generated": "2026-12-28T04:18:43.642730+00:00",
   "window_days": 7,
-  "new_this_run": 20,
-  "new_relevant_this_run": 0,
-  "archive_total": 16671,
+  "new_this_run": 17,
+  "new_relevant_this_run": 1,
+  "archive_total": 16688,
   "per_source": [
     {
-      "domain": "channelnewsasia.com",
-      "country": "SG",
-      "hl": "en",
-      "fetched": 37,
-      "new": 6,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "nst.com.my",
-      "country": "MY",
-      "hl": "en",
-      "fetched": 36,
+      "domain": "antaranews.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 17,
       "new": 4,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "scmp.com",
+      "domain": "channelnewsasia.com",
+      "country": "SG",
+      "hl": "en",
+      "fetched": 39,
+      "new": 3,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "chinadaily.com.cn",
       "country": "CN",
       "hl": "en",
-      "fetched": 12,
+      "fetched": 5,
       "new": 1,
-      "new_relevant": 0,
+      "new_relevant": 1,
       "status": "ok"
     },
     {
       "domain": "thejakartapost.com",
       "country": "ID",
       "hl": "en",
-      "fetched": 8,
+      "fetched": 6,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "kumparan.com",
+      "domain": "tempo.co",
       "country": "ID",
       "hl": "id",
-      "fetched": 14,
-      "new": 1,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "antaranews.com",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 11,
+      "fetched": 1,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
@@ -69,6 +60,15 @@
       "status": "ok"
     },
     {
+      "domain": "thestar.com.my",
+      "country": "MY",
+      "hl": "en",
+      "fetched": 82,
+      "new": 1,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
       "domain": "pna.gov.ph",
       "country": "PH",
       "hl": "en",
@@ -78,47 +78,38 @@
       "status": "ok"
     },
     {
-      "domain": "straitstimes.com",
-      "country": "SG",
-      "hl": "en",
-      "fetched": 3,
-      "new": 1,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
       "domain": "cna.com.tw",
       "country": "TW",
       "hl": "zh-TW",
-      "fetched": 19,
+      "fetched": 21,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "baophapluat.vn",
+      "domain": "thanhnien.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 5,
+      "fetched": 9,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "viettimes.vn",
+      "domain": "tuoitre.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 1,
+      "fetched": 13,
       "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "chinadaily.com.cn",
-      "country": "CN",
-      "hl": "en",
-      "fetched": 6,
-      "new": 0,
+      "domain": "soha.vn",
+      "country": "VN",
+      "hl": "vi",
+      "fetched": 9,
+      "new": 1,
       "new_relevant": 0,
       "status": "ok"
     },
@@ -132,10 +123,19 @@
       "status": "ok"
     },
     {
+      "domain": "scmp.com",
+      "country": "CN",
+      "hl": "en",
+      "fetched": 12,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
       "domain": "en.people.cn",
       "country": "CN",
       "hl": "en",
-      "fetched": 5,
+      "fetched": 6,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -177,6 +177,15 @@
       "status": "ok"
     },
     {
+      "domain": "kumparan.com",
+      "country": "ID",
+      "hl": "id",
+      "fetched": 16,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
       "domain": "bbc.com",
       "country": "ID",
       "hl": "id",
@@ -204,15 +213,6 @@
       "status": "ok"
     },
     {
-      "domain": "tempo.co",
-      "country": "ID",
-      "hl": "id",
-      "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
       "domain": "reuters.com",
       "country": "INT",
       "hl": "en",
@@ -234,7 +234,7 @@
       "domain": "militarytimes.com",
       "country": "INT",
       "hl": "en",
-      "fetched": 48,
+      "fetched": 45,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -276,6 +276,15 @@
       "status": "ok"
     },
     {
+      "domain": "nst.com.my",
+      "country": "MY",
+      "hl": "en",
+      "fetched": 24,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
       "domain": "malaymail.com",
       "country": "MY",
       "hl": "en",
@@ -289,15 +298,6 @@
       "country": "MY",
       "hl": "en",
       "fetched": 0,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "thestar.com.my",
-      "country": "MY",
-      "hl": "en",
-      "fetched": 94,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -324,7 +324,7 @@
       "domain": "inquirer.net",
       "country": "PH",
       "hl": "en",
-      "fetched": 20,
+      "fetched": 17,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -333,16 +333,25 @@
       "domain": "philstar.com",
       "country": "PH",
       "hl": "en",
-      "fetched": 29,
+      "fetched": 25,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
     },
     {
-      "domain": "thanhnien.vn",
+      "domain": "straitstimes.com",
+      "country": "SG",
+      "hl": "en",
+      "fetched": 3,
+      "new": 0,
+      "new_relevant": 0,
+      "status": "ok"
+    },
+    {
+      "domain": "baophapluat.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 8,
+      "fetched": 5,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
@@ -357,19 +366,10 @@
       "status": "ok"
     },
     {
-      "domain": "tuoitre.vn",
+      "domain": "viettimes.vn",
       "country": "VN",
       "hl": "vi",
-      "fetched": 12,
-      "new": 0,
-      "new_relevant": 0,
-      "status": "ok"
-    },
-    {
-      "domain": "soha.vn",
-      "country": "VN",
-      "hl": "vi",
-      "fetched": 8,
+      "fetched": 1,
       "new": 0,
       "new_relevant": 0,
       "status": "ok"
