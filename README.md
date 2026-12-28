@@ -40,7 +40,7 @@ Current status: 2026-10-28.
 
 - **`requery.py`** — runs the same query on date x (every Monday, covering the week before), 2 weeks
   later and 4 weeks later, and adds articles not in the archive yet. Runs inside the `build-feed`
-  workflow (about 141 queries a week). `archive/requery_log.csv` has one row per query; compare
+  workflow (about 144 queries a week). `archive/requery_log.csv` has one row per query; compare
   `in_week` and `new` by `weeks_later` to see whether a later pass still pays off. Test without the database:
   `python requery.py --offline-archive public/feed.json --out-dir test_run`.
 

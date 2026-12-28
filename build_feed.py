@@ -85,6 +85,32 @@ def gnews_url(domain: str, days: int, hl: str, gl: str, ceid: str, country: str)
     return f"{GNEWS}?{params}"
 
 
+def split_days(first, last, parts):
+    """Cut the days first..last into `parts` consecutive (first, last) ranges, longer ones first."""
+    n = (last - first).days + 1
+    out = []
+    for i in range(parts):
+        size = n // parts + (i < n % parts)
+        out.append((first, first + dt.timedelta(days=size - 1)))
+        first += dt.timedelta(days=size)
+    return out
+
+
+def feed_urls(s, days: int, today):
+    """The searches for one outlet: normally one. An outlet with "split": 2 in sources.json (it can fill
+    Google's ~100-result cap in a week) gets one search per part of the window; main() joins the results."""
+    parts = s.get("split", 1)
+    if parts < 2:
+        return [gnews_url(s["domain"], days, s["hl"], s["gl"], s["ceid"], s["country"])]
+    urls = []
+    for first, last in split_days(today - dt.timedelta(days=days), today, parts):
+        q = f"{query_for(s['hl'], s['country'])} site:{s['domain']} after:{first - dt.timedelta(days=1)}"
+        if last < today:                      # the newest part stays open-ended
+            q += f" before:{last + dt.timedelta(days=1)}"
+        urls.append(f"{GNEWS}?" + urllib.parse.urlencode({"q": q, "hl": s["hl"], "gl": s["gl"], "ceid": s["ceid"]}))
+    return urls
+
+
 def fetch(url: str, timeout: int = 30) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -418,13 +444,16 @@ def main():
         print(f"Re-tagged {len(ordered)} archived records.")
 
     for i, s in enumerate(sources, 1):
-        url = gnews_url(s["domain"], args.days, s["hl"], s["gl"], s["ceid"], s["country"])
-        try:
-            raw = fetch(url)
-            items = list(parse_items(raw, s))
-            status = "ok"
-        except Exception as e:  # noqa: BLE001
-            items, status = [], f"ERROR: {e}"
+        found, status = {}, "ok"               # by link: the parts of a split search overlap a little
+        for n, url in enumerate(feed_urls(s, args.days, now.date())):
+            if n:
+                time.sleep(args.delay)
+            try:
+                for it in parse_items(fetch(url), s):
+                    found.setdefault(it["link"], it)
+            except Exception as e:  # noqa: BLE001
+                status = f"ERROR: {e}"         # keep what the other part returned
+        items = list(found.values())
         n_new = n_new_rel = 0
         for it in items:
             k = norm_key(it)

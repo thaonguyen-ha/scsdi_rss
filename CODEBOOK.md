@@ -80,11 +80,15 @@ For each source in the frame:
 - **Re-query:** Google returns a different number of results from day to day and keeps surfacing
   articles after publication. `requery.py` therefore runs **the same query on date x, x + 2 weeks and
   x + 4 weeks**. x is every Monday; the query covers the full week before it, with fixed dates, one
-  query per outlet. Only headlines not already in the archive are recorded. Articles from the two
+  query per outlet (two for The Star, see below). Only headlines not already in the archive are recorded. Articles from the two
   later runs carry `found_by = requery` and stay in the feed for 7 days after they are found, marked
   "late find". Every query is logged in `archive/requery_log.csv`.
 
 We chose a short 7-day window to make sure that we don't exceed the 100-article limits of Google News. 
+
+**The Star (Malaysia)** can exceed that limit within a week, so its week is searched in two parts and the
+results are combined into one outlet in the feed. This applies to both the 6-hourly crawl and the re-query
+(Monday-Thursday, Friday-Sunday). It is set by `"split": 2` in `sources.json`.
 
 (Can we use the same platform for backward coding?)
 

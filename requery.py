@@ -5,7 +5,8 @@ Google returns a different number of results for the same search from one day to
 surfacing articles after they were published. build_feed.py only looks back 7 days, so an article that
 turns up later is missed. Here x is every Monday and the query covers the full week before it (Monday to
 Sunday). Its dates are fixed, so all three runs send exactly the same text, one query per outlet. Each run
-adds only articles whose headline is not in the archive yet.
+adds only articles whose headline is not in the archive yet. An outlet with "split": 2 in sources.json (The
+Star, which can fill Google's ~100-result cap) gets two queries, Monday-Thursday and Friday-Sunday.
 
     python requery.py                      # every run that is due, up to --max-queries
     python requery.py --weeks 0,2,4,8      # add a fourth run
@@ -40,11 +41,12 @@ LOG_FIELDS = ["run_date", "weeks_later", "domain", "hl", "fetched", "in_week", "
 CAP = 100   # Google News returns at most about 100 items per query
 
 
-def build_query(src, x):
-    """The query for run date x: the 7 days before it. after:/before: edges are fuzzy, so ask for one
-    extra day before the week and filter by publication date afterwards."""
-    return (f"{bf.query_for(src['hl'], src['country'])} site:{src['domain']} "
-            f"after:{x - dt.timedelta(days=8)} before:{x}")
+def build_queries(src, x):
+    """[(query, first day, last day)] for run date x: the 7 days before it, in one part or more.
+    after:/before: edges are fuzzy, so ask for one extra day before and filter by publication date afterwards."""
+    day = dt.timedelta(days=1)
+    return [(f"{bf.query_for(src['hl'], src['country'])} site:{src['domain']} after:{first - day} before:{last + day}",
+             first, last) for first, last in bf.split_days(x - 7 * day, x - day, src.get("split", 1))]
 
 
 def fetch_items(src, query, waits):
@@ -73,15 +75,16 @@ def read_log(path):
 
 
 def due(sources, weeks, catch_up, today, log):
-    """(x, weeks_later, source) still to query, the ones closest to expiring first."""
-    done = {(r["run_date"], int(r["weeks_later"]), r["domain"], r["hl"]) for r in log if r["status"] == "ok"}
+    """(x, weeks_later, source, (query, first, last)) still to query, the ones closest to expiring first."""
+    done = {(r["run_date"], int(r["weeks_later"]), r["hl"], r["query"]) for r in log if r["status"] == "ok"}
     monday = today - dt.timedelta(days=today.weekday())
     out = []
     for back in range(catch_up // 7, -1, -1):
         for later in weeks:
             x = monday - dt.timedelta(weeks=later + back)
             if (today - x).days - 7 * later <= catch_up:
-                out += [(x, later, s) for s in sources if (x.isoformat(), later, s["domain"], s["hl"]) not in done]
+                out += [(x, later, s, q) for s in sources for q in build_queries(s, x)
+                        if (x.isoformat(), later, s["hl"], q[0]) not in done]
     return out
 
 
@@ -123,14 +126,13 @@ def main():
 
     new, rows, fails = [], [], 0
     batch = todo[:a.max_queries]
-    for n, (x, later, src) in enumerate(batch, 1):
-        query = build_query(src, x)
+    for n, (x, later, src, (query, first, last)) in enumerate(batch, 1):
         items, status = fetch_items(src, query, waits=[30, 90])
         in_week = found = found_rel = 0
         for it in items:
             pub = it["pub_dt"]
             if pub is None or not 1 <= (x - pub.date()).days <= 7: continue
-            in_week += 1
+            in_week += first <= pub.date() <= last    # so the parts of a split week add up without overlap
             key = bf.norm_key(it)
             if key in seen: continue
             seen.add(key)
