@@ -76,8 +76,13 @@ For each source in the frame:
 ### Time window
 
 - Pilot default: **7 days** (`--days 7`).
-- Operational: the crawler runs every ~30 minutes and only records articles not
-  seen before, so in practice it captures everything published since the last run.
+- Operational: the crawler runs every 6 hours and only records articles not seen before.
+- **Re-query:** Google returns a different number of results from day to day and keeps surfacing
+  articles after publication. `requery.py` therefore runs **the same query on date x, x + 2 weeks and
+  x + 4 weeks**. x is every Monday; the query covers the full week before it, with fixed dates, one
+  query per outlet. Only headlines not already in the archive are recorded. Articles from the two
+  later runs carry `found_by = requery` and stay in the feed for 7 days after they are found, marked
+  "late find". Every query is logged in `archive/requery_log.csv`.
 
 We chose a short 7-day window to make sure that we don't exceed the 100-article limits of Google News. 
 

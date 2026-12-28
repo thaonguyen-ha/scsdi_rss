@@ -38,6 +38,12 @@ Current status: 2026-10-28.
   `python build_feed.py --no-crawl` re-tags the whole archive and rebuilds
   outputs **without** fetching — use it after changing the relevance rules.
 
+- **`requery.py`** — runs the same query on date x (every Monday, covering the week before), 2 weeks
+  later and 4 weeks later, and adds articles not in the archive yet. Runs inside the `build-feed`
+  workflow (about 141 queries a week). `archive/requery_log.csv` has one row per query; compare
+  `in_week` and `new` by `weeks_later` to see whether a later pass still pays off. Test without the database:
+  `python requery.py --offline-archive public/feed.json --out-dir test_run`.
+
 - **`archive_text.py`** — for each relevant, not-yet-archived article it (1)
   resolves the Google News redirect to the real URL (via Google's `batchexecute`
   endpoint), (2) fetches and extracts the body with **trafilatura**, (3) runs a

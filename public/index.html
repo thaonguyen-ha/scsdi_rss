@@ -143,6 +143,7 @@ function render(){
     const tr = it.text_archived ? ` · text ${it.text_relevant?"✓":"✗"}` : "";
     meta.innerHTML=`<span class="cc">${it.country||"?"}</span>`+
                    `<span class="tier ${tier}">${tier}</span>`+
+                   (it.found_by==="requery"?` <span title="Found when the same search was run again ${it.weeks_later} weeks later">late find</span>`:"")+
                    ` <span>${it.outlet||it.source_name||""}</span>`+
                    (it.pubDate?` · <span>${fmtDate(it.pubDate)}</span>`:"")+lk+wb+tr;
     li.append(a,meta); frag.append(li);

@@ -350,6 +350,8 @@ def build_rss(items, title, desc, self_url=""):
         cat = f'{it["country"]} / {esc(it["source_name"])}'
         tier = it.get("tier", "")
         desc_txt = f'[{it["country"]} · {esc(it["source_name"])}] match: {esc(tier)}'
+        if it.get("found_by") == "requery":
+            desc_txt += " · late find"
         parts += [
             "<item>",
             f"<title>{esc(it['title'])}</title>",
@@ -474,7 +476,14 @@ def main():
     # is off; with --dedup, by_key holds one record per normalized title.
     all_records = list(by_key.values()) if args.dedup else (ordered + new_records)
     archive_total = len(all_records)
-    window = sorted((r for r in all_records if rec_dt(r) >= cutoff),
+    # Late finds from requery.py are older than the window by publication date, so
+    # show them for a window's length after they were FOUND instead.
+    late_cutoff = (now - dt.timedelta(days=args.window_days)).isoformat()
+
+    def in_window(r):
+        return rec_dt(r) >= cutoff or (r.get("found_by") == "requery" and r["first_seen"] >= late_cutoff)
+
+    window = sorted((r for r in all_records if in_window(r)),
                     key=rec_dt, reverse=True)
     relevant = [r for r in window if r["relevant"]]
 
