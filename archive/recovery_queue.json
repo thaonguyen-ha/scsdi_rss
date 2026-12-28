@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T04:28:33.862548+00:00",
+ "updated_at": "2026-12-28T15:55:33.097890+00:00",
  "counts": {
-  "queued": 8,
+  "queued": 14,
   "given_up": 1,
   "recovered": 1
  },
@@ -153,6 +153,120 @@
    "recovery_attempts": 0,
    "history": [],
    "resolved_url": "https://mb.com.ph/2026/10/20/chinese-military-frowns-as-us-littoral-combat-ship-passes-through-escoda-shoal",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "is china exploiting philippine political turmoil to advance wps activities",
+   "title": "Is China exploiting Philippine political turmoil to advance WPS activities? - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNTMxX2JsZFRleWRoYUowZ2VTamNueG10a05NZFFxTXFIS2MxLVJBVGlEeDlNUWFXZmN0XzBqU3BWZUYyNVhjSzQ3T2xZcUZfQjI2MW80UkRSVHZvLUJjU2JXWk11N0xvcTJSZG11UUxtc1dBYmhaMnZzMnRHdHFoQlZ2OUdCT0tCRGxzVkZhNmtLcjV0c3lYc2h0LVFpMERIUjcyLVNR?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T15:55:33.097227+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/18/is-china-exploiting-philippine-political-turmoil-to-advance-wps-activities",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "supangan vows stronger sovereignty patrols in wps as new pcg chief",
+   "title": "Supangan vows stronger sovereignty patrols in WPS as new PCG chief - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUxvT2VqOExELXV0X0NkUThtMGhnN2txSkxQUGlqLThLRVBObVZ3SXdMVXNGZGpBcElzLVdXTW81emMtMEk5RkhDQTRwMmJBb0hudFAzVGg1M0VTR3d6dERtQlFGUVNTRlBQVTdqZGtENWxzTVVnOTdHa1VsbDRJd3hLY1ZxeVhySDl0T3d4N0pVel9SdU83Qmh0RQ?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T15:55:33.097247+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/19/supangan-vows-stronger-sovereignty-patrols-in-wps-as-new-pcg-chief",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "afp sustains maritime patrols in wps holds joint activity with us forces",
+   "title": "AFP sustains maritime patrols in WPS, holds joint activity with US forces - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmFsRUZCSUVKRDQ5aGNSWktlQ0JzaUlGejVJY3JMQUNQT2RSaVcySHlUYWM0b1RMQmd3S1p1eE84QXNISDBrS1Y4QzJlUGFTRFhRV25qam1NMGtPcVdCR0VGNEM2anBfZWFhUHVON2xEZmlINWI0NF9xZTh6b1p4WjBraWNla2E0RmJHYzctanpXd1FJN1pSLVIwTFdCUVNkNHJJ?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T15:55:33.097254+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/16/afp-sustains-maritime-patrols-in-wps-holds-joint-activity-with-us-forces",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "teodoro chinese envoy s public threat exposes beijing s true intentions on using force in wps",
+   "title": "Teodoro: Chinese envoy's 'public threat' exposes Beijing's true intentions on using force in WPS - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNEQ4enAyWHNVQ0ctWGZ0bWJacFJUSHVMNDNwd0o0eU8zNGphZ3gzZmphRnlaSW5ObU95OUdjSl9PTU1UcnpVUUNyeV9TMkEwTnhJTWEwLW8xZEktT3F4bkNRZlp1bWpBV2RhNGlwNFkxLXhpM25XdjdEZ2pvdmY5OW43Z25LdVEteG5LeDQ3TUJBQWtCdEpEbk1IUVpjajYzR3BQNUNSWlpkTEhrdkZ3dDViTEdYN010dTM5eA?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T15:55:33.097261+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/16/teodoro-chinese-envoys-public-threat-exposes-beijings-true-intentions-on-using-force-in-wps",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "gavan urges pcg to stay calm professional but unyielding amid maritime challenges",
+   "title": "Gavan urges PCG to stay ‘calm, professional, but unyielding’ amid maritime challenges - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObm81VFY1MXYwa21LMkRvWWQxam1TTUJFNk5HbC1KdGUzMWtja2ZIby1BM2dQZjloaHJTSlhkX3FGNGNhMTFmMHNwZW1CNkVvYzYyQXpWVjk1a3pjXzM1eEE5d0VtQ1gxeUxlT1cySUJjMDRmV2JNU1dYaWVPT3REMVh3WmFTeHc1TGtLYnpsUGpIREFqU0dqdk9VanJYZUV3Uk5FamlhUXJmMU1XZkdJ?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T15:55:33.097270+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/16/gavan-urges-pcg-to-stay-calm-professional-but-unyielding-amid-maritime-challenges",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "pcg drives away foreign fishing vessel near kota island for fourth time in three weeks",
+   "title": "PCG drives away foreign fishing vessel near Kota Island for fourth time in three weeks - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGE2TXhfTEsyV3VoMTFoNTlybllKTlUwMDBZZUNzdktuREwwcUNJY29WYko5azBuSjg5U2liOTdVOWFyTFB0RGtvVmtrVUZ6UktaMlUzeG5uaGdrbWJseTlBdXZQN29mdXAyYW01MVdNUnREX0VxU0dlRXRKS1BsZHdtUGlTeTlQdGRubjRDNTA0d3QxWlVZRllMOGNfM1BDUEpibEVuM0lNUGx1YUdFTl9KNFNuUQ?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-28T15:55:33.097284+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/19/pcg-drives-away-foreign-fishing-vessel-near-kota-island-for-fourth-time-in-three-weeks",
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
