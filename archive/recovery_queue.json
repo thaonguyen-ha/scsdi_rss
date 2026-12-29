@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28T15:55:33.097890+00:00",
+ "updated_at": "2026-12-29T01:34:38.637465+00:00",
  "counts": {
-  "queued": 14,
+  "queued": 21,
   "given_up": 1,
   "recovered": 1
  },
@@ -269,6 +269,139 @@
    "resolved_url": "https://mb.com.ph/2026/10/19/pcg-drives-away-foreign-fishing-vessel-near-kota-island-for-fourth-time-in-three-weeks",
    "text_status": "http_403",
    "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "marcos vows to strengthen coast guard capabilities amid maritime challenges",
+   "title": "Marcos vows to strengthen Coast Guard capabilities amid maritime challenges - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONi1HRmIzRXBTYnlPQldCTEJ4MG9oQ0dnRmkyNjIwWGVDMXpnNC16bUFTRnBXRkMyVFQzNkJmX3hZMXViNHRVYUN2dzduNlBQYmZ1bjhyOUJraDNUcXctYTJHbnRjeF8zWVBlZ2M1RkhZZW5UU2UtUGpPLWZ1Wm9COGRudWtxYjh0T1Fsd0Z6dG5id05SMGl2U1RDUFNpUTlQVU1WTG5jYw?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T01:34:38.636993+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/16/marcos-vows-to-strengthen-coast-guard-capabilities-amid-maritime-challenges",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "razon group to buy 30 stake in wps oil exploration firm",
+   "title": "Razon Group to buy 30% stake in WPS oil exploration firm - Inquirer.net",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnFzV1dzVW54U3lTa0FZNlZrWW9DNlJvYzhsLUEwTWpyNWsyRXRQOUJTdEtXZEFOT05jNFNzX2xqSkdZRU1kU200WHpfM1BMZGE1cS1SRlRLMGdBaHUyWkRsM2w3MmgzV3BOT3NJdUlRSFJlaWlJRzVQZnFnVzlVYVZtbUI5QTJKSTgyZWI5V0tmdncxMGE40gGcAUFVX3lxTE81bElURTJlTnpPWldYbmVRaDBuYjdRQVNpbndtVTZSWEdRaHdsRDJKbU9mSEZub0ZnYmk1d2tPQ3pJbXlqWnUxeDFxZnBvYURBZDM0dWZVVmtwYnFFelpQclhDSVROcHJjbFZ4NzBzOEF1QmVFcEhRLUtBbUZSakRjVlBvMXpWUXYtYzBwbVlBM25uM2VUY0I0dzlwcg?oc=5",
+   "country": "PH",
+   "domain": "inquirer.net",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T01:34:38.637020+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://business.inquirer.net/616772/razon-group-to-buy-30-stake-in-wps-oil-exploration-firm",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "pagasa koica advance 12 7m flood warning project",
+   "title": "Pagasa, KOICA advance $12.7M flood warning project - Inquirer.net",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWwwUFRzMDNuZGdoVEF2QjgxaDhEa0x1WkgtSTlHVHpyZUYwSkFQZTdYTGkzSjBvSUg5aHYtdGhUXzNrbHRfYnAyNGstbDduR1lRbVduT3VMcG9BX3VwS2w2OHE1MzNUUlh0UXlNRUQzQm9TOFB5dXJmaEl5QVRfNlNyT0pBejctNW5yRGhBWld1MGfSAZgBQVVfeXFMTnFtUlhvUHd4UkZCTVgxeUJNLVBucW5JX3lScFVreGZXdXM4VG9CdlllWndYVnE2T1NRNUk2cHRTaWktTkZGN0tVU204SFM5WW5mUU1BRjc1Sy1wNHFnVnVMUDZhazhldnB6LVpxSWZJU0tqTmxMbXhDanNKb2RudGU3c2VIT2twcFJRazZfUmZKcVdWcGVTSnE?oc=5",
+   "country": "PH",
+   "domain": "inquirer.net",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T01:34:38.637028+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://globalnation.inquirer.net/342748/pagasa-koica-advance-12-7m-flood-warning-project",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "siêu bão champi là cơn bão mạnh nhất thái bình dương trong năm 2026 không đi vào biển đông",
+   "title": "Siêu bão CHAMPI là cơn bão mạnh nhất Thái Bình Dương trong năm 2026, không đi vào Biển Đông - Báo Điện tử An ninh Thủ đô",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ1BwcGdSeE1pbnI1Mlh0UXBJTDFUaFJxWkdrM3lXMU1DZGNLb3ZPaUJOX0pKWEliampqRnNoVkJGZTExQ3JnQm9lT2tfWFdKdTZTaS0xMTZnWWpFRGN0akV0QjVVdUlwMUFHS0d5LTExLVJzVEM0bGQ5b2lBMnN1S1JBS2lpNTN5VGo2c1IzbllkNDEyZ3dwNlFuUWNITFFGVXV2SndpQUs0WEJUZkZXR3ZET1UzTS1wWFBUb19aQkFLQndVWnFnaw?oc=5",
+   "country": "VN",
+   "domain": "anninhthudo.vn",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T01:34:38.637051+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://anninhthudo.vn/sieu-bao-champi-la-con-bao-manh-nhat-thai-binh-duong-trong-nam-2026-khong-di-vao-bien-dong-post672779.antd",
+   "text_status": "no_text",
+   "publisher_status": null,
+   "text_attempts": 3,
+   "wayback_attempts": 1
+  },
+  {
+   "key": "bão champi giật cấp 17 ít có khả năng đi vào biển đông",
+   "title": "Bão CHAMPI giật cấp 17 ít có khả năng đi vào Biển Đông - Báo Điện tử An ninh Thủ đô",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZW9zWmJqdHBjMzZIbXp0ODdQLXQwLVNtSDVaNExGOUJrMUwwRVV3NUVWN05UemM5QkF1bTkxRk94MXIyOFBiTENVY3h4ZnBLWnFvRU1BVWU4YmNlMnJIUkxnRXprVXFibDI2SWROZlkyM0ZtejJsOFd1NnBBc2piUmx4YldFcng0bGlnQk5qdW5fWVVYNjJUWg?oc=5",
+   "country": "VN",
+   "domain": "anninhthudo.vn",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T01:34:38.637055+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://anninhthudo.vn/bao-champi-giat-cap-17-it-co-kha-nang-di-vao-bien-dong-post672651.antd",
+   "text_status": "no_text",
+   "publisher_status": null,
+   "text_attempts": 3,
+   "wayback_attempts": 1
+  },
+  {
+   "key": "siêu bão champi giật cấp 17 ở thái bình dương liệu có đi vào biển đông",
+   "title": "Siêu bão Champi giật cấp 17 ở Thái Bình Dương liệu có đi vào Biển Đông? - Báo Điện tử An ninh Thủ đô",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVU1yekZlNW44X1JJTmQtREh5dXhsVmhOblFkajhMV2ZWY3dmM3dDYjBnNnRYOVNLdl9GMlBmS3djNlNGQnV6LXJwZHYwX0lUc1VTVDZBTlVTZUZ2S2stRTZuN0tlNUFYcjJxWkloS2tHRTZtZ185eVNoSlFGb05OZ09CTHBaTXJIZ2RLMVRzQ3NXN0hxTUVwaExBTlh4TEstaWRFaHg0SmIxTjFEbnc?oc=5",
+   "country": "VN",
+   "domain": "anninhthudo.vn",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T01:34:38.637059+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://anninhthudo.vn/sieu-bao-champi-giat-cap-17-o-thai-binh-duong-lieu-co-di-vao-bien-dong-post672517.antd",
+   "text_status": "no_text",
+   "publisher_status": null,
+   "text_attempts": 3,
+   "wayback_attempts": 1
+  },
+  {
+   "key": "siêu bão champi có thể mạnh lên cấp 17 ảnh hưởng thế nào biển đông",
+   "title": "Siêu bão Champi có thể mạnh lên cấp 17, ảnh hưởng thế nào Biển Đông? - Znews",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONEFaQWtfbTg5Y0RnSEt1WXg4b2RiUW5VNnp6ZlFOUnh6cGNwQTdaM1ZrQ0F0emxHRXhyUW5ablVLaC1TYklYQmZpRFdKWTRrQVBVNjJIWHBidlF4ekNNZGs0VHJCaGhmbDJKZ1lyeGRZX1pkQmtBZWpXalB6eUdHS1ZqeEo4WFY4Y2FoNVFUbnFrZDZlcWgyZno5T1o4UGw1UVRTUndJZjJIWkJHclFGMVU2VQ?oc=5",
+   "country": "VN",
+   "domain": "zingnews.vn",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T01:34:38.637097+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://lifestyle.zingnews.vn/sieu-bao-champi-co-the-manh-len-cap-17-anh-huong-the-nao-bien-dong-post1690726.html",
+   "text_status": "no_text",
+   "publisher_status": null,
    "text_attempts": 3,
    "wayback_attempts": 2
   },
