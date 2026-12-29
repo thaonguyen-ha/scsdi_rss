@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T14:36:38.333575+00:00",
+ "updated_at": "2026-12-29T23:11:05.215973+00:00",
  "counts": {
-  "queued": 21,
+  "queued": 27,
   "given_up": 1,
   "recovered": 1
  },
@@ -402,6 +402,120 @@
    "resolved_url": "https://lifestyle.zingnews.vn/sieu-bao-champi-co-the-manh-len-cap-17-anh-huong-the-nao-bien-dong-post1690726.html",
    "text_status": "no_text",
    "publisher_status": null,
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "philippines nêu vấn đề biển đông và tranh chấp thái lan cam bốt tại các cuộc họp asean",
+   "title": "Philippines nêu vấn đề Biển Đông và tranh chấp Thái Lan - Cam Bốt tại các cuộc họp ASEAN - RFI",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNUTNqbUdyWUhSZktOTDZfRXZyUnhaQUtQUzIwQlcxZTljbnpFbjhNTHpUS1NXbnY0WEpIc1lfbFFlaFhrZlo5YkU3US1teEhmeDhvQzdZVFViS1E0WGdDYzZVejEybHRYdl9SVHBsZWlGVlh1Sl9EZ2pNVm1SV01pNnBDenVpLXZlQ1hPdlUzT001VXBwaWhPOHR2UUtHeXBNRFo4RzlpdjJEakhneEREanBsS3JhT0dRTjBGTEtBbndEQ1pyWUU3MmpKYUtoelBqcVY4bGstYUd5VkxqSmE1eXpYbFNKUFBMNjJDZ1BxeVRLTk5EcGN1blBuZU0xUXRKa3Z1bXlRenY4TjJfNF9ZcEVMYWgzTWdqSzRMelpWZDR6TUZkLVVwQXB1X0tqNU9WRzZlaXdiMWZDeHFGNzlrcG9sSWJLa3NHTlZVa1lFMmw?oc=5",
+   "country": "VN",
+   "domain": "rfi.fr",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T23:11:05.215333+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "http://vi.rfi.fr/vi/ch%C3%A2u-%C3%A1/20261028-philippines-n%C3%AAu-v%E1%BA%A5n-%C4%91%E1%BB%81-bi%E1%BB%83n-%C4%91%C3%B4ng-v%C3%A0-tranh-ch%E1%BA%A5p-th%C3%A1i-lan-cam-b%E1%BB%91t-t%E1%BA%A1i-c%C3%A1c-cu%E1%BB%99c-h%E1%BB%8Dp-asean",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "kris aquino praises marcos over west philippine sea stance admires first lady",
+   "title": "Kris Aquino praises Marcos over West Philippine Sea stance, admires First Lady - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcm9xMTRjdkdGbkxZc0RHZzRKVHo4NVZUaVBoVldVOTMwYjJ2aGNaVVI5QWs1N0dPS3N5eTZfNzNheDZyQm9KNzZyUTA5SlAxRGJ5NnVYT2xIcjdVVFQ4LTBVZEE5YXZ3a1haRkZBNTNSWDBGYVZBamstMkVsUnM3NEE4WkdvT1dUQmdpM3hzSDJzb2RzZHB4YzY4UWRlTW9XREM1WWY5Mk9ydw?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T23:11:05.215365+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/10/30/kris-aquino-praises-marcos-over-west-philippine-sea-stance-admires-first-lady",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "china conducts combat readiness patrols around disputed shoal in south china sea",
+   "title": "China conducts combat readiness patrols around disputed shoal in South China Sea - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLVZHNlp6YnVjYmw4N0c2cjlxQ3hCcEZuR1pLUko3aXp3SE9jdEtiVXZqeC1UZTRhMzZaTTdWTVo2Rmdyck1scDFMVk5Ga1U5WkZVZm4zUWVzZVptV09zUVhHdUdQYnJ0YlVzV3NmWVVna3IwRVhBOU5BcHRyUHk0eDh5bUhTaWVpMlhvNG9CU0h2OG9vWWhtdmFhdnVLbzRtTVk0MkNFM1lXVWtTUmZOQ0Zwcnpld2lkU0kwa1oyeGNQRlE?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T23:11:05.215376+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/world/china/china-conducts-combat-readiness-patrols-around-disputed-shoal-south-china-sea-2026-10-30/",
+   "text_status": "http_401",
+   "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "u s to back nations whose south china sea claims china violated",
+   "title": "U.S. to back nations whose South China Sea claims China violated - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9CLU9xajNhYlA3cGI1S1h5SVF2SDJvTldoNDZPa1VqcFJEb0JCQ0x3MmRDdGRKOElBUWNXb1h4RDdZenJWbjNrZWRXWHpwSTdQLXhobTZjNWZuM3l0?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T23:11:05.215396+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/video/watch/idOVCMXEVOF/",
+   "text_status": "wayback_no_text",
+   "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 0
+  },
+  {
+   "key": "pcg chief supangan promoted to admiral",
+   "title": "PCG chief Supangan promoted to admiral - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWUk1EU092dGl0Q3U1RFdfYmNEY0Q0Rk1hX1ZHWUJkVjZOb1U3aVpzbmVxdFRzZ1p1eVFLVjlSeEctakFWSVhtSWlLaTMwTE1EbS1XTHYzMnVZYk1SY3JKRTNUU2hwLWNmbm15UHVxclpnRmhjWEE?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T23:11:05.215412+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/03/pcg-chief-supangan-promoted-to-admiral",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "diplomacy with china won t stop philippines from defending west ph sea rights palace",
+   "title": "Diplomacy with China won't stop Philippines from defending West PH Sea rights — Palace - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcmpMWGpELVoydnUzUjU0ZUFZY0xpaW1PMmQ0SVJiVWpIRWhMM3ZWNWRuQnhyR0hVcW0yMkpmRHJkdEFiX19VT1FJU0dmU1I3bmJkSzJ4MEFjWHp5eXl5MFYxOURycVZiaXVGQ282Sk53dUdMQzhQVWFQUHpMN0ZYa3pxTzlseW82NnkzR1NpZVg5YXNTUmxVb3BNZjVSU05GQjIzZW1uaDdwM1BESGFVaXhB?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-29T23:11:05.215425+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/04/diplomacy-with-china-wont-stop-philippines-from-defending-west-ph-sea-rights-palace",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
    "text_attempts": 3,
    "wayback_attempts": 2
   },
