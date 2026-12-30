@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T13:40:48.028878+00:00",
+ "updated_at": "2026-12-30T23:23:48.290097+00:00",
  "counts": {
-  "queued": 31,
+  "queued": 33,
   "given_up": 1,
   "recovered": 1
  },
@@ -590,6 +590,44 @@
    "recovery_attempts": 0,
    "history": [],
    "resolved_url": "https://mb.com.ph/2026/11/10/ph-navy-heightens-alert-after-china-rocket-launch-sparks-space-jellyfish-sightings-over-wps",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "vp duterte urges philippines to maintain good ties with china despite wps dispute",
+   "title": "VP Duterte urges Philippines to maintain good ties with China despite WPS dispute - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2FITFVsNGxpV0RETjc5Q09FVUhBR0dlWnJlcUdXcGJLcFlBZlVKSWNNZUxmSmhtRXM0Z2Yyd2N3OXBVa3U2SWxUYjhvR2Q4Y0xUYzZhZy1TMWdxZ3B2Wm5xa2c0aDgyc3RhcFNfYWN1dlVXbzVGNGhfbnFQd2pZZndkWEtvdmRSU1lON2ZPeV9GOXNhRGp3RHBfTGpJODFvMkVBVHBEYjF0SWZrR2tBZTdVNEs4dw?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-30T23:23:48.289600+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/10/vp-duterte-urges-philippines-to-maintain-good-relations-with-china-despite-wps-dispute",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "china and asean make progress on south china sea pact but can t finish talks this year",
+   "title": "China and ASEAN make progress on South China Sea pact but can't finish talks this year - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdVNZdWRmNjNUVGZZLTNySDRKc1lhcDVuNXpCb28tSE5RZmZ2M2dOSlFPd3lrN1hJUHQtRlVzQnhObFNzUG5xUzJSTHU3bFpnNkNyNXFYbVlLN25nbjR2dUxiWjFXOVl5Rno3Y2ZMUDViU2hHal9TSTBZZGtCZ3JaTUVEaUlBdFF4eF84S1N3SDRuQm9Za3kwRXJ2dGRxZi1GdHRSSTE4T3BQLWZsN0FUUVhDS3A?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-30T23:23:48.289626+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/11/china-and-asean-make-progress-on-south-china-sea-pact-but-cant-finish-talks-this-year",
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
