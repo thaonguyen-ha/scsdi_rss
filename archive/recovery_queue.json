@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-29T23:11:05.215973+00:00",
+ "updated_at": "2026-12-30T04:45:23.186686+00:00",
  "counts": {
-  "queued": 27,
+  "queued": 29,
   "given_up": 1,
   "recovered": 1
  },
@@ -514,6 +514,44 @@
    "recovery_attempts": 0,
    "history": [],
    "resolved_url": "https://mb.com.ph/2026/11/04/diplomacy-with-china-wont-stop-philippines-from-defending-west-ph-sea-rights-palace",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "trung quốc cảnh báo philippines phải thận trọng về biển đông",
+   "title": "Trung Quốc cảnh báo Philippines “phải thận trọng” về Biển Đông - RFI",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSmptdnFURlRZVjZRYXA0OVo0OVlaY3hPNzFGbEZZSUxERldDTHcxSUR0dXpPa0kzU3praHZZZ3FrV0szUDh6dWJPSjdGcjhsQ3dpdktsNFNnMHpDWjNjVnA2bzZ2QW9ZekVGaHRZSVFieFlQYmR4UVV1ckFDckpxdUhncEl0ZkRadUZVVjZ4SHVrLW1sZUFDTzltMHA5ODhQRnFoalF0MVJYT3k3VWF1SDNHOFUzZ1lLM2E5N2lOWVZVZnhxbVlFMG96TUVRLWNyT0J1NXZHRGxscHZaaElJVV9FTXhtRjJxY0N2N3ViTHVtaHowSVI1ei1XbWk?oc=5",
+   "country": "VN",
+   "domain": "rfi.fr",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-30T04:45:23.186076+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "http://vi.rfi.fr/vi/ch%C3%A2u-%C3%A1/20261104-trung-qu%E1%BB%91c-c%E1%BA%A3nh-philippines-ph%E1%BA%A3i-th%E1%BA%ADn-tr%E1%BB%8Dng-v%E1%BB%81-bi%E1%BB%83n-%C4%91%C3%B4ng",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "ang tawag doon ay treason kapunan sounds off on vp duterte s silence on wps issue",
+   "title": "'Ang tawag doon ay treason': Kapunan sounds off on VP Duterte's silence on WPS issue - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVRSVzU1UzVEeDdEMGZfUWpLcE9aVXNZNGllaUdkRDB2M21vbFpYVUItYVNmYWlMRWFDUXVHT1VUYV8yWlFWQklXS1QyMkF2WTMxRXZXbW8ybnQ3RFRicFYxM1NEa0NCeHpQbzU0SDJWVnU4VHU0RkY1TDhBTHFNWFd1VUN0dHdrSzltYUpqYmJaVXFNalFvVUtCLTk1NjJIeWgzZFVyX0NzS1R5OXc?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-30T04:45:23.186122+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/07/ang-tawag-doon-ay-treason-kapunan-sounds-off-on-vp-dutertes-silence-on-wps-issue",
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
