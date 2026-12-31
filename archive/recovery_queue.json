@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T04:53:06.650289+00:00",
+ "updated_at": "2026-12-31T13:56:36.733610+00:00",
  "counts": {
-  "queued": 37,
+  "queued": 42,
   "given_up": 1,
   "recovered": 1
  },
@@ -704,6 +704,101 @@
    "recovery_attempts": 0,
    "history": [],
    "resolved_url": "https://mb.com.ph/2026/11/13/south-china-sea-code-of-conduct-negotiations-reach-70-completion-dfa",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "ph navy commander in wps is new head of entire ph navy",
+   "title": "PH Navy commander in WPS is new head of entire PH Navy - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU2MtNjZFQzBZcE9Zd3lJMFpSRGRIYzR5eTVlbGk0azZDa1FsSm9aTmF2a2JHOGI0N0V3Z1RGOHVTS09LcExJc0pjbkFOVFhiRHA2aTRPbW16eEtFSEhuSF9lZ1ZXS3NTWDZfUUJ6RWxvTDRkc2U4X0pxSHNDS3ZpMURNYTNaaVJaaUZF?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T13:56:36.733128+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/13/ph-navy-commander-in-wps-is-new-head-of-entire-ph-navy",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "south china sea code of conduct will asean finalize agreement at 49th summit",
+   "title": "South China Sea Code of Conduct: Will ASEAN finalize agreement at 49th Summit? - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZENBR2RMbXVqTDVxMm1lZzhnQWxFdFotYlNmZzFvS0JSa25GRWFROXRfNThVOWxzMjFDRGMtMW9xdjlMd1pyMWVBUjVONURTUDdHV3gzblhjWUtZNkNicVhwa0FEdlRKTF9FbEJHTHVnYklFZzY1TjNQN2dqcXpIVVZ2Y3JlTHJMWDJiR2NMMGpRU1Vnd2x6NEJfZ2V0dGc3bkpVRWNQdi0?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T13:56:36.733158+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/14/south-china-sea-code-of-conduct-will-asean-finalize-agreement-at-49th-summit",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "philippines misses goal to conclude south china sea talk under asean chairship",
+   "title": "Philippines misses goal to conclude South China sea talk under ASEAN chairship - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkdXeU5KZ29kbXR3SVR2QTlRUHY1bXhJdGg0LWY5LTllRnAwMHdtdm1LbF9GdEpaZTlMcHFMSDhtck1nSUlVV0ptNlhmUkRCNFBlcm5PbjFmMUpwaDBGUGZ1WlRjLWVxSFhDTVFfYURsbjkxTGUwU0psT3YwUmh0ZUJ3alJHUHdUdVJMNXFERUhwWW1wbjAwY1VLZHhiakJLTW5RTi1MbDdnLWc?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T13:56:36.733173+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/15/philippines-misses-goal-to-conclude-south-china-sea-talk-under-asean-chairship",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "asean china fail to conclude south china sea code of conduct",
+   "title": "ASEAN, China fail to conclude South China Sea code of conduct - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb1RJdXlfUmlvM01RTEVHbEIzRzA0eTYxLWVtMGdlOEhXT1hyRHl0ejhBMjBvSGFVU25SUTNsMXJXV3ZhRkRldDJOd3VMTWdqSTdpQ0FXcHl4aGtUbzNQWWdnSlpQWkM3d1d1VldFeE4wNmMwZUhrVEdyQnlTdTBTNDM1a3oxRVZCS0pTRnpSLXRMbFVOM1VrUWY2bWFZQU41VDV5cg?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T13:56:36.733187+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/world/china/asean-china-fail-conclude-south-china-sea-code-conduct-2026-11-15/",
+   "text_status": "http_401",
+   "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "ph seeks to shape south china sea s future by 2031 not just manage disputes oban",
+   "title": "PH seeks to shape South China Sea’s future by 2031, not just manage disputes – Oban - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPck9wanI1QmxwQmxoWUNVcXVRbldWZXBjNVZJeDcyN1h3ZVNNZXNlVDJwMzRYeVhuNTdFR05YQW9ueS1PaUhKampSbm5FZnZtVUZfekx6U1o3a3llcG9FZUJ2ZElPWjNHdG02Z0Fpemp6WU1pU2pIYk1GcDBxSVJ5Z3RiVHpJVmpPbGc0MWFXSmlUdmtQR3cyMVBIeVpxd1RhdTlSay1KOThLTHVR?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T13:56:36.733202+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/ph-seeks-to-shape-south-china-seas-future-by-2031-not-just-manage-disputes-oban",
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
