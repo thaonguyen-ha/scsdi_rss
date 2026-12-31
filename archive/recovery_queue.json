@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T13:56:36.733610+00:00",
+ "updated_at": "2026-12-31T23:11:06.741746+00:00",
  "counts": {
-  "queued": 42,
+  "queued": 48,
   "given_up": 1,
   "recovered": 1
  },
@@ -799,6 +799,120 @@
    "recovery_attempts": 0,
    "history": [],
    "resolved_url": "https://mb.com.ph/2026/11/16/ph-seeks-to-shape-south-china-seas-future-by-2031-not-just-manage-disputes-oban",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "asean china south china sea code negotiations reach over 80 completion dfa",
+   "title": "ASEAN-China South China Sea code negotiations reach over 80% completion — DFA - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVJuS0w4Z010UFA5M1F0TURWMTdHczVZeUVzUjhNaUpCMDBUdWtoZUNjM3hNWHFYc1JPWlRDUkNDTEU0d092c0Q1ZG1nQUR2UTgtbDVuRUdXTDVUYmxLam9HZnF6MUtxM0RoMkpJbDk4bVpjWGVSOWF5VV9mbnkzU0haV09iS0NLS294V2dSRjJFakhXMXZRRkQxTnJEMTJ6cnFYd093?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T23:11:06.741253+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/asean-china-south-china-sea-code-negotiations-reach-over-80-completion-dfa",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "dfa china commits to early conclusion of south china sea coc",
+   "title": "DFA: China commits to early conclusion of South China Sea COC - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2dVTGl2SEFHOHY3dUt2VURZWFJUeFpnd2pDZnAzN2hybnUyV2R2T2M2SUlWX3ZBbXg2cnlIeVlnVlN2dUdjaE9QaE5TeWtyVUVjOWNBdC1seFpnRHI3OHJjY3FTVnFkX3EwZGZja2x3clpTOW9VcHFvTHR0eGM2T2M3UVhlYkJLSndpSkpieVctOXc?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T23:11:06.741283+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/dfa-china-commits-to-early-conclusion-of-south-china-sea-coc",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "south china sea code of conduct will not settle territorial disputes dfa clarifies",
+   "title": "South China Sea Code of Conduct will not settle territorial disputes, DFA clarifies - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUm42b1ZGVThtZFhuTXpBczk5REw4WWJ6RjNmSGdRX3YwWGZFM3FRbnVSeTJUVmdWV0MyeWZyTmJRNXd1aHdZTlVqaDhkRFNTc3VaSGRTWWM2QUJxN3JzSC1qeU1vblFFSzBoWXNhM05wSHFHVS1HVjhOYTlweWdZVFRyd24yY0ZmcWRSSkVBRFlmVHV5Y2U5c1RjNFFEVklILUF3TzdmNGNPdGIwMzN5cw?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T23:11:06.741289+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/south-china-sea-code-of-conduct-will-not-settle-territorial-disputes-dfa-clarifies",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "ortega credits marcos for determined diplomacy in south china sea code talks",
+   "title": "Ortega credits Marcos for ‘determined diplomacy’ in South China Sea code talks - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONHFOUG5RWlNUVFpyQmNJWHNlUnRjbW1aVlAzLW9Tay1ueDFtLS1QRGh1ODIwbUltZE9ZMlNWVk9hRzdWYkRsbUR1WDZxZ2t1RGJuRFBPdE8zemQwVG43VUZSMEdOVDFGTWlSWEpoS2RCUzVzaTg3aDAzVDVnbWcwd1FUWmpnYldyWHFOeGJhZGl6TlFRUVRKOS1fSmhTcFk3VUp4RG1CeEc?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T23:11:06.741296+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/ortega-credits-marcos-for-determined-diplomacy-in-south-china-sea-code-talks",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "south china sea talks very important un chief",
+   "title": "South China Sea talks 'very important' — UN chief - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OaFhxcmhnbzU5VkFYYXg4RlRNekllMnpXMlU0ZGJUdmpGTUdBTVk2eGZKZXRSc1Nhd2dBR3RKcjNBa0VNcVg1WlFlU2JxMlBRRVRUa1ZRQlhrWnU5ODFsRWJ0VEFlNklYa0VOY211amxnQnN3VHBfUl94cXRpR2c?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T23:11:06.741301+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/south-china-sea-talks-very-important-un-chief",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "philippines not frustrated over failure to meet south china sea coc deadline",
+   "title": "Philippines ‘not frustrated’ over failure to meet South China Sea COC deadline - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1NpMmdseV9Ra2lzN0IwOWNkU2FOV0tuNU1QcEhhSGJkTnRUWUwyT25BdnVkX3NfZ1pYTVdHRVlmQ3pLTWphLU9XU3dPTXh4UkhtUUkxYmVuNHZnTVQwTW9QTnNlY0FycHVNRjQ2RVdqVGprR3JMV2NwOE1sNnR3THRvWnhZaUZqcy1pWXVkQlJYYkRtZ2FfWEFWT1d5S3Q5Xy1oOFNmZzE?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T23:11:06.741305+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/philippines-not-frustrated-over-failure-to-meet-south-china-sea-coc-deadline",
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
