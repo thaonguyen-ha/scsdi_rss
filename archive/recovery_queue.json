@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-30T23:23:48.290097+00:00",
+ "updated_at": "2026-12-31T04:53:06.650289+00:00",
  "counts": {
-  "queued": 33,
+  "queued": 37,
   "given_up": 1,
   "recovered": 1
  },
@@ -628,6 +628,82 @@
    "recovery_attempts": 0,
    "history": [],
    "resolved_url": "https://mb.com.ph/2026/11/11/china-and-asean-make-progress-on-south-china-sea-pact-but-cant-finish-talks-this-year",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "pcg deploys ships k 9 teams for asean summit maritime security",
+   "title": "PCG deploys ships, K-9 teams for ASEAN Summit maritime security - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3VJT3pwZGFTV0NEOEx1MFNwcEJYQ1BCX1pFa2FkRW55TTlFaWdHTVVISkxxdEhBcnBuUTBVbnJhbnQxVDkzUm1XOVN6dlVwaTZEWTJMWjkxTTM2S2JyYUYxRFdUYkpGUDVnUTNjRTJaZlRjMU1SZ1VVbmxFUDZhZk1VXzVKakJPNHFfRUVDd1JvbE1KVjBWMi15ci1XUTJwaEpieWluSWVQSWxsMkhnVnhpbE9nLVpsaHc?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T04:53:06.649778+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/article/10944288/philippines/national/pcg-deploys-ships-k-9-teams-for-asean-summit-maritime-security",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "marcos still wants south china sea code of conduct to be finalized under manila s asean chairmanship",
+   "title": "Marcos still wants South China Sea Code of Conduct to be finalized under Manila's ASEAN chairmanship - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU1pQS0dYTk5kMjBZMUNnMUx0ZWtsMkZpcTQxM25GRHV0cVZVbUtvUzNHRkdoaVlTVjBwTVJYdmtZUFdZUDB5VnpDN2pZdXg5c1Q5VHNYYUNiZmx5UUhLbThSZ1o0VkQ2cXFQcVFPUHFZSE9COEJGbkJVcTFRczJoWEt6STVyMHQ5Y252V3B5WXlTWGZmcU9vRElVVGlBcDVZOTRHOXFvVkJKRlZPdjRUeF9YSi1wV0VCbURoWWN4a3dBclpEcHdF?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T04:53:06.649806+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/12/marcos-still-wants-south-china-sea-code-of-conduct-to-be-finalized-under-manilas-asean-chairmanship",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "small islands aim to use remittances to fund climate resilience",
+   "title": "Small islands aim to use remittances to fund climate resilience - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3VWanFrbzM4TGNKNU16MVB0eXhBRGdpUGNkX3hjV2ktazU1Zk13OTE5LVVyOTNxX25XMHZVVU1QRW9ULUNCckY2Q3NLQVpLZDJpUTNvaHVjM0dvdTk2dHJTb096TUY0Q1B2YmhocFZ3NHdZV29NX2ZxZnYtMjdEYzFhZE5nV1VLa0pZVldmdk9feURsQVh5STQ1VXVEdk5kVGR6cHU3UFRBZ3UzMVBjcTVR?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T04:53:06.649821+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/sustainability/cop/small-islands-aim-use-remittances-fund-climate-resilience-2026-11-13/",
+   "text_status": "http_401",
+   "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "south china sea code of conduct negotiations reach 70 completion dfa",
+   "title": "South China Sea Code of Conduct negotiations reach 70% completion — DFA - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVm8tVHJPOXlmSFpCaW1EUlAydElJZk1zYkZkMXE1X0w5RlBYS1AyUXpTZjAtUUNGc2ZGb3NvMm9NUHBvQlowVHBZMWJFOFVEclRCVjFNNlBISUxrRlJLUm9CVjJ4MHFFMklZYW5zTC1vVjFUZmNzWlhfamhRQUs4cHc2YUJveFJCbGtveVdmVFhGek02NWdlQXd5RDA5UQ?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2026-12-31T04:53:06.649832+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/13/south-china-sea-code-of-conduct-negotiations-reach-70-completion-dfa",
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
