@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-31T23:11:06.741746+00:00",
+ "updated_at": "2027-01-01T05:08:09.817706+00:00",
  "counts": {
-  "queued": 48,
+  "queued": 51,
   "given_up": 1,
   "recovered": 1
  },
@@ -913,6 +913,63 @@
    "recovery_attempts": 0,
    "history": [],
    "resolved_url": "https://mb.com.ph/2026/11/16/philippines-not-frustrated-over-failure-to-meet-south-china-sea-coc-deadline",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "it means a lot to zambales khonghun hails progress in south china sea code of conduct",
+   "title": "It means a lot to Zambales: Khonghun hails progress in South China Sea Code of Conduct - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTAxeTJfTTk5UTBCUkVUdTJQNVk0Y0ctR0piblotcWRieU5KNzBKUXpzbXc3QkZ1SDF2ZnlzT3gyV0JCek9GYzdDS2lhN2pIb1ZuemhpamFYdXFiOHNQLVRlMXBRSTExNmNkbXd2WXU0OGpmNXh1aktHblMyMFVBZDNySXFCbFJTUkpSR0JpVzhoVUxkVkFDdFZFTFpWaWJvZ2ZaLU9waTlOdWdOcWdMeVFrMU4?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2027-01-01T05:08:09.817221+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/it-means-a-lot-to-zambales-khonghun-hails-progress-in-south-china-sea-code-of-conduct",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "teodoro says no reason to doubt us defense commitment amid increasing tensions in wps",
+   "title": "Teodoro says 'no reason to doubt' US defense commitment amid increasing tensions in WPS - Manila Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN3ZNT2lLbktmMHd6bGEwZGxHUUI0YTJmd1JPRXFWN29xZ3IxNU5PUkowT2JidTVXOW1mblBBbFpod0d5dnpZUGdHa3AzbGtndlBoM0t1Y3ZzNzRGWmNyQ2xiTGNaX1g2Q0JraWVESjBHUENYZzVJSzI4TERBYXpIRTdxQ0pMMXJoekVPS09MRzFpSks2T2QwNTh4a21KNlNnYjEyWWd0ZnpGamo2cjlKOWItSm1BY3g5Y3RZdWlRR093SDY1LUk4bk4ta3k3ekJsTWZF?oc=5",
+   "country": "PH",
+   "domain": "mb.com.ph",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2027-01-01T05:08:09.817244+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://mb.com.ph/2026/11/16/if-push-comes-to-shove-teodoro-says-no-reason-to-doubt-us-defense-commitment-amid-increasing-tensions-in-wps",
+   "text_status": "http_403",
+   "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "không đạt được coc về biển đông asean trung quốc nhấn mạnh đến hợp tác kinh tế",
+   "title": "Không đạt được COC về Biển Đông, ASEAN-Trung Quốc nhấn mạnh đến hợp tác kinh tế - RFI",
+   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNYTk1THpHWVlvZFVmMU56ZUhHZkZOSzN0N2Y1Zm04bGVSNV9BWDBnQ29hZHFMaVllbVRMZEFVZnVUSlc0MjZTbUxlR254cy1odTY2SmEtS0dzNExtR1EzWElsQXJLTjlITTlRNk9CMkFPbkRFUUtNaTM4MTVab3B0dFBrS05IWG1UVi0zZjY5LW8wQ254cWpFcUdZRmtOcDh5R190M1QzamdxQ0RBdUI1SHNRSWJ2emtZRHRMc3Y5UHFGTHBKMUYxWmN0NDhVcGtEbDdhYVAwT2RCV1VqQ21KTHRFaVRMWVNmMkNaVEJPbjhuQS13TjZZdV9qN3Q3Yk8tMmM5WTVRWXFxa0RlcF9INEp5b284Vy1YQXBRSVdiYURuYzd2dGZZRk1zTl92QVhTWjU0N1hpQkp0Y3FFZk1WMUZ3RVlibDNiZ1BoYXZ4OTBMMXZCMDhEMjIxUXlKSGZNdUE?oc=5",
+   "country": "VN",
+   "domain": "rfi.fr",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2027-01-01T05:08:09.817262+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "http://vi.rfi.fr/vi/ch%C3%A2u-%C3%A1/20261116-kh%C3%B4ng-%C4%91%E1%BA%A1t-%C4%91%C6%B0%E1%BB%A3c-coc-v%E1%BB%81-bi%E1%BB%83n-%C4%91%C3%B4ng-asean-trung-qu%E1%BB%91c-nh%E1%BA%A5n-m%E1%BA%A1nh-%C4%91%E1%BA%BFn-h%E1%BB%A3p-t%C3%A1c-kinh-t%E1%BA%BF",
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
