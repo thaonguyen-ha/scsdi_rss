@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:30:39.473661+00:00",
+ "updated_at": "2027-01-01T23:17:10.921397+00:00",
  "counts": {
   "queued": 51,
   "given_up": 1,
@@ -14,7 +14,8 @@
    "domain": "reuters.com",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-27T21:57:49.489209+00:00",
    "recovery_attempts": 0,
@@ -23,7 +24,7 @@
    "text_status": "http_401",
    "publisher_status": "http_401",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "china s coast guard monitors the philippines resupplying vessel at disputed shoal",
@@ -33,7 +34,8 @@
    "domain": "reuters.com",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T04:28:33.861777+00:00",
    "recovery_attempts": 0,
@@ -42,7 +44,7 @@
    "text_status": "http_401",
    "publisher_status": "http_401",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "taiwan must bear the consequences of water cannon incident china says",
@@ -52,7 +54,8 @@
    "domain": "reuters.com",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T04:28:33.861801+00:00",
    "recovery_attempts": 0,
@@ -61,7 +64,7 @@
    "text_status": "http_401",
    "publisher_status": "http_401",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "razon moves to shift stalled west philippine sea gas asset",
@@ -71,7 +74,8 @@
    "domain": "mb.com.ph",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T04:28:33.861826+00:00",
    "recovery_attempts": 0,
@@ -80,7 +84,7 @@
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "latest resupply mission in wps successful after previous attempt was blocked teodoro confirms",
@@ -90,7 +94,8 @@
    "domain": "mb.com.ph",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T04:28:33.861836+00:00",
    "recovery_attempts": 0,
@@ -99,7 +104,7 @@
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "afp japan us complete 22nd maritime drills in west ph sea",
