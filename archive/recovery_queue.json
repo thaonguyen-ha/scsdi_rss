@@ -1,7 +1,7 @@
 {
- "updated_at": "2027-01-01T23:17:10.921397+00:00",
+ "updated_at": "2027-01-02T04:40:25.188885+00:00",
  "counts": {
-  "queued": 51,
+  "queued": 54,
   "given_up": 1,
   "recovered": 1
  },
@@ -114,7 +114,8 @@
    "domain": "mb.com.ph",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T04:28:33.861841+00:00",
    "recovery_attempts": 0,
@@ -123,7 +124,7 @@
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "pcg drives vietnamese fishing vessel out of lawak island in sixth operation in four weeks",
@@ -133,7 +134,8 @@
    "domain": "mb.com.ph",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T04:28:33.861846+00:00",
    "recovery_attempts": 0,
@@ -142,7 +144,7 @@
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "chinese military frowns as us littoral combat ship passes through escoda shoal",
@@ -152,7 +154,8 @@
    "domain": "mb.com.ph",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T04:28:33.861851+00:00",
    "recovery_attempts": 0,
@@ -161,7 +164,7 @@
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "is china exploiting philippine political turmoil to advance wps activities",
@@ -171,7 +174,8 @@
    "domain": "mb.com.ph",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T15:55:33.097227+00:00",
    "recovery_attempts": 0,
@@ -180,7 +184,7 @@
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "supangan vows stronger sovereignty patrols in wps as new pcg chief",
@@ -190,7 +194,8 @@
    "domain": "mb.com.ph",
    "status": "queued",
    "needs": [
-    "text"
+    "text",
+    "wayback"
    ],
    "queued_at": "2026-12-28T15:55:33.097247+00:00",
    "recovery_attempts": 0,
@@ -199,7 +204,7 @@
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
-   "wayback_attempts": 2
+   "wayback_attempts": 3
   },
   {
    "key": "afp sustains maritime patrols in wps holds joint activity with us forces",
@@ -651,7 +656,7 @@
    "queued_at": "2026-12-31T04:53:06.649778+00:00",
    "recovery_attempts": 0,
    "history": [],
-   "resolved_url": "https://mb.com.ph/article/10944288/philippines/national/pcg-deploys-ships-k-9-teams-for-asean-summit-maritime-security",
+   "resolved_url": "https://mb.com.ph/2026/11/11/pcg-deploys-ships-k-9-teams-for-asean-summit-maritime-security",
    "text_status": "http_403",
    "publisher_status": "http_403",
    "text_attempts": 3,
@@ -977,6 +982,63 @@
    "resolved_url": "http://vi.rfi.fr/vi/ch%C3%A2u-%C3%A1/20261116-kh%C3%B4ng-%C4%91%E1%BA%A1t-%C4%91%C6%B0%E1%BB%A3c-coc-v%E1%BB%81-bi%E1%BB%83n-%C4%91%C3%B4ng-asean-trung-qu%E1%BB%91c-nh%E1%BA%A5n-m%E1%BA%A1nh-%C4%91%E1%BA%BFn-h%E1%BB%A3p-t%C3%A1c-kinh-t%E1%BA%BF",
    "text_status": "http_403",
    "publisher_status": "http_403",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "rift deepens between the philippines china over south china sea",
+   "title": "Rift deepens between the Philippines, China over South China Sea - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2EtbGxOOHhuLWg4RzQzeTdhcXlKbFIzU1g3S3BlOE1wMWxlRngzTUgtTzFVY0o0azIxc2tqWWdDWXNQSV9ld04wRjExVVUwbHVqbmhaQmt4NFlPZkczWUhwU05aUWtZZVlYX3dIQ3FET1lBUXJaZkVTTkFfbWhURUJGOVBxMkF1RnJWUjV1T1VuUkluM0NsNEU5ZFlRejlUUXcwM3c0MnAwYTg?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2027-01-02T04:40:25.188504+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/world/china/rift-deepens-between-philippines-china-over-south-china-sea-2026-11-15/",
+   "text_status": "http_401",
+   "publisher_status": "http_401",
+   "text_attempts": 3,
+   "wayback_attempts": 2
+  },
+  {
+   "key": "ceo hoàng sa việt phạm văn hùng và tâm huyết làm thang máy việt",
+   "title": "CEO Hoàng Sa Việt Phạm Văn Hùng và tâm huyết làm thang máy Việt - Báo Điện tử An ninh Thủ đô",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTk1CSWRwTFNjUWRFTnRZNXBjc3N4ZkhIN2R6cFJjWUl4RHRYcHZKNGEwT1JaR3o4d1JPdGVkeUVPNHZXcFJQcG9ETDl5YXQzb0tiN2o5MFVjcndzR255OWxqRGJ2dS01V3M5dktWUFRuaHNiaWUwZHQ2N0RSNGRzc1Qyb3A2RlZoZDhFQlYxNmtsYXM4VnljRElRTU9qZjhvckRRbw?oc=5",
+   "country": "VN",
+   "domain": "anninhthudo.vn",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2027-01-02T04:40:25.188550+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://anninhthudo.vn/ceo-hoang-sa-viet-pham-van-hung-va-tam-huyet-lam-thang-may-viet-post675492.antd",
+   "text_status": "no_text",
+   "publisher_status": null,
+   "text_attempts": 3,
+   "wayback_attempts": 1
+  },
+  {
+   "key": "asean china committed to follow south china sea declaration until code of conduct is completed",
+   "title": "ASEAN, China committed to follow South China Sea declaration until code of conduct is completed - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOTNseWhNd29CRWNBdkdBMVhWSkFvbmhsX1dnUGNvR1BpemVsR1FRdUpIaFpKbkUyMWZXTzFLNXVGWk5nRWxBX1FpMU94NHBjcHd3QzNyZi1rMm54bzlWRHczbXZhZkZITnpEMWxNZl9WZHpJNHFwVUIzTFVSUmsyQnJtS0RmcVBzUU9CV2Z1Yjhlc2ExelZDUjQwUGZSTTFfZjVGMWQtNkFXZGhoYUMtWjdUeFJ1NjRvNGNNVDVYSm44Rk4y?oc=5",
+   "country": "INT",
+   "domain": "reuters.com",
+   "status": "queued",
+   "needs": [
+    "text"
+   ],
+   "queued_at": "2027-01-02T04:40:25.188565+00:00",
+   "recovery_attempts": 0,
+   "history": [],
+   "resolved_url": "https://www.reuters.com/world/china/asean-china-committed-follow-south-china-sea-declaration-until-code-conduct-is-2026-11-17/",
+   "text_status": "http_401",
+   "publisher_status": "http_401",
    "text_attempts": 3,
    "wayback_attempts": 2
   },
